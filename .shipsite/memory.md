@@ -17,6 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2026-12-16 · RESOLVED 2026-12-16: the first screen was never rendered in the design run — now confirmed on the built site: home at 1440 and 390 shows the tool as protagonist (dropzone + choose button, sample link secondary, muted not — why: Open issue from run_2b31526b: owner_browser_unavailable blocked render_draft twice; the built pages were screenshotted at 1440x900 and 390x844 and reviewed this run. (from run_c8028dec-a97)
 - 2026-12-16 · 首页首屏草稿已通过 self_check_draft（0 findings）但 render_draft 两次被 owner_browser_unavailable:daily_allowance_spent 挡住，首屏从未真正画出；下一阶段（构建/QA）上线前应先补一次首屏渲染确认视觉。 — why: 站长 Cloudflare 浏览器当日配额用尽（设计 turn 2 与 turn 3 各试一次均拒）；草稿源码自检干净，但浏览器级测量（遮挡/裁切/对比度）未跑。 (from run_2b31526b-9b0-design)
 
 ## Lessons

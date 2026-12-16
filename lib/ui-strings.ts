@@ -35,6 +35,7 @@ const primary = {
   sampleButton: "Scan the sample photo",
   sampleHint: "A real public-domain portrait, measured on your device like your own.",
   sampleCredit: "Sample photo: official White House portrait by Adam Schultz, public domain.",
+  sampleFileName: "Sample portrait (public domain)",
 
   // Tool — progress (role=progressbar, one bar for the whole job)
   progressLabel: "Scanning progress",
@@ -86,6 +87,34 @@ const primary = {
   // Tool — privacy note
   privacyNote:
     "Your photo is measured in your browser and never uploaded. The first scan fetches the face-landmark engine (about 19 MB, then cached); the photo itself never leaves your device.",
+
+  // Result actions
+  downloadCard: "Save the score card",
+
+  // Deep Report offer (the pricing contract's entry offer: deep-monthly, $1 first month)
+  offerTitle: "Want every number explained in writing?",
+  offerBullet1: "A written Deep Report on this scan: what each measurement means and what would move it.",
+  offerBullet2: "30 reports a month, written from the numbers your scan measured — your photo still never uploads.",
+  offerBullet3: "$1 for your first month, new customers only.",
+  offerButton: "Get Deep Reports — $1 first month",
+  offerTerms: "then $6 a month. Cancel anytime.",
+  offerWorkaround: "Free scans stay free: the score, the tier and every ratio above need no account.",
+
+  // Free-first launch: plans are named on the pricing page, nothing is on sale.
+  comingSoon: "Coming soon",
+  plansFreeNote: "Checkout is not open yet. Today the whole scan — the score, the tier and every ratio — is free, with no account.",
+  scanLimitNote: "That's today's 30 free scans. Measuring stays on your device and keeps working; the count resets at midnight UTC.",
+
+  // Contact form
+  toolFrameLabel: "On-device PSL face scan",
+  contactEmailLabel: "Your email",
+  contactMessageLabel: "Your message",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactSent: "Message sent — replies go to the email you gave.",
+  contactError: "That did not go through. Check your connection and try again.",
+  contactInvalid: "Add your email and a short message first.",
+  faqTitle: "Common questions",
 
   // Closing echo
   closingTitle: "Score a photo in your browser",

@@ -104,7 +104,7 @@
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "Privacy Policy",
-      "description": "How Pslscale handles your data: the photo stays on your device, paid reports send measurement numbers only, and purchases are processed by Stripe.",
+      "description": "Privacy Policy for Pslscale: data practices, commitments, and how to reach the operator.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy Policy",
@@ -130,8 +130,8 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Service",
-      "description": "The terms of using Pslscale: what the tool gives, what it is not, and how paid plans bill and renew.",
+      "title": "Terms of Service — Pslscale",
+      "description": "Terms of Service for Pslscale: data practices, commitments, and how to reach the operator.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms of Service",
@@ -157,11 +157,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Notice",
-      "description": "Pslscale uses only the cookies the site needs to run. No advertising or tracking cookies, and no consent banner needed.",
+      "title": "Cookie Policy — Pslscale",
+      "description": "Cookie Policy for Pslscale: data practices, commitments, and how to reach the operator.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Notice",
+      "navLabel": "Cookie Policy",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "routeCompositionRequired": true,
@@ -516,7 +516,7 @@
           },
           {
             "type": "prose",
-            "source": "data"
+            "source": "data-categories"
           },
           {
             "type": "prose",
@@ -538,6 +538,10 @@
           {
             "type": "hero",
             "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
           },
           {
             "type": "prose",
@@ -566,11 +570,11 @@
           },
           {
             "type": "prose",
-            "source": "cookies-we-use"
+            "source": "cookies"
           },
           {
             "type": "prose",
-            "source": "changes"
+            "source": "non-affiliation"
           },
           {
             "type": "footer"
@@ -953,7 +957,7 @@
   "fontLinks": [
     "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap"
   ],
-  "ogImage": null,
+  "ogImage": "/sample/face-sample.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
@@ -994,7 +998,7 @@
           "href": "/terms/"
         },
         {
-          "label": "Cookie Notice",
+          "label": "Cookie Policy",
           "href": "/cookies/"
         }
       ]
