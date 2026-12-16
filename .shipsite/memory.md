@@ -1,0 +1,23 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+_(none yet)_
+
+## Open issues
+- 2026-12-16 · 首页首屏草稿已通过 self_check_draft（0 findings）但 render_draft 两次被 owner_browser_unavailable:daily_allowance_spent 挡住，首屏从未真正画出；下一阶段（构建/QA）上线前应先补一次首屏渲染确认视觉。 — why: 站长 Cloudflare 浏览器当日配额用尽（设计 turn 2 与 turn 3 各试一次均拒）；草稿源码自检干净，但浏览器级测量（遮挡/裁切/对比度）未跑。 (from run_2b31526b-9b0-design)
+
+## Lessons
+_(none yet)_

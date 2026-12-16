@@ -1,0 +1,232 @@
+{
+  "title": "Pslscale — Free PSL Face Rating, 0–8 Score Explained",
+  "description": "Get a free PSL scale rating in your browser: one front-facing photo, a 0–8 score with its tier label and per-dimension ratios. Nothing uploads and there is no sign-up.",
+  "h1": "PSL Scale: Free Face Rating",
+  "heroText": "This tool reads one front-facing photo in your browser, measures facial symmetry, eye spacing ratio and jawline proportions, and returns a 0–8 PSL score with its tier label. The photo never leaves your device, there is no sign-up, and the scan is free.",
+  "ctas": [
+    {
+      "label": "Scan my face",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Deep Reports",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your scan",
+      "body": "Pick a straight-on, evenly lit photo of your own face. The score, the tier label and every ratio appear on this page, computed on your own device."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the rating works",
+      "body": "One photo is all the tool asks for. Four steps turn it into a score you can read, and every step happens in your browser.",
+      "steps": [
+        {
+          "title": "One front-facing photo",
+          "body": "A straight-on shot in even light works best. The cleaner the angle, the closer the measurements sit to your real proportions."
+        },
+        {
+          "title": "478 landmarks, measured on your device",
+          "body": "Your browser detects 478 facial landmarks and turns them into measurements: eye spacing ratio, midface and jaw proportions, and an overall facial symmetry score."
+        },
+        {
+          "title": "Ratios become a PSL score",
+          "body": "The measurements are compared against the proportions the PSL rating scale tracks and mapped to a 0–8 score with a tier label — the same scale used across looksmaxxing communities."
+        },
+        {
+          "title": "Read the breakdown",
+          "body": "You see the score, the tier and each ratio beside it, so a number is never the whole answer. The written version of what the numbers mean is what a Deep Report adds."
+        }
+      ]
+    },
+    {
+      "id": "tier-chart",
+      "title": "The PSL scale chart",
+      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart the tool scores against; the labels follow the usage of PSL rating communities such as r/truerateme.",
+      "table": {
+        "caption": "PSL score tiers, 0 to 8",
+        "columns": [
+          "Score",
+          "Tier label",
+          "How the scale reads it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0",
+              "Floor of the scale",
+              "Rarely given; ratings start in practice at 1"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-0"
+          },
+          {
+            "cells": [
+              "1",
+              "Very unattractive",
+              "Well below the proportions the scale rewards"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-1"
+          },
+          {
+            "cells": [
+              "2",
+              "Unattractive",
+              "Multiple dimensions sit far from the tracked proportions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-2"
+          },
+          {
+            "cells": [
+              "3",
+              "Below average",
+              "Noticeably under the average face"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-3"
+          },
+          {
+            "cells": [
+              "4",
+              "Low average",
+              "Close to average, with clear deductions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-4"
+          },
+          {
+            "cells": [
+              "5",
+              "Average — the median face",
+              "The middle of the scale; most faces land here"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-5"
+          },
+          {
+            "cells": [
+              "6",
+              "High-tier normie, often called a chadlite",
+              "Above average on several dimensions at once"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-6"
+          },
+          {
+            "cells": [
+              "7",
+              "Chad",
+              "Strong on most dimensions the scale tracks"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-7"
+          },
+          {
+            "cells": [
+              "8",
+              "Gigachad",
+              "Top of the scale; near-ceiling proportions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-8"
+          }
+        ],
+        "lastCheckedAt": "2026-12-16"
+      }
+    },
+    {
+      "id": "free-vs-paid",
+      "title": "Free scan and Deep Reports",
+      "body": "The scan is free and complete: score, tier and every ratio, computed on your device with no sign-up. The paid plans add the written layer on top of the same numbers.",
+      "items": [
+        {
+          "title": "Free — the full scan",
+          "body": "0–8 score, tier label and all ratios, on your device. Nothing uploads, there is no account, and nothing counts your uses."
+        },
+        {
+          "title": "Deep Reports — the explanation",
+          "body": "A written report on what your measurements mean, dimension by dimension, with an improvement plan based on your own numbers and before-and-after comparison across re-tests. $6 a month."
+        },
+        {
+          "title": "12-Report Pack — pay once",
+          "body": "For occasional scans: 12 Deep Reports for $9, once, and they never expire."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "PSL rating questions",
+      "body": "What visitors ask before and after a scan."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my photo uploaded?",
+      "answer": "No. The scan runs entirely in your browser: your photo is measured on your device and never uploaded. Only a paid Deep Report sends anything anywhere, and even then it sends the measurement numbers it reads, not the photo. The [privacy policy](/privacy/) has the detail."
+    },
+    {
+      "question": "What do PSL scores mean?",
+      "answer": "PSL scores rate a face from 0 to 8 on the dimensions looksmaxxing communities track: eye spacing, facial symmetry, jawline and overall harmony. A 5 sits at average, a 6 is often called a chadlite, and 7 and above are the top tiers. The chart above shows every tier."
+    },
+    {
+      "question": "How accurate is the score?",
+      "answer": "The measurements are geometric and repeatable: the same photo always gives the same ratios. But a photo is not a face — lighting, angle and expression move the numbers, so treat the score as one measurement of one photo, not a verdict. If a result looks wrong, [write to us](/contact/)."
+    },
+    {
+      "question": "What are hunter eyes?",
+      "answer": "'Hunter eyes' is looksmaxxing slang for deep-set, narrow-set eyes with an upward-tilted outer corner. The tool measures the spacing and symmetry around your eyes as ratios; it does not grade eye shape as a look."
+    },
+    {
+      "question": "Can I get a refund on a plan?",
+      "answer": "Plans are billed through Stripe, and the terms live on the [refund policy](/refund/) page. If a report fails to do what the pricing page describes, tell us what you expected and we will put it right."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Pslscale",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "description": "Free on-device PSL face rating: a 0–8 score, tier label and per-dimension ratios from one front-facing photo.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free scan",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Deep Reports",
+            "price": "6.00",
+            "priceCurrency": "USD",
+            "description": "30 cloud Deep Reports a month; $1 for the first month, new customers only"
+          },
+          {
+            "@type": "Offer",
+            "name": "Deep Reports yearly",
+            "price": "60.00",
+            "priceCurrency": "USD",
+            "description": "30 cloud Deep Reports a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "12-Report Pack",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "12 cloud Deep Reports, one-time, never expire"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Pslscale Refund & Cancellation Policy",
+  "description": "How to cancel a Pslscale plan or ask for a refund: what cancelling stops, what to include in your request, and why the free scan needs no refund.",
+  "h1": "Refunds and cancellations",
+  "heroText": "Pslscale takes payments only for paid plans — Deep Reports and the 12-Report Pack, both built on top of the free PSL score scan. This page explains how to cancel, when to ask for a refund, and what your request should include so it can be handled quickly.",
+  "ctas": [
+    {
+      "label": "Review the plans",
+      "href": "/pricing/",
+      "primary": true
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Cancelling stops the next charge. It does not cut off anything you have already paid for.",
+      "items": [
+        {
+          "title": "Deep Reports monthly and yearly",
+          "body": "Cancel whenever you like from your account. The plan keeps working until the end of the period you paid for, and no renewal is charged after that."
+        },
+        {
+          "title": "12-Report Pack",
+          "body": "A one-time pack has nothing to cancel: it charges once and its reports never expire, so they wait until you use them."
+        }
+      ]
+    },
+    {
+      "id": "requesting-a-refund",
+      "title": "Asking for a refund",
+      "body": "If a charge went through in error, or repeated reports failed to generate, write to us and we will look at it case by case.",
+      "steps": [
+        {
+          "title": "Open the contact form",
+          "body": "Use the [message form on our contact page](/contact/). There is no support phone line or separate support inbox; the form is monitored and is the way every request is handled."
+        },
+        {
+          "title": "Say what happened",
+          "body": "Include the email you paid with, the plan or pack, the date of the charge, and what went wrong — for example, reports that failed to generate or a duplicate charge."
+        },
+        {
+          "title": "Get an answer",
+          "body": "Every request is read and answered. Unused reports and clear billing errors weigh strongly toward a refund; requests about the score itself are judged on what the tool failed to do, not on how you feel about the number."
+        }
+      ]
+    },
+    {
+      "id": "free-scans",
+      "title": "The free scan needs no refund",
+      "body": "Nothing is charged for a free scan. It runs entirely in your browser, your photo never leaves your device, and no account is needed.",
+      "items": [
+        {
+          "title": "What the score is",
+          "body": "A free scan, like the [free PSL score scan](/) on the home page, gives a PSL score from 0 to 8 with its PSL tier label, measured from your eye spacing, facial harmony, canthal tilt and symmetry ratios. It is an automated estimate for looksmaxxing reference, not a verdict."
+        },
+        {
+          "title": "What a Deep Report adds",
+          "body": "A paid Deep Report reads those measurements and explains them in writing: how close your proportions sit to the golden ratio face ideal, how facial symmetry and sexual dimorphism read in your photo, and what training like mewing changes and does not change. See what each plan includes on the [Pslscale pricing page](/pricing/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refunds and cancellations",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pslscale"
+    }
+  }
+}

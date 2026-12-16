@@ -1,0 +1,30 @@
+{
+  "title": "Terms of Service — Pslscale",
+  "description": "Terms of Service for Pslscale: data practices, commitments, and how to reach the operator.",
+  "h1": "Terms of Service",
+  "heroText": "This page states the terms of service for Pslscale. Practices change only after this page is updated.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable Use",
+      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone's rights, and do not run other people's photos through the tool without their consent. Do not attempt to disrupt, overload or reverse-engineer the site, scrape it at scale, or resell its output as your own service. A plan is for one person's use; we may suspend access for misuse."
+    },
+    {
+      "id": "service",
+      "title": "The service",
+      "body": "Pslscale takes one photo you provide of yourself, measures it on your device, and returns a 0–8 score, a tier label and per-dimension ratios. The score is a geometric measurement of one photo for self-tracking. It is not medical or cosmetic advice, it does not judge your worth, and no result is guaranteed to match anyone else's judgment."
+    },
+    {
+      "id": "payments",
+      "title": "Plans, billing and refunds",
+      "body": "Paid plans are billed through the site's payment processor. Subscriptions renew at the stated price until you cancel, and cancelling keeps your access to the end of the paid period; pack credits never expire. Refunds follow the [refund policy](/refund/). The site is independent and is not affiliated with any community or brand it names."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "dateModified": "2026-12-16"
+  }
+}

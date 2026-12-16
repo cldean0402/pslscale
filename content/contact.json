@@ -1,0 +1,38 @@
+{
+  "title": "Contact Pslscale",
+  "description": "Write to Pslscale about a scan result, a plan or a privacy request. The message form reaches the site's owner directly.",
+  "h1": "Contact Pslscale",
+  "heroText": "Use the message form on this page. It goes straight to the person who runs Pslscale.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "write",
+      "title": "What to include",
+      "body": "A few details make a message answerable on the first reply.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Say the lighting and angle of the photo, the score you got, and the score or tier you expected."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Name the plan and, if you have one, the date of the receipt."
+        },
+        {
+          "title": "Privacy and deletion",
+          "body": "Say what you want removed and the email the purchase was made with."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What Pslscale cannot help with",
+      "body": "Pslscale gives geometric measurements and a score. It cannot give medical or cosmetic advice, and it will not rate other people's photos for you."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Pslscale"
+  }
+}

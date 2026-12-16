@@ -1,0 +1,16 @@
+{
+  "name": "Pslscale",
+  "short_name": "Pslscale",
+  "description": "Score your face on the PSL scale (0-8) free in your browser. Facial measurements, per-dimension explanations and improvement tips. Photos never leave your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e9edef",
+  "theme_color": "#e9edef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
