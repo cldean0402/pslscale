@@ -1,0 +1,27 @@
+// The contact page: the form where the eye lands, then what to include and the limits.
+import { Points, Section } from "@/components/Layout";
+import { PageShell } from "@/components/site/SiteChrome";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { ContactForm } from "./ContactForm";
+import type { NativeRouteProps } from "./registry";
+
+export function ContactPage({ route, content, config }: NativeRouteProps) {
+  const t = uiStringsFor(config.language);
+  const write = content.sections.find((section) => section.id === "write");
+  const limits = content.sections.find((section) => section.id === "limits");
+  return (
+    <PageShell config={config} path={route.path}>
+      <Section id="contact-form" level={1} title={content.h1} lead={content.heroText}>
+        <ContactForm strings={t} />
+      </Section>
+      {write ? (
+        <Section id="write" title={write.title} lead={write.body}>
+          <Points items={(write.items ?? []).map((item) => ({ title: item.title, text: item.body }))} />
+        </Section>
+      ) : null}
+      {limits ? <Section id="limits" title={limits.title} lead={limits.body} /> : null}
+    </PageShell>
+  );
+}
+
+export default ContactPage;

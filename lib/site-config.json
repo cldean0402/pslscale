@@ -1,0 +1,1008 @@
+{
+  "title": "Pslscale — Free PSL Face Rating, Explained",
+  "description": "Score your face on the PSL scale (0-8) free in your browser. Facial measurements, per-dimension explanations and improvement tips. Photos never leave your device.",
+  "brandName": "Pslscale",
+  "domain": "pslscale.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Pslscale — Free PSL Face Rating, 0–8 Score Explained",
+      "description": "Get a free PSL scale rating in your browser: one front-facing photo, a 0–8 score with its tier label and per-dimension ratios. Nothing uploads and there is no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "PSL Scale",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "97ffdb4e01f0c10f1698919d8f2d9682609ada609d08a57d4d42a8644ccdd26f",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:05f4315f9e0e2d4a084508e100d7494b6d2b772fe805259bea54134dfcf19bd0",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pslscale Pricing: Free Scans and Pro Plans",
+      "description": "Free on-device scans stay free. Plans buy Deep Reports: written explanations of your measurements. $6 a month, $60 a year, or a $9 pack of 12 that never expires.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "6d51b23c3d8a9ae2d662f26a870d06ec7a5eb12568a2c8ddc82625560ff0cbf9",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:4b14a184ba45f2fc4d57aff5a6e579626c9325c2412fd4893eb84f9c7e906ae6",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Pslscale",
+      "description": "Write to Pslscale about a scan result, a plan or a privacy request. The message form reaches the site's owner directly.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact Pslscale",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "36d08038874cc035f3d28f75f18db3cecdddb7893494627efdf9e2b6c9ef2cb3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:ff05f7efbe361ea56fb183fb1d60295ff1ef158109a927c5f928dc5dc9b7f0ca",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy",
+      "description": "Privacy Policy for Pslscale: data practices, commitments, and how to reach the operator.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6a0a3633e36d5d890693f620927cae04c136189a12de7d876f7620118a082587",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c3a7e907990b9272baf15482ce1fc69d2528bbad19ee6e78feb7ceeba6fbdde8",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service — Pslscale",
+      "description": "Terms of Service for Pslscale: data practices, commitments, and how to reach the operator.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Service",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cf8185861e5f6e22596c17cc975ab5ec46f292a336dbe51ae68c8fe97824c967",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:ee0e801d3df0b8dd5d21ff6af3637df18be79de87c4ff66a0352513b85e426df",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — Pslscale",
+      "description": "Cookie Policy for Pslscale: data practices, commitments, and how to reach the operator.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b3d1ef119a7c8630182a7723040582d80ca11fae40e5de933aa865a77473455b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9988fbe9ec01c50f968e354ca26d1b41a86a0183c11bed421c9cb93e055a0683",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Pslscale Refund & Cancellation Policy",
+      "description": "How to cancel a Pslscale plan or ask for a refund: what cancelling stops, what to include in your request, and why the free scan needs no refund.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Pslscale Refund & Cancellation Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f49aa0b399f5a14e308714efbb0c4fa5d0d8d85aa35cb572c629a672a67eb00f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:26a130cdd57c8dc2f202fdf0452480f841f2275ed2de61dd830101e5833be59f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-16"
+    }
+  ],
+  "nav": [
+    {
+      "label": "PSL Scale",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#e9edef",
+    "surface": "#ffffff",
+    "text": "#14212b",
+    "accent": "#0e6d8c",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "tier-chart",
+      "free-vs-paid",
+      "faq",
+      "closing-echo"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 78,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#e9edef",
+      "surface": "#ffffff",
+      "text": "#14212b",
+      "accent": "#0e6d8c",
+      "secondary": "#465e6d",
+      "gradient": {
+        "angle": 180,
+        "from": "#cfdee3",
+        "to": "#a7c7d1"
+      },
+      "font": "'IBM Plex Sans','Helvetica Neue',Arial,sans-serif",
+      "headingFont": "'IBM Plex Sans','Helvetica Neue',Arial,sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "controls": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "A ruler, not a verdict.",
+      "lede": "Scan a front-facing photo in your browser for a 0–8 PSL score, its tier and every measurement explained — nothing uploads."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "一行紧凑标题带，只放 H1，位于工具框上方，不占首屏三分之一",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "测距卡：整框一个可见边界，上传井占满上半，主按钮在下，结果落在框内同一位置",
+                  "source": "tool",
+                  "capability": "psl-scan",
+                  "motion": "上传井拖入时亮起主色描边；结果落地时刻度尺指针以 400ms 缓动滑到分数位置"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "collapse": "stack",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "三步编号与工具动词同款排版，普通文字尺寸的计数器",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "刻度母题图版，宽度随栏，配一行说明",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dataGrid",
+          "variant": "档位刻度表：每一档一行，分数列与刻度带列并读",
+          "source": "tier-chart",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "cards",
+          "variant": "两栏对账卡：免费通道与 Deep Report 各一张，权益一行带过，无价格墙",
+          "source": "free-vs-paid"
+        },
+        {
+          "type": "faq",
+          "variant": "折叠问答，问题以访客原话措辞",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "收尾呼应：一个动作，用工具自己的动词链接回本页工具",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "标题带：一行 H1，副题不超过一句",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "cards",
+                    "variant": "三栏并排：Free、Deep Reports（月/年切换）、12-Report Pack；推荐档用主色带标记且是唯一实心",
+                    "source": "plans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "分组对比表，推荐档整列着主色的淡色",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "variant": "折叠问答",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾：一行信任说明（安全结账、随时取消、退款条款链接）",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "标题带",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "form",
+                    "variant": "两个字段加一个实心发送按钮，状态行紧随按钮",
+                    "capability": "contact-message",
+                    "children": [
+                      {
+                        "type": "input",
+                        "label": "Your email",
+                        "name": "email",
+                        "required": true,
+                        "inputType": "email"
+                      },
+                      {
+                        "type": "textarea",
+                        "label": "Message",
+                        "name": "message",
+                        "required": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "该写什么、多久回复，短列清单",
+                    "source": "write"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "limits",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "data-categories"
+          },
+          {
+            "type": "prose",
+            "source": "control"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "service"
+          },
+          {
+            "type": "prose",
+            "source": "payments"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cookies"
+          },
+          {
+            "type": "prose",
+            "source": "non-affiliation"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "source": "requesting-a-refund"
+          },
+          {
+            "type": "prose",
+            "source": "free-scans"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "一行紧凑标题带，只放 H1，位于工具框上方，不占首屏三分之一",
+                    "emphasis": "lead"
+                  },
+                  {
+                    "type": "tool",
+                    "variant": "测距卡：整框一个可见边界，上传井占满上半，主按钮在下，结果落在框内同一位置",
+                    "source": "tool",
+                    "capability": "psl-scan",
+                    "motion": "上传井拖入时亮起主色描边；结果落地时刻度尺指针以 400ms 缓动滑到分数位置"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "三步编号与工具动词同款排版，普通文字尺寸的计数器",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "刻度母题图版，宽度随栏，配一行说明",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "dataGrid",
+            "variant": "档位刻度表：每一档一行，分数列与刻度带列并读",
+            "source": "tier-chart",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "variant": "两栏对账卡：免费通道与 Deep Report 各一张，权益一行带过，无价格墙",
+            "source": "free-vs-paid"
+          },
+          {
+            "type": "faq",
+            "variant": "折叠问答，问题以访客原话措辞",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾呼应：一个动作，用工具自己的动词链接回本页工具",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "contact-message",
+      "title": "Send a message to Pslscale",
+      "summary": "Validates and hands the contact form fields to the site's message form endpoint.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ]
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Fields go to the site's own contact endpoint only.",
+      "inputs": [
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Sent confirmation"
+        }
+      ],
+      "states": {
+        "idle": "Form ready, email and message empty",
+        "working": "Sending…",
+        "success": "Message sent — status line confirms",
+        "error": "Invalid email or empty message",
+        "empty": "No message written yet"
+      },
+      "validation": [
+        {
+          "id": "email-format",
+          "rule": "valid email address",
+          "message": "Enter a valid email address"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "One message per submission."
+      },
+      "telemetry": [
+        "contact-message-run"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "psl-scan",
+      "title": "PSL Scale scan",
+      "jtbd": "Given one front-facing photo, detect the face on-device with 478 landmarks, compute PSL dimensions (eye spacing, facial-harmony and symmetry ratios, jawline) and render a 0-8 score with its tier label; the photo is never uploaded.",
+      "inputs": [
+        {
+          "id": "photo",
+          "kind": "file",
+          "label": "Choose photo",
+          "help": "One front-facing photo, measured on your device and never uploaded. QA runs the core job with a real front-facing phone photo from the platform library; the result renders as [data-tool-output] with o",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "a straight-on front-facing selfie JPEG, 1-8 MB, one face, even light"
+          }
+        }
+      ],
+      "output": {
+        "label": "PSL score and dimension readout",
+        "description": "In the tool frame: a 0-8 gauge whose needle lands on the score, the tier label, and one row per dimension (eye spacing, facial harmony, symmetry, jawline) with its measured value, a one-sentence expla"
+      },
+      "acceptance": [
+        {
+          "id": "no-face-error",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "photo",
+              "fixture": "image-png"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "No face detected"
+            }
+          ]
+        },
+        {
+          "id": "sample-scan-success",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "[data-sample-photo]"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "PSL"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-dimension]",
+              "min": 4
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The face-landmark model (@mediapipe/tasks-vision, ev_032) is fetched from the public CDN and runs in the visitor's browser; the photo and every measurement stay on the visitor's device and no network"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Given one front-facing photo, detect the face on-device with 478 landmarks, compute PSL dimensions (eye spacing, facial-harmony and symmetry ratios, jawline) and render a 0-8 score with its tier label; the photo is never uploaded."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "088c3e76c70d9bcfed85487a8198cc5f71ea26ebdd81870159dc80fb5f655c2d",
+  "assetPlan": [
+    {
+      "path": "/images/entities/written-deep-reports.svg",
+      "subject": "Written Deep Reports",
+      "purpose": "",
+      "alt": "Written Deep Reports",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Written Deep Reports",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/price.svg",
+      "subject": "Price",
+      "purpose": "",
+      "alt": "Price",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/renews.svg",
+      "subject": "Renews",
+      "purpose": "",
+      "alt": "Renews",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Renews",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credits-expire.svg",
+      "subject": "Credits expire",
+      "purpose": "",
+      "alt": "Credits expire",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Credits expire",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/best-for.svg",
+      "subject": "Best for",
+      "purpose": "",
+      "alt": "Best for",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Best for",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#E9EDEF;--surface:#FFFFFF;--surface-alt:#F5F7F8;--text:#14212B;--text-quiet:#465E6D;--accent:#0E6D8C;--on-accent:#FFFFFF;--line:#C6D0D6;--radius:6px;--radius-card:10px;--focus-ring:0 0 0 2px #FFFFFF,0 0 0 4px #0E6D8C;}html{background:var(--background);color:var(--text);font-family:'IBM Plex Sans','Helvetica Neue',Arial,sans-serif;}h1,h2,h3{font-weight:600;letter-spacing:-0.01em;}a{color:var(--accent);text-decoration-thickness:1px;}.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);height:52px;font-weight:600;cursor:pointer;}.ss-primary:hover{background:#0A5C77;}.ss-primary:active{background:#094F66;}.ss-primary:focus-visible{box-shadow:var(--focus-ring);outline:none;}.ss-primary[aria-disabled=\"true\"]{opacity:.45;cursor:not-allowed;}.ss-secondary{background:var(--surface);color:var(--text);border:1.5px solid var(--text);border-radius:var(--radius);height:52px;font-weight:600;cursor:pointer;}.ss-secondary:hover{border-color:var(--accent);color:var(--accent);}.ss-secondary:focus-visible{box-shadow:var(--focus-ring);outline:none;}.ss-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-card);}.ss-drop{border:1.5px solid var(--line);border-radius:var(--radius);background:var(--surface-alt);}.ss-drop.is-drag{border-color:var(--accent);border-width:2px;}.ss-file{text-decoration:underline;text-underline-offset:2px;color:var(--accent);}input,select,textarea{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--text);}input:focus-visible,select:focus-visible,textarea:focus-visible{box-shadow:var(--focus-ring);outline:none;border-color:var(--accent);}input[type=range]{appearance:none;height:4px;border-radius:2px;background:var(--line);}input[type=range]::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border-radius:50%;background:var(--accent);}.psl-gauge{--tick:#C6D0D6;--needle:var(--accent);}.psl-gauge [data-needle]{transition:transform .4s cubic-bezier(.3,0,.2,1);}@media (prefers-reduced-motion: reduce){.psl-gauge [data-needle]{transition:none;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "contact-message",
+      "psl-scan"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap"
+  ],
+  "ogImage": "/sample/face-sample.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "PSL Scale",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact Pslscale",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refunds & cancellation",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Pslscale is an independent site and is not affiliated with any community or brand it names. Scores are geometric measurements of one photo — not medical, cosmetic or professional advice."
+}

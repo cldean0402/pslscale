@@ -1,0 +1,183 @@
+{
+  "title": "Pslscale Pricing: Free Scans and Pro Plans",
+  "description": "Free on-device scans stay free. Plans buy Deep Reports: written explanations of your measurements. $6 a month, $60 a year, or a $9 pack of 12 that never expires.",
+  "h1": "Pslscale pricing",
+  "heroText": "The scan itself is free on every plan — the score, tier and ratios cost nothing. These plans buy Deep Reports: the written explanation of your measurements and what to change next.",
+  "ctas": [
+    {
+      "label": "Start a free scan",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Each card includes the free scan; the plans differ in how many Deep Reports you get and how you pay.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "The full on-device scan: 0–8 score, tier label and per-dimension ratios. No account, and your photo never uploads."
+        },
+        {
+          "title": "Deep Reports",
+          "body": "A written Deep Report on what your measurements mean, dimension by dimension, with an improvement plan and before-and-after comparison across re-tests. 30 reports a month. $1 for your first month — new customers only — then $6 a month."
+        },
+        {
+          "title": "Deep Reports yearly",
+          "body": "The same 30 reports a month at $5 a month, billed $60 yearly — two months free."
+        },
+        {
+          "title": "12-Report Pack",
+          "body": "12 Deep Reports for $9, once. They never expire; spend them on any scan, any month."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Everything above the table is the same on every plan. These rows are the differences.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Free",
+          "Deep Reports",
+          "Yearly",
+          "12-Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Written Deep Reports",
+              "None",
+              "30 a month",
+              "30 a month"
+            ]
+          },
+          {
+            "cells": [
+              "Price",
+              "Free",
+              "$1 first month for new customers, then $6 a month",
+              "$5 a month, billed $60 yearly"
+            ]
+          },
+          {
+            "cells": [
+              "Renews",
+              "Never",
+              "Monthly, cancel anytime",
+              "Yearly, cancel anytime"
+            ]
+          },
+          {
+            "cells": [
+              "Credits expire",
+              "—",
+              "End of each month",
+              "End of each month"
+            ]
+          },
+          {
+            "cells": [
+              "Best for",
+              "Trying the scan",
+              "Steady re-testing",
+              "The same reports, cheaper"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Checkout runs on Stripe: card, Apple Pay or Google Pay. Cancel a subscription any time; unused time on a cancelled period is kept to its end."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What exactly is a Deep Report?",
+      "answer": "A written report on your scan's measurements, put together by a stronger cloud model that reads only the numbers your device produced. Your photo never leaves your device. It explains each dimension and gives a plan for what to change. [Try the free scan](/) first."
+    },
+    {
+      "question": "Can I cancel a subscription?",
+      "answer": "Yes, any time. Cancelling keeps your reports and allowance until the end of the period you paid for, and nothing bills after that. To cancel or ask about a charge, [write to us](/contact/) with your receipt date."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "If a report fails to do what the plan cards describe, tell us what you expected and we will put it right. The full terms live on the [refund policy](/refund/) page."
+    },
+    {
+      "question": "Do unused reports roll over?",
+      "answer": "On the monthly and yearly plans, the 30 reports reset at the start of each billing month; unused ones do not roll over. 12-Pack credits never expire, so they wait until you scan."
+    },
+    {
+      "question": "Who gets the $1 first month?",
+      "answer": "New customers only, one time, on the monthly Deep Reports plan. After the first month the plan bills at $6 a month until you cancel."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Pslscale Deep Reports",
+        "description": "Written explanations of Pslscale scan measurements, dimension by dimension, with an improvement plan.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Deep Reports",
+            "price": "6.00",
+            "priceCurrency": "USD",
+            "description": "30 Deep Reports a month; $1 for the first month, new customers only"
+          },
+          {
+            "@type": "Offer",
+            "name": "Deep Reports yearly",
+            "price": "60.00",
+            "priceCurrency": "USD",
+            "description": "30 Deep Reports a month, billed yearly"
+          },
+          {
+            "@type": "Offer",
+            "name": "12-Report Pack",
+            "price": "9.00",
+            "priceCurrency": "USD",
+            "description": "12 Deep Reports, one-time, never expire"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What exactly is a Deep Report?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A written report on your scan's measurements, put together by a stronger cloud model that reads only the numbers your device produced. Your photo never leaves your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, any time. Cancelling keeps your reports and allowance until the end of the period you paid for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If a report fails to do what the plan cards describe, tell us what you expected and we will put it right."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
