@@ -21,4 +21,4 @@ _(none yet)_
 - 2026-12-16 · 首页首屏草稿已通过 self_check_draft（0 findings）但 render_draft 两次被 owner_browser_unavailable:daily_allowance_spent 挡住，首屏从未真正画出；下一阶段（构建/QA）上线前应先补一次首屏渲染确认视觉。 — why: 站长 Cloudflare 浏览器当日配额用尽（设计 turn 2 与 turn 3 各试一次均拒）；草稿源码自检干净，但浏览器级测量（遮挡/裁切/对比度）未跑。 (from run_2b31526b-9b0-design)
 
 ## Lessons
-_(none yet)_
+- 2026-12-17 · pslscale: post-launch re-checks can measure a live deploy older than the shipsite/ tip — check the tip commit (git log / git show) before re-fixing; the not-ready .ss-primary look is owned by components/native/recipe-sty — why: ver_65c551f2 re-check measured 278 hero chars and 1.40:1 button ink that the tree already fixed in commits 9f2eff8/9d208cb; a turn-2 globals.css duplicate of the recipe rule never applied. (from run_387319b3-963)
