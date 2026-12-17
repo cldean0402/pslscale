@@ -18,7 +18,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
   const updated = typeof schema?.dateModified === "string" ? schema.dateModified : null;
   return (
     <PageShell config={config} path={route.path}>
-      <Section id="plans" level={1} title={content.h1} lead={content.heroText}>
+      <Section id="plans" level={1} className="psl-display-head" title={content.h1} lead={content.heroText}>
         {updated ? (
           <p className="psl-date">
             Last updated <time dateTime={updated}>{formatDay(updated)}</time>
@@ -67,7 +67,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
             terms="Billed $60 a year — two months free. Cancel anytime."
             features={[
               "The same 30 reports a month at $5 a month.",
-              "Billed $60 yearly — two months free.",
+              "A year of Deep Reports on one invoice.",
             ]}
             action={
               <span className="psl-comingsoon">

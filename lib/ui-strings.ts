@@ -33,7 +33,7 @@ const primary = {
   scanNotReady: "Choose a photo to scan",
   scanWorking: "Measuring…",
   sampleButton: "Scan the sample photo",
-  sampleHint: "A real public-domain portrait, measured on your device like your own.",
+  sampleHint: "A real public-domain portrait to try.",
   sampleCredit: "Sample photo: official White House portrait by Adam Schultz, public domain.",
   sampleFileName: "Sample portrait (public domain)",
 
@@ -86,7 +86,7 @@ const primary = {
 
   // Tool — privacy note
   privacyNote:
-    "Your photo is measured in your browser and never uploaded. The first scan fetches the face-landmark engine (about 19 MB, then cached); the photo itself never leaves your device.",
+    "Measured in your browser — your photo never uploads. First scan only fetches the engine (~19 MB).",
 
   // Result actions
   downloadCard: "Save the score card",

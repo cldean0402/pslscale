@@ -42,4 +42,16 @@
 
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
+
+  /* The design floor's display step: one step above the section-heading scale
+     (design-direction.md, displayFloorBoost 1). frame-theme.css maps the display
+     token to --step-4; the plan's display step is --step-5. */
+  --text-display: var(--step-5);
+}
+
+/* The page's own h1 (a Section with level={1}) reads at the display size, not
+   the section-heading size. frame.css sets section h1 at --step-4 with zero
+   specificity, so this one rule re-sizes the page title. */
+.psl-display-head h1 {
+  font-size: var(--text-display);
 }

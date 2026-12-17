@@ -13,7 +13,7 @@
     {
       "id": "processors",
       "title": "Processors",
-      "body": "The site keeps almost nothing on a server of its own. A free scan runs entirely in your browser, so no photo and no measurement leaves your device. Two outside services touch data: the payment processor keeps the checkout records for a paid plan, and the cloud model that writes a paid Deep Report receives only your scan's measurement numbers, never your photo."
+      "body": "The site keeps almost nothing on a server of its own — what a scan keeps on your device is described under Your files below. Two outside services touch data: the payment processor keeps the checkout records for a paid plan, and the cloud model that writes a paid Deep Report receives only your scan's measurement numbers, never your photo."
     },
     {
       "id": "retention",
