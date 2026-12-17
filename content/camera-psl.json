@@ -12,27 +12,31 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How a camera-based PSL rating works",
-      "body": "The camera is just the front door. Once a frame exists, the scanner finds 478 facial landmarks in it and scores the geometry they form — the same measurement pass an uploaded photo goes through. Your number is read off three things the PSL scale cares about most:",
-      "items": [
+      "title": "From viewfinder to score: how a camera photo gets rated",
+      "body": "The camera is just the front door. From the moment a frame exists — shot live in this page's scanner or picked from your gallery — the same measurement pass runs, entirely on your device, and the photo is never uploaded:",
+      "steps": [
         {
-          "title": "Facial harmony",
-          "body": "How the proportions between your features hold together — the ratios the PSL community scores first."
+          "title": "Capture or upload",
+          "body": "With the camera preset, the file picker opens your camera first; on a laptop or desktop you can just as well upload an existing photo. Either way the file stays in your browser."
         },
         {
-          "title": "Symmetry",
-          "body": "How closely the left and right halves of the measured face mirror each other."
+          "title": "478 facial landmarks detected",
+          "body": "The engine — MediaPipe's [face landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) — finds the same 478-point landmark set on any face it can read, the points every ratio below is measured from."
         },
         {
-          "title": "Eye area",
-          "body": "The spacing, tilt and surrounding structure around the eyes, read from the landmark positions."
+          "title": "Ratios measured",
+          "body": "Eye spacing, canthal tilt, midface proportion and jaw angle are computed from the landmark geometry, with overall symmetry and harmony read alongside them."
+        },
+        {
+          "title": "Score, tier, breakdown",
+          "body": "The ratios map onto the PSL scale as a 0–8 score and its tier, and every per-feature ratio is shown with its own reading — so you can see exactly what moved the number."
         }
       ]
     },
     {
       "id": "what-the-camera-sees",
-      "title": "What the camera actually sees",
-      "body": "The landmark measurement reads pixels, not faces. It can only score the geometry it can find, so anything that hides or bends that geometry moves the number — even though your face did not change.",
+      "title": "Light, angle and blur: what moves the number",
+      "body": "The landmark measurement reads pixels, not faces. It can only score the geometry it can find, so anything the camera does that hides or bends that geometry moves the number — even though your face did not change between shots.",
       "items": [
         {
           "title": "Lighting",
@@ -46,16 +50,47 @@
           "title": "Image clarity",
           "body": "Blur and motion smear the landmarks the engine anchors to; when it can't place a point precisely, every ratio it computes inherits the error."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The three camera variables, and the fix for each",
+        "columns": [
+          "Camera variable",
+          "What it does to the measurement",
+          "The fix"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Hard side light",
+              "Hides an eye corner or a jaw edge, so symmetry reads lower",
+              "Soft, even light on the whole face"
+            ]
+          },
+          {
+            "cells": [
+              "Tilted or off-centre head",
+              "Turns a symmetric face into an asymmetric photo",
+              "Head square to the lens, both eyes level"
+            ]
+          },
+          {
+            "cells": [
+              "Motion blur",
+              "Smears the landmarks; every ratio inherits the error",
+              "Steady the phone or use a timer"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "camera-quality",
-      "title": "How camera quality affects your score",
+      "title": "Lens physics: distance, focal length, front vs rear camera",
       "body": "Some of what a photo changes is physics, not skill. These are the honest photo factors to know before you blame your bone structure:",
       "items": [
         {
           "title": "Distance and focal length distortion",
-          "body": "Shoot from too close and the lens stretches whatever is nearest — usually the nose. A arm's-length or further shot keeps proportions closer to how people actually see you."
+          "body": "Shoot from too close and the lens stretches whatever is nearest — usually the nose. An arm's-length or further shot keeps proportions closer to how people actually see you."
         },
         {
           "title": "Front camera vs rear camera",
@@ -65,11 +100,42 @@
           "title": "Resolution and compression",
           "body": "Heavy compression and tiny files soften exactly the edges the landmarks need. A sharp, uncompressed original measures more faithfully than a screenshot of one."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Distance, lens and what they do to the geometry",
+        "columns": [
+          "How you shoot",
+          "What the lens does",
+          "What the score reads"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Selfie at arm's length (~30–50 cm)",
+              "The wide front lens stretches whatever is nearest the lens — usually the nose",
+              "Nose and midface ratios skew larger"
+            ]
+          },
+          {
+            "cells": [
+              "Rear camera at arm's length (~1 m)",
+              "Distance keeps proportions close to how people see you",
+              "The most faithful measurement of the three"
+            ]
+          },
+          {
+            "cells": [
+              "Rear camera at 2 m or more",
+              "Perspective compresses: depth flattens, features read smaller",
+              "Slightly compressed ratios, still usable"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "photo-checklist",
-      "title": "Photo checklist for an accurate rating",
+      "title": "Pre-shot checklist for a rating you can trust",
       "body": "Five conditions make the photo disappear and the face show through. Hit all five and a retest measures you, not your camera:",
       "items": [
         {
@@ -97,12 +163,12 @@
     {
       "id": "limits",
       "title": "What a camera score can and cannot tell you",
-      "body": "A rating from one 2D photo is a reading of that photo, not a verdict on your face. Lighting, distance and clarity all leak into the number, which is why a low score from a poor shot is a reason to reshoot — not a conclusion. The scanner is built for private self-checking and re-testing in the PSL community sense; it makes no medical claims and is not fit for professional or evaluative use. The [methodology page](/#how-it-works) states the accuracy limits in full."
+      "body": "A camera score tells you how one frame measured — not what your face is. It can tell you whether the ratios in that photo sit near the tracked proportions, and it is consistent enough to track change between photos shot against the same checklist. It cannot tell you what a better-lit or longer-distance shot would read (that is what a reshoot is for), how you look in motion or in person, or anything medical — the scanner makes no health claims and is not fit for professional or evaluative use. A low number from a close-range selfie is a reason to check the [pre-shot checklist](#photo-checklist) and reshoot, not a conclusion; the [methodology page](/#how-it-works) states the accuracy limits in full."
     },
     {
       "id": "run-it",
-      "title": "Shoot your photo and scan it",
-      "body": "You have the checklist — use it. The camera scanner is at the top of this page: allow camera access or pick a photo, check it against the five conditions, and scan it for your free 0–8 rating. Curious what the number means or what to change next? Read [what the score and tiers mean](/) and start with the free scan's per-dimension explanation."
+      "title": "Shoot and score it now",
+      "body": "The camera scanner is at the top of this page — no account, no upload, nothing to install. Shoot or pick a photo, run it against the [pre-shot checklist](#photo-checklist), and you get the free camera PSL score — 0 to 8 — its tier and the per-feature ratios in seconds, measured on your own device. Curious what each number means before you shoot? The [tier chart](/#tier-chart) walks every score from 0 to 8."
     }
   ],
   "faq": [
