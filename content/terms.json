@@ -19,6 +19,46 @@
       "id": "payments",
       "title": "Plans, billing and refunds",
       "body": "Paid plans are billed through the site's payment processor. Subscriptions renew at the stated price until you cancel, and cancelling keeps your access to the end of the paid period; pack credits never expire. Refunds follow the [refund policy](/refund/). The site is independent and is not affiliated with any community or brand it names."
+    },
+    {
+      "id": "terms",
+      "title": "These terms",
+      "body": "By using Pslscale you agree to these terms. If you do not agree, do not use the site. They cover the free scan and any paid plan you buy."
+    },
+    {
+      "id": "your-content",
+      "title": "Your content",
+      "body": "You keep all rights to the photos you measure. A free scan reads them entirely in your browser, so they are never sent to us; nothing you scan is stored by the site."
+    },
+    {
+      "id": "warranty-boundary",
+      "title": "No warranty",
+      "body": "The service is provided as is and as available, without warranties of any kind. The scan is a geometric measurement of one photo for self-tracking; it is not medical or cosmetic advice, and no result is guaranteed to match anyone else's judgment."
+    },
+    {
+      "id": "liability",
+      "title": "Limitation of liability",
+      "body": "To the extent the law allows, Pslscale is not liable for indirect or consequential loss arising from your use of the site or your reliance on a result. Nothing here limits liability that cannot be limited by law."
+    },
+    {
+      "id": "termination",
+      "title": "Ending your use",
+      "body": "You can stop using the site and cancel a plan at any time; cancelling keeps your access to the end of the paid period. We may suspend access for misuse, as described under Acceptable Use."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Pslscale is independent and is not affiliated with any community, brand or site it names."
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Intellectual property",
+      "body": "The site's name, design, text and code belong to its operator and may not be copied or reused without permission, except for your own scan results, which are yours."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes to these terms",
+      "body": "These terms change only after this page is updated. Continued use of the site after a change means you accept the updated terms."
     }
   ],
   "schema": {

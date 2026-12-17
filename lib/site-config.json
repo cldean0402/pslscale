@@ -838,14 +838,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1004,5 +996,13 @@
       ]
     }
   ],
-  "footerNote": "Pslscale is an independent site and is not affiliated with any community or brand it names. Scores are geometric measurements of one photo — not medical, cosmetic or professional advice."
+  "footerNote": "Pslscale is an independent site and is not affiliated with any community or brand it names. Scores are geometric measurements of one photo — not medical, cosmetic or professional advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }
