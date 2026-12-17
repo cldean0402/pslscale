@@ -29,6 +29,8 @@ export type FaceScanToolProps = {
   offer: PaywallOffer | null;
   /** The tier label for each score 0..8, from the page's own tier chart. */
   tiers: readonly string[];
+  /** Camera preset: the file picker opens the camera first on devices with one. */
+  camera?: boolean;
 };
 
 /** Tell the site's counter one scan started: the free day is capped at 30 per
@@ -54,7 +56,7 @@ async function reportScanStart(onLimit: () => void): Promise<void> {
   }
 }
 
-export function FaceScanTool({ strings: t, offer, tiers }: FaceScanToolProps) {
+export function FaceScanTool({ strings: t, offer, tiers, camera }: FaceScanToolProps) {
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
   const [sampleUsed, setSampleUsed] = useState(false);
@@ -371,6 +373,7 @@ export function FaceScanTool({ strings: t, offer, tiers }: FaceScanToolProps) {
                     type="file"
                     name="photo"
                     accept="image/jpeg,image/png,image/webp"
+                    capture={camera ? "user" : undefined}
                     onChange={(event) => chooseFile(event.target.files?.[0])}
                   />
                 }

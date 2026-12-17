@@ -1,0 +1,122 @@
+{
+  "title": "Camera PSL: How a Camera Rates Your Looks on the PSL Scale",
+  "description": "How a camera rates your looks on the PSL scale: what the lens sees, how photo quality changes your score, and how to shoot a photo for an accurate rating.",
+  "h1": "Camera PSL: How a Camera Rates Your Looks on the PSL Scale",
+  "heroText": "The scanner on this page is the same on-device tool as the homepage, preset to shoot or upload a photo straight from your camera. Take one shot and you get the same 0–8 score, tier and per-dimension breakdown — and the photo never leaves your device.",
+  "ctas": [
+    {
+      "label": "See how the score is built",
+      "href": "/#how-it-works"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a camera-based PSL rating works",
+      "body": "The camera is just the front door. Once a frame exists, the scanner finds 478 facial landmarks in it and scores the geometry they form — the same measurement pass an uploaded photo goes through. Your number is read off three things the PSL scale cares about most:",
+      "items": [
+        {
+          "title": "Facial harmony",
+          "body": "How the proportions between your features hold together — the ratios the PSL community scores first."
+        },
+        {
+          "title": "Symmetry",
+          "body": "How closely the left and right halves of the measured face mirror each other."
+        },
+        {
+          "title": "Eye area",
+          "body": "The spacing, tilt and surrounding structure around the eyes, read from the landmark positions."
+        }
+      ]
+    },
+    {
+      "id": "what-the-camera-sees",
+      "title": "What the camera actually sees",
+      "body": "The landmark measurement reads pixels, not faces. It can only score the geometry it can find, so anything that hides or bends that geometry moves the number — even though your face did not change.",
+      "items": [
+        {
+          "title": "Lighting",
+          "body": "Hard side light or deep shadow can hide an eye corner or a jaw edge, so the measurement reads a different face than the mirror shows."
+        },
+        {
+          "title": "Framing and head angle",
+          "body": "A tilted or off-centre head turns a symmetric face into an asymmetric photo, and the symmetry dimension quietly drops."
+        },
+        {
+          "title": "Image clarity",
+          "body": "Blur and motion smear the landmarks the engine anchors to; when it can't place a point precisely, every ratio it computes inherits the error."
+        }
+      ]
+    },
+    {
+      "id": "camera-quality",
+      "title": "How camera quality affects your score",
+      "body": "Some of what a photo changes is physics, not skill. These are the honest photo factors to know before you blame your bone structure:",
+      "items": [
+        {
+          "title": "Distance and focal length distortion",
+          "body": "Shoot from too close and the lens stretches whatever is nearest — usually the nose. A arm's-length or further shot keeps proportions closer to how people actually see you."
+        },
+        {
+          "title": "Front camera vs rear camera",
+          "body": "Selfie lenses are typically wider-angle, so they exaggerate the same distortion; rear cameras shot at a distance flatter the geometry you are trying to measure."
+        },
+        {
+          "title": "Resolution and compression",
+          "body": "Heavy compression and tiny files soften exactly the edges the landmarks need. A sharp, uncompressed original measures more faithfully than a screenshot of one."
+        }
+      ]
+    },
+    {
+      "id": "photo-checklist",
+      "title": "Photo checklist for an accurate rating",
+      "body": "Five conditions make the photo disappear and the face show through. Hit all five and a retest measures you, not your camera:",
+      "items": [
+        {
+          "title": "Even front lighting",
+          "body": "Soft, level light on the whole face — no hard shadows across the eye area."
+        },
+        {
+          "title": "Eye-level camera",
+          "body": "Lens level with your eyes, not looking up or down at you."
+        },
+        {
+          "title": "Neutral expression",
+          "body": "Relaxed face, no smile — a smile reshapes the lower third the measurement reads."
+        },
+        {
+          "title": "Straight-on framing",
+          "body": "Head square to the camera, both eyes level in the frame."
+        },
+        {
+          "title": "No filters",
+          "body": "Filters and beauty modes alter geometry directly, so the score stops being about you at all."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What a camera score can and cannot tell you",
+      "body": "A rating from one 2D photo is a reading of that photo, not a verdict on your face. Lighting, distance and clarity all leak into the number, which is why a low score from a poor shot is a reason to reshoot — not a conclusion. The scanner is built for private self-checking and re-testing in the PSL community sense; it makes no medical claims and is not fit for professional or evaluative use. The [methodology page](/#how-it-works) states the accuracy limits in full."
+    },
+    {
+      "id": "run-it",
+      "title": "Shoot your photo and scan it",
+      "body": "You have the checklist — use it. The camera scanner is at the top of this page: allow camera access or pick a photo, check it against the five conditions, and scan it for your free 0–8 rating. Curious what the number means or what to change next? Read [what the score and tiers mean](/) and start with the free scan's per-dimension explanation."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the camera scan score differently from uploading a photo?",
+      "answer": "No. It is the same engine and the same measurement pass — shooting in the browser only changes how the photo gets in."
+    },
+    {
+      "question": "Do I have to allow camera access?",
+      "answer": "Only if you want to shoot live. You can instead upload an existing photo taken with any camera, and the scan works identically."
+    },
+    {
+      "question": "Should I retest with a different camera to compare scores?",
+      "answer": "Comparing across cameras compares the cameras too. Retest with the same checklist — ideally the same setup — so the only variable is your face."
+    }
+  ]
+}

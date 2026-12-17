@@ -207,12 +207,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-16"
+    },
+    {
+      "path": "/camera-psl/",
+      "contentKey": "camera-psl",
+      "role": "tool_variant",
+      "title": "Camera PSL: How a Camera Rates Your Looks on the PSL Scale",
+      "description": "How a camera rates your looks on the PSL scale: what the lens sees, how photo quality changes your score, and how to shoot a photo for an accurate rating.",
+      "index": true,
+      "navLabel": "Camera PSL",
+      "lastModified": "2026-12-17",
+      "canonical": "/camera-psl/"
     }
   ],
   "nav": [
     {
       "label": "PSL Scale",
       "href": "/"
+    },
+    {
+      "label": "Camera PSL",
+      "href": "/camera-psl/"
     },
     {
       "label": "Pricing",
@@ -958,6 +973,10 @@
         {
           "label": "PSL Scale",
           "href": "/"
+        },
+        {
+          "label": "Camera PSL",
+          "href": "/camera-psl/"
         },
         {
           "label": "Pricing",
