@@ -9,8 +9,12 @@ export const recipeStyles: string = ":root{--background:#E9EDEF;--surface:#FFFFF
 + ":root{--ss-related:0.75rem;--ss-group:1.25rem;}"
 
 // Skip link: the first focusable element on every page.
-+ ".psl-skip{position:absolute;left:-9999px;top:0;z-index:200;background:var(--surface);color:var(--accent);font-weight:600;padding:12px 20px;border-radius:0 0 var(--radius) 0;text-decoration:none;}"
-+ ".psl-skip:focus{left:0;}"
++ ".psl-skip{position:absolute;top:0;left:0;z-index:200;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;background:var(--surface);color:var(--accent);font-weight:600;padding:12px 20px;border-radius:0 0 var(--radius) 0;text-decoration:none;}"
++ ".psl-skip:focus{width:auto;height:auto;overflow:visible;clip-path:none;}"
+
+// Plan-comparison tables: a column header and a row label keep room for their words at phone width
+// (the page's .ss-scroll wrapper takes the overflow as horizontal scrolling).
++ ".ss-table thead th:not(:empty),.ss-table tbody th[scope=row]{min-inline-size:8.5rem;}"
 
 // The photo well inside the kit's Dropzone.
 + ".psl-well{display:grid;justify-items:center;gap:0.625rem;padding:0.75rem;text-align:center;}"

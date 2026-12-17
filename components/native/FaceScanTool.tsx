@@ -312,7 +312,7 @@ export function FaceScanTool({ strings: t, offer, tiers, camera }: FaceScanToolP
       </div>
       {sampleUsed ? <p className="psl-privacy">{t.sampleCredit}</p> : null}
       <div className="psl-quiet-row">
-        <button type="button" className="psl-quiet" onClick={downloadCard}>
+        <button type="button" className="psl-quiet" data-shipsite-export="png" onClick={downloadCard}>
           {t.downloadCard}
         </button>
         <button type="button" className="psl-quiet" onClick={reset}>

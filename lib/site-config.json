@@ -1016,6 +1016,7 @@
     }
   ],
   "footerNote": "Pslscale is an independent site and is not affiliated with any community or brand it names. Scores are geometric measurements of one photo — not medical, cosmetic or professional advice.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1024,6 +1025,5 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "googleSiteVerification": "9de6zM0vJrC2OhKviIo9xmVHptwYOlesHgswxL-2uLI"
 }
