@@ -1023,5 +1023,7 @@
       "google_sign_in",
       "payment_platform"
     ]
-  }
+  },
+  "attribution": false,
+  "googleSiteVerification": "9de6zM0vJrC2OhKviIo9xmVHptwYOlesHgswxL-2uLI"
 }
