@@ -11,6 +11,31 @@
       "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) — a free scan reads your photo entirely in your own browser, and the photo is never uploaded, so nothing from a free scan reaches us. An anonymous abuse meter — the server keeps a per-day scan count keyed to a one-way hash of a random id your browser holds, never a photo, name or email. Measurement numbers only — a paid Deep Report reads your scan's measurement numbers, and only those numbers are sent to the site's server to write the report. Account email — buying a plan gives us the email your account uses, kept to recognize your entitlements. Payment records — checkout records are kept by the payment processor, not by Pslscale. Contact messages — what you send through the contact form, kept only to answer it. Server logs — standard request logs, kept briefly for security."
     },
     {
+      "id": "processors",
+      "title": "Processors",
+      "body": "The site keeps almost nothing on a server of its own. A free scan runs entirely in your browser, so no photo and no measurement leaves your device. Two outside services touch data: the payment processor keeps the checkout records for a paid plan, and the cloud model that writes a paid Deep Report receives only your scan's measurement numbers, never your photo."
+    },
+    {
+      "id": "retention",
+      "title": "How long we keep things",
+      "body": "Server logs are kept briefly for security. The anonymous per-day scan count is keyed to a one-way hash of a random id your browser holds and carries nothing that identifies you. Contact messages are kept only as long as needed to answer them. The account email behind a paid plan is kept while the plan is active and deleted on request."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Your rights and how to contact us",
+      "body": "You can ask what data is tied to your email, ask for a correction, or ask for deletion. [Write to us](/contact/) with what you need; we answer every request."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "Pslscale is independent and is not affiliated with any community, brand or site it names or compares itself to."
+    },
+    {
+      "id": "your-files",
+      "title": "Your files",
+      "body": "Your photo is the file the tool exists for, and it never leaves your device: the measurement runs in your own browser, nothing is uploaded, and nothing is stored. When you close the tab, the photo is gone."
+    },
+    {
       "id": "control",
       "title": "Your control",
       "body": "The site runs no advertising or tracking. To ask for deletion of anything tied to your email, [write to us](/contact/) and say what to remove."

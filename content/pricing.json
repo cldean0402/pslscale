@@ -1,5 +1,5 @@
 {
-  "title": "Pslscale Pricing: Free Scans and Pro Plans",
+  "title": "PSL Scale Pricing: Free Scans and Pro Plans | Pslscale",
   "description": "Free on-device scans stay free. Plans buy Deep Reports: written explanations of your measurements. $6 a month, $60 a year, or a $9 pack of 12 that never expires.",
   "h1": "Pslscale pricing",
   "heroText": "The scan itself is free on every plan — the score, tier and ratios cost nothing. These plans buy Deep Reports: the written explanation of your measurements and what to change next.",
@@ -120,6 +120,7 @@
   ],
   "schema": {
     "@context": "https://schema.org",
+    "dateModified": "2026-12-16",
     "@graph": [
       {
         "@type": "Product",

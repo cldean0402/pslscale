@@ -5,7 +5,7 @@
 import { Closing, Faq, PlanCard, Plans, Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { PageTable } from "./blocks";
+import { PageTable, formatDay } from "./blocks";
 import type { NativeRouteProps } from "./registry";
 
 export function PricingPage({ route, content, config }: NativeRouteProps) {
@@ -14,9 +14,17 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
   const comparison = content.sections.find((section) => section.id === "comparison");
   const faqSection = content.sections.find((section) => section.id === "faq");
   const freeCta = content.ctas.find((cta) => cta.href === "/")?.label ?? "Start a free scan";
+  const schema = content.schema as { dateModified?: unknown } | undefined;
+  const updated = typeof schema?.dateModified === "string" ? schema.dateModified : null;
   return (
     <PageShell config={config} path={route.path}>
-      <Section id="plans" level={1} title={content.h1} lead={content.heroText} />
+      <Section id="plans" level={1} title={content.h1} lead={content.heroText}>
+        {updated ? (
+          <p className="psl-date">
+            Last updated <time dateTime={updated}>{formatDay(updated)}</time>
+          </p>
+        ) : null}
+      </Section>
       <Section id="plans-cards" title={plans?.title} lead={plans?.body}>
         <Plans periods={{ month: "Monthly", year: "Yearly" }} defaultPeriod="month">
           <PlanCard
