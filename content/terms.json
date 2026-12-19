@@ -18,7 +18,18 @@
     {
       "id": "payments",
       "title": "Plans, billing and refunds",
-      "body": "Paid plans are billed through the site's payment processor. Subscriptions renew at the stated price until you cancel, and cancelling keeps your access to the end of the paid period; pack credits never expire. Refunds follow the [refund policy](/refund/). The site is independent and is not affiliated with any community or brand it names."
+      "body": "Paid plans are billed through the site's payment processor. Subscriptions renew at the stated price until you cancel, and cancelling keeps your access to the end of the paid period; pack credits never expire. Refunds follow the [refund policy](/refund/). The site is independent and is not affiliated with any community or brand it names.",
+      "table": {
+        "caption": "Billing at a glance",
+        "columns": ["What applies", "How it works"],
+        "rows": [
+          { "cells": ["Paid plan", "Billed through the site's payment processor; renews at the stated price until you cancel"] },
+          { "cells": ["Cancel a plan", "Cancelling keeps your access to the end of the paid period"] },
+          { "cells": ["Pack credits", "Never expire"] },
+          { "cells": ["Refunds", "Follow the refund policy"] },
+          { "cells": ["Affiliation", "The site is independent and is not affiliated with any community or brand it names"] }
+        ]
+      }
     },
     {
       "id": "terms",
