@@ -218,6 +218,17 @@
       "navLabel": "Camera PSL",
       "lastModified": "2026-12-17",
       "canonical": "/camera-psl/"
+    },
+    {
+      "path": "/free-psl-rating/",
+      "contentKey": "free-psl-rating",
+      "role": "tool_variant",
+      "title": "Free PSL Rating: Rate Your Face, Photo Never Uploaded",
+      "description": "Rate your face free on the PSL scale: no sign-up, photo never uploaded. Get a 0–8 score, tier label and per-dimension ratios, all processed on your device.",
+      "index": true,
+      "navLabel": "Free PSL Rating",
+      "lastModified": "2026-12-19",
+      "canonical": "/free-psl-rating/"
     }
   ],
   "nav": [
@@ -228,6 +239,10 @@
     {
       "label": "Camera PSL",
       "href": "/camera-psl/"
+    },
+    {
+      "label": "Free PSL Rating",
+      "href": "/free-psl-rating/"
     },
     {
       "label": "Pricing",
