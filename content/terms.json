@@ -39,7 +39,16 @@
     {
       "id": "your-content",
       "title": "Your content",
-      "body": "You keep all rights to the photos you measure. A free scan reads them entirely in your browser, so they are never sent to us; nothing you scan is stored by the site."
+      "body": "You keep all rights to the photos you measure. A free scan reads them entirely in your browser, so they are never sent to us; nothing you scan is stored by the site.",
+      "table": {
+        "caption": "Your photos at a glance",
+        "columns": ["What applies", "How it works"],
+        "rows": [
+          { "cells": ["Your photos", "You keep all rights to the photos you measure"] },
+          { "cells": ["The free scan", "Reads them entirely in your browser, so they are never sent to us"] },
+          { "cells": ["Storage", "Nothing you scan is stored by the site"] }
+        ]
+      }
     },
     {
       "id": "warranty-boundary",
@@ -54,7 +63,16 @@
     {
       "id": "termination",
       "title": "Ending your use",
-      "body": "You can stop using the site and cancel a plan at any time; cancelling keeps your access to the end of the paid period. We may suspend access for misuse, as described under Acceptable Use."
+      "body": "You can stop using the site and cancel a plan at any time; cancelling keeps your access to the end of the paid period. We may suspend access for misuse, as described under Acceptable Use.",
+      "table": {
+        "caption": "Stopping at a glance",
+        "columns": ["What applies", "How it works"],
+        "rows": [
+          { "cells": ["Stop or cancel", "You can stop using the site and cancel a plan at any time"] },
+          { "cells": ["After cancelling", "Your access keeps running to the end of the paid period"] },
+          { "cells": ["Misuse", "We may suspend access, as described under Acceptable Use"] }
+        ]
+      }
     },
     {
       "id": "non-affiliation",
