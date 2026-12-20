@@ -1,0 +1,45 @@
+{
+  "title": "About Pslscale: Who We Are and How to Reach Us",
+  "description": "Who we are behind Pslscale: a free, on-device PSL face rating tool with explained 0–8 scores, why we built it, and how to reach our team.",
+  "h1": "About Pslscale: Who We Are and How to Reach Us",
+  "heroText": "Pslscale is a free photo-based PSL rating tool. One front-facing photo gives you a 0–8 score, a tier label and per-dimension ratios — and every measurement is computed in your own browser, so your photo never leaves your device.",
+  "ctas": [
+    {
+      "label": "Try a free scan",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-we-built-it",
+      "title": "Why we built it",
+      "body": "Most free rating tools hand you a total and stop there. A number with no explanation tells you nothing about what it came from or what could change it — and it asks you to upload a face photo to a server to get it. We built Pslscale to do the opposite: explain each measurement, and keep the photo on your device, because a face photo is not something you should have to hand over to satisfy a curiosity."
+    },
+    {
+      "id": "how-the-rating-works",
+      "title": "How a score is made",
+      "body": "When you scan, your browser detects facial landmarks from your photo and turns them into ratios — eye spacing, lower-face proportions, symmetry — which are mapped onto the PSL scale's 0–8 tiers. The full walkthrough of each measurement, and what each dimension means, lives in the tool's own explanation rather than here."
+    },
+    {
+      "id": "reach-us",
+      "title": "How to reach us",
+      "body": "Questions about a scan, a billing matter or the method behind a measurement go through our [contact page](/contact/). It is the one channel we monitor, and we answer what comes in through it. If you are writing about a charge, the refund and cancellation steps on the [pricing page](/pricing/) tell you what to include."
+    },
+    {
+      "id": "what-it-is-for",
+      "title": "What Pslscale is for",
+      "body": "It is for people re-testing themselves in the PSL community's terms: a private scan you can run again after a stretch of improvement, with numbers and explanations you can actually work from. It is not a medical tool and not a judgment for professional use — it is a measurement you own, on a device you control."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you keep my photo?",
+      "answer": "No. The scan runs entirely in your browser; the photo is never uploaded anywhere. The [privacy policy](/privacy/) documents the local processing in detail."
+    },
+    {
+      "question": "Who reads a Deep Report?",
+      "answer": "A stronger cloud model reads only the numbers your device produced — never the photo itself, which stays with you. That is how the written explanation stays private too."
+    }
+  ]
+}

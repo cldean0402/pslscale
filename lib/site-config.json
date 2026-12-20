@@ -229,6 +229,17 @@
       "navLabel": "Free PSL Rating",
       "lastModified": "2026-12-19",
       "canonical": "/free-psl-rating/"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Pslscale: Who We Are and How to Reach Us",
+      "description": "Who we are behind Pslscale: a free, on-device PSL face rating tool with explained 0–8 scores, why we built it, and how to reach our team.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-20",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -1005,6 +1016,10 @@
         {
           "label": "Contact Pslscale",
           "href": "/contact/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
         },
         {
           "label": "Refunds & cancellation",
