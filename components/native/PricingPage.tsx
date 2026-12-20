@@ -100,6 +100,7 @@ export function PricingPage({ route, content, config }: NativeRouteProps) {
       ) : null}
       {faqSection ? (
         <Section id="faq" title={faqSection.title} lead={faqSection.body}>
+          {faqSection.table ? <PageTable table={faqSection.table} /> : null}
           {content.faq?.length ? <Faq items={content.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} /> : null}
         </Section>
       ) : null}

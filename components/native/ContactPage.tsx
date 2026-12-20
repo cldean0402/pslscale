@@ -1,8 +1,9 @@
 // The contact page: the form where the eye lands, then what to include and the limits.
-import { Points, Section } from "@/components/Layout";
+import { Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { ContactForm } from "./ContactForm";
+import { PageTable } from "./blocks";
 import type { NativeRouteProps } from "./registry";
 
 export function ContactPage({ route, content, config }: NativeRouteProps) {
@@ -16,7 +17,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
       </Section>
       {write ? (
         <Section id="write" title={write.title} lead={write.body}>
-          <Points items={(write.items ?? []).map((item) => ({ title: item.title, text: item.body }))} />
+          {write.table ? <PageTable table={write.table} /> : null}
         </Section>
       ) : null}
       {limits ? (

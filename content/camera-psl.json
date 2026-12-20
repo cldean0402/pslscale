@@ -36,7 +36,7 @@
     {
       "id": "what-the-camera-sees",
       "title": "Light, angle and blur: what moves the number",
-      "body": "The landmark measurement reads pixels, not faces. It can only score the geometry it can find, so anything the camera does that hides or bends that geometry moves the number — even though your face did not change between shots.",
+      "body": "The landmark measurement reads pixels, not faces. It can only score the geometry it can find, so anything the camera does that hides or bends that geometry moves the number — even though your face did not change between shots. The other side of that sensitivity is repeatability: run the same frame twice and the camera PSL score comes back identical, so when the number moves between scans, the frame moved — not the engine.",
       "items": [
         {
           "title": "Lighting",
@@ -136,7 +136,7 @@
     {
       "id": "photo-checklist",
       "title": "Pre-shot checklist for a rating you can trust",
-      "body": "Five conditions make the photo disappear and the face show through. Hit all five and a retest measures you, not your camera:",
+      "body": "Five conditions make the photo disappear and the face show through. Hit all five and a retest measures you, not your camera — the bar any camera PSL score has to clear before two of your numbers can be compared:",
       "items": [
         {
           "title": "Even front lighting",

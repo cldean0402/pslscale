@@ -93,7 +93,45 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Checkout runs on Stripe: card, Apple Pay or Google Pay. Cancel a subscription any time; unused time on a cancelled period is kept to its end."
+      "body": "Checkout runs on Stripe: card, Apple Pay or Google Pay. Cancel a subscription any time; unused time on a cancelled period is kept to its end.",
+      "table": {
+        "caption": "Billing at a glance",
+        "columns": [
+          "Short answer"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "How you pay",
+              "Card, Apple Pay or Google Pay at a Stripe checkout."
+            ]
+          },
+          {
+            "cells": [
+              "Cancelling",
+              "Any time; unused time on a cancelled period runs to its end."
+            ]
+          },
+          {
+            "cells": [
+              "Refunds",
+              "If a report fails to do what the plan cards describe, we put it right — the refund policy page has the terms."
+            ]
+          },
+          {
+            "cells": [
+              "Unused reports",
+              "Monthly and yearly reset at the start of each billing month; 12-Pack credits never expire."
+            ]
+          },
+          {
+            "cells": [
+              "$1 first month",
+              "New customers only, one time, on the monthly Deep Reports plan."
+            ]
+          }
+        ]
+      }
     }
   ],
   "faq": [

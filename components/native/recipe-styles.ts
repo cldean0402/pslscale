@@ -97,4 +97,12 @@ export const recipeStyles: string = ":root{--background:#E9EDEF;--surface:#FFFFF
 + ".ss-table th,.ss-table td{border:1px solid var(--line);padding:0.5rem 0.75rem;text-align:start;vertical-align:top;}"
 + ".ss-table thead th{background:var(--surface-alt);font-weight:600;}"
 + ".ss-table tbody th[scope=row]{font-weight:600;background:var(--surface-alt);}"
-+ ".ss-table caption{caption-side:top;text-align:start;font-weight:600;padding-block:0.5rem;}";
++ ".ss-table caption{caption-side:top;text-align:start;font-weight:600;padding-block:0.5rem;}"
+
+// Section rhythm: one token between every pair of sections. The pairing rule in
+// frame.css zero-pads section-after-section but skips what follows the hero,
+// the updated-date line and the closing band — zero those starts too, so every
+// gap comes from the previous section's own bottom padding.
++ ":is(.ss-hero,.ss-section.ss-band) + .ss-section:not(.ss-band),"
++ ":is(.ss-hero,.ss-section.ss-band) + .psl-date + .ss-section:not(.ss-band),"
++ ".ss-section.ss-band { padding-block-start: 0; }";

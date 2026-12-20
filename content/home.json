@@ -157,7 +157,41 @@
           "title": "12-Report Pack — pay once",
           "body": "For occasional scans: 12 Deep Reports for $9, once, and they never expire."
         }
-      ]
+      ],
+      "table": {
+        "caption": "The measurement is the same on every option",
+        "columns": [
+          "Free scan",
+          "Deep Reports",
+          "12-Report Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "The measurement",
+              "Full: 0–8 score, tier, all ratios",
+              "The same numbers",
+              "The same numbers"
+            ]
+          },
+          {
+            "cells": [
+              "What you pay for",
+              "Nothing",
+              "The written explanation, improvement plan and before-and-after",
+              "The written report, on 12 credits"
+            ]
+          },
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$1 first month, then $6 a month",
+              "$9 once, never expires"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "faq",
