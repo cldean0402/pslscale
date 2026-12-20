@@ -12,7 +12,7 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
   const limits = content.sections.find((section) => section.id === "limits");
   return (
     <PageShell config={config} path={route.path}>
-      <Section id="contact-form" level={1} title={content.h1} lead={content.heroText}>
+      <Section id="contact-form" level={1} className="psl-display-head" title={content.h1} lead={content.heroText}>
         <ContactForm strings={t} />
       </Section>
       {write ? (

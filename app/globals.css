@@ -55,3 +55,11 @@
 .psl-display-head h1 {
   font-size: var(--text-display);
 }
+
+/* The prose measure: frame.css's kit defaults to 80ch, which sets body
+   paragraphs at ~75 characters a line (the design floor wants 45–75).
+   This re-tunes the shared token once; every prose rule in the kit
+   (.ss-flow, hero intro, FAQ answers) and the content grid line read it. */
+:root {
+  --ss-measure: 60ch;
+}
