@@ -5,7 +5,7 @@
 import { Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import homeJson from "../../content/home.json";
+import cameraJson from "../../content/camera-psl.json";
 import { PageTable, formatDay, tiersOfTable } from "./blocks";
 import { FaceScanTool } from "./FaceScanTool";
 import type { NativeRouteProps } from "./registry";
@@ -13,10 +13,10 @@ import type { PageTable as PageTableShape } from "@/lib/content";
 
 export function FreePslRatingPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
-  // The tier labels live on the home page's tier chart; this page's tool needs
-  // them to name each score, so they are read from there, never duplicated.
+  // The tier chart lives on the Camera PSL guide page; this page's tool needs
+  // its tier labels to name each score, so they are read from there, never duplicated.
   const tiers = tiersOfTable(
-    (homeJson.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
+    (cameraJson.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
   );
   return (
     <PageShell config={config} path={route.path}>

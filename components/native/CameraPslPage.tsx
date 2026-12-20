@@ -4,7 +4,6 @@
 import { Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import homeJson from "../../content/home.json";
 import { PageTable, formatDay, tiersOfTable } from "./blocks";
 import { FaceScanTool } from "./FaceScanTool";
 import type { NativeRouteProps } from "./registry";
@@ -12,10 +11,10 @@ import type { PageTable as PageTableShape } from "@/lib/content";
 
 export function CameraPslPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
-  // The tier labels live on the home page's tier chart; this page's tool needs
-  // them to name each score, so they are read from there, never duplicated.
+  // The tier chart lives on this page; the tool's tier labels are read from it,
+  // never duplicated.
   const tiers = tiersOfTable(
-    (homeJson.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
+    (content.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
   );
   return (
     <PageShell config={config} path={route.path}>
