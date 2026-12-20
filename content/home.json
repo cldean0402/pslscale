@@ -2,7 +2,7 @@
   "title": "Pslscale — Free PSL Face Rating, 0–8 Score Explained",
   "description": "Get a free PSL scale rating in your browser: one front-facing photo, a 0–8 score with its tier label and per-dimension ratios. Nothing uploads and there is no sign-up.",
   "h1": "PSL Scale: Free Face Rating",
-  "heroText": "This tool reads one front-facing photo in your browser, measures facial symmetry, eye spacing ratio and jawline proportions, and returns a 0–8 PSL score with its tier label. The photo never leaves your device, there is no sign-up, and the scan is free.",
+  "heroText": "Pslscale reads one front-facing photo in your browser, measures facial symmetry, eye spacing ratio and jawline proportions, and returns a 0–8 PSL score with its tier label. The photo never leaves your device, there is no sign-up, and the scan is free.",
   "ctas": [
     {
       "label": "Scan my face",
@@ -24,7 +24,7 @@
     {
       "id": "how-it-works",
       "title": "How the rating works",
-      "body": "One photo is all the tool asks for. Four steps turn it into a score you can read, and every step happens in your browser.",
+      "body": "One photo is all the tool asks for. Four steps turn it into a score you can read, and every step happens in your browser. Pslscale runs the same four steps on every photo, so a re-test measures change, not a different method.",
       "steps": [
         {
           "title": "One front-facing photo",
@@ -32,11 +32,11 @@
         },
         {
           "title": "478 landmarks, measured on your device",
-          "body": "Your browser detects 478 facial landmarks and turns them into measurements: eye spacing ratio, midface and jaw proportions, and an overall facial symmetry score."
+          "body": "Your browser detects 478 facial landmarks — the same point set [MediaPipe's Face Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) publishes — and turns them into measurements: eye spacing ratio, midface and jaw proportions, and an overall facial symmetry score."
         },
         {
           "title": "Ratios become a PSL score",
-          "body": "The measurements are compared against the proportions the PSL rating scale tracks and mapped to a 0–8 score with a tier label — the same scale used across looksmaxxing communities."
+          "body": "The measurements are compared against the proportions the PSL rating scale tracks and mapped to a 0–8 score with a tier label — the same scale used across [looksmaxxing communities](https://en.wikipedia.org/wiki/Looksmaxxing)."
         },
         {
           "title": "Read the breakdown",
@@ -47,7 +47,7 @@
     {
       "id": "tier-chart",
       "title": "The PSL scale chart",
-      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart the tool scores against; the labels follow the usage of PSL rating communities such as r/truerateme.",
+      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart the tool scores against; the labels follow the usage of PSL rating communities such as [r/truerateme](https://www.reddit.com/r/truerateme/). Pslscale publishes the whole chart so you can read any score the tool returns against it, tier by tier, instead of taking the number on faith.",
       "table": {
         "caption": "PSL score tiers, 0 to 8",
         "columns": [
@@ -143,7 +143,7 @@
     {
       "id": "free-vs-paid",
       "title": "Free scan and Deep Reports",
-      "body": "The scan is free and complete: score, tier and every ratio, computed on your device with no sign-up. The paid plans add the written layer on top of the same numbers.",
+      "body": "The scan is free and complete: score, tier and every ratio, computed on your device with no sign-up. The paid plans add the written layer on top of the same numbers. Pslscale never gates the measurement itself: a paid plan buys the written explanation of the same numbers, never a more accurate score.",
       "items": [
         {
           "title": "Free — the full scan",
