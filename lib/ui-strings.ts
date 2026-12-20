@@ -115,6 +115,7 @@ const primary = {
   contactError: "That did not go through. Check your connection and try again.",
   contactInvalid: "Add your email and a short message first.",
   faqTitle: "Common questions",
+  aboutRelated: "Who we are: read about the team behind Pslscale on the about page.",
 
   // Closing echo
   closingTitle: "Score a photo in your browser",

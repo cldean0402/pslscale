@@ -19,7 +19,13 @@ export function ContactPage({ route, content, config }: NativeRouteProps) {
           <Points items={(write.items ?? []).map((item) => ({ title: item.title, text: item.body }))} />
         </Section>
       ) : null}
-      {limits ? <Section id="limits" title={limits.title} lead={limits.body} /> : null}
+      {limits ? (
+        <Section id="limits" title={limits.title} lead={limits.body}>
+          <p className="psl-free-note">
+            <a href="/about/">{t.aboutRelated}</a>
+          </p>
+        </Section>
+      ) : null}
     </PageShell>
   );
 }
