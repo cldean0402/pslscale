@@ -5,7 +5,7 @@ import { Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import homeJson from "../../content/home.json";
-import { PageTable, tiersOfTable } from "./blocks";
+import { PageTable, formatDay, tiersOfTable } from "./blocks";
 import { FaceScanTool } from "./FaceScanTool";
 import type { NativeRouteProps } from "./registry";
 import type { PageTable as PageTableShape } from "@/lib/content";
@@ -22,6 +22,11 @@ export function CameraPslPage({ route, content, config }: NativeRouteProps) {
       <HeroTool id="psl-scan" title={content.h1} intro={content.heroText}>
         <FaceScanTool strings={t} offer={null} tiers={tiers} camera />
       </HeroTool>
+      {route.lastModified ? (
+        <p className="psl-date">
+          Last updated <time dateTime={route.lastModified}>{formatDay(route.lastModified)}</time>
+        </p>
+      ) : null}
       {content.sections.map((section) => (
         <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
           {section.steps?.length ? (

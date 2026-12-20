@@ -86,15 +86,15 @@
     {
       "id": "camera-quality",
       "title": "Lens physics: distance, focal length, front vs rear camera",
-      "body": "Some of what a photo changes is physics, not skill. These are the honest photo factors to know before you blame your bone structure:",
+      "body": "Some of what a photo changes is physics, not skill. None of it is a quirk of this scanner: the same physics acts on every camera PSL measurement, which is why the checklist below — not the device — decides whether two of your scores can be compared. These are the honest photo factors to know before you blame your bone structure:",
       "items": [
         {
           "title": "Distance and focal length distortion",
-          "body": "Shoot from too close and the lens stretches whatever is nearest — usually the nose. An arm's-length or further shot keeps proportions closer to how people actually see you."
+          "body": "Shoot from too close and the lens stretches whatever is nearest — usually the nose. An arm's-length or further shot keeps proportions closer to how people actually see you. Photographers call the effect [perspective distortion](https://en.wikipedia.org/wiki/Perspective_distortion_%28photography%29), and it is a property of distance, not of your face."
         },
         {
           "title": "Front camera vs rear camera",
-          "body": "Selfie lenses are typically wider-angle, so they exaggerate the same distortion; rear cameras shot at a distance flatter the geometry you are trying to measure."
+          "body": "Selfie lenses are typically wider-angle, so they exaggerate the same distortion; rear cameras shot at a distance flatter the geometry you are trying to measure. The effect is measurable, not anecdotal: facial-plastic-surgery researchers found short-distance selfies distort the nose [by a measurable amount](https://pubmed.ncbi.nlm.nih.gov/29494735/)."
         },
         {
           "title": "Resolution and compression",

@@ -10,7 +10,7 @@ export const recipeStyles: string = ":root{--background:#E9EDEF;--surface:#FFFFF
 
 // Skip link: the first focusable element on every page.
 + ".psl-skip{position:absolute;top:0;left:0;z-index:200;clip-path:inset(50%);white-space:nowrap;background:var(--surface);color:var(--accent);font-weight:600;padding:12px 20px;border-radius:0 0 var(--radius) 0;text-decoration:none;}"
-+ ".psl-skip:focus{clip-path:none;}"
++ ".psl-skip:focus{clip-path:none;position:static;margin:0.5rem 1rem 0;}"
 
 // Plan-comparison tables: a column header and a row label keep room for their words at phone width
 // (the page's .ss-scroll wrapper takes the overflow as horizontal scrolling).
@@ -22,6 +22,11 @@ export const recipeStyles: string = ":root{--background:#E9EDEF;--surface:#FFFFF
 + ".psl-well-text{font-weight:600;}"
 + ".psl-file-name{font-size:0.875rem;color:var(--text-muted);overflow-wrap:anywhere;}"
 + ".psl-file-preview{max-inline-size:100%;max-block-size:8.5rem;border-radius:var(--radius);}"
+
+// The planned ranging-geometry figure beside the how-it-works steps.
++ ".psl-figure{margin:var(--ss-group) 0 0;}"
++ ".psl-figure img{display:block;max-inline-size:100%;height:auto;border:1px solid var(--line);border-radius:var(--radius-card);}"
++ ".psl-figure figcaption{font-size:0.875rem;color:var(--text-muted);margin-top:0.5rem;}"
 
 // The quiet sample control and the result's quiet actions (44px target).
 + ".psl-quiet{display:inline-flex;align-items:center;min-block-size:44px;padding:0.25rem 0.25rem;background:none;border:none;color:var(--accent);font:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}"

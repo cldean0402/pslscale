@@ -1,1 +1,18 @@
-{}
+{
+  "/images/psl-range-figure.png": {
+    "width": 640,
+    "height": 400,
+    "variants": [
+      {
+        "src": "/images/derived/psl-range-figure.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/psl-range-figure.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}
