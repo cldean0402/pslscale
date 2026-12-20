@@ -47,98 +47,7 @@
     {
       "id": "tier-chart",
       "title": "The PSL scale chart",
-      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart the tool scores against; the labels follow the usage of PSL rating communities such as [r/truerateme](https://www.reddit.com/r/truerateme/). Pslscale publishes the whole chart so you can read any score the tool returns against it, tier by tier, instead of taking the number on faith.",
-      "table": {
-        "caption": "PSL score tiers, 0 to 8",
-        "columns": [
-          "Score",
-          "Tier label",
-          "How the scale reads it"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "0",
-              "Floor of the scale",
-              "Rarely given; ratings start in practice at 1"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-0"
-          },
-          {
-            "cells": [
-              "1",
-              "Very unattractive",
-              "Well below the proportions the scale rewards"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-1"
-          },
-          {
-            "cells": [
-              "2",
-              "Unattractive",
-              "Multiple dimensions sit far from the tracked proportions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-2"
-          },
-          {
-            "cells": [
-              "3",
-              "Below average",
-              "Noticeably under the average face"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-3"
-          },
-          {
-            "cells": [
-              "4",
-              "Low average",
-              "Close to average, with clear deductions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-4"
-          },
-          {
-            "cells": [
-              "5",
-              "Average — the median face",
-              "The middle of the scale; most faces land here"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-5"
-          },
-          {
-            "cells": [
-              "6",
-              "High-tier normie, often called a chadlite",
-              "Above average on several dimensions at once"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-6"
-          },
-          {
-            "cells": [
-              "7",
-              "Chad",
-              "Strong on most dimensions the scale tracks"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-7"
-          },
-          {
-            "cells": [
-              "8",
-              "Gigachad",
-              "Top of the scale; near-ceiling proportions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-8"
-          }
-        ]
-      }
+      "body": "PSL scores run from 0 to 8, and each score maps to a tier label — the same chart every scan is scored against. The [full PSL scale chart](/camera-psl/#tier-chart) lists every tier from 0 to 8 with what the scale reads it as."
     },
     {
       "id": "free-vs-paid",
@@ -157,41 +66,7 @@
           "title": "12-Report Pack — pay once",
           "body": "For occasional scans: 12 Deep Reports for $9, once, and they never expire."
         }
-      ],
-      "table": {
-        "caption": "The measurement is the same on every option",
-        "columns": [
-          "Free scan",
-          "Deep Reports",
-          "12-Report Pack"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "The measurement",
-              "Full: 0–8 score, tier, all ratios",
-              "The same numbers",
-              "The same numbers"
-            ]
-          },
-          {
-            "cells": [
-              "What you pay for",
-              "Nothing",
-              "The written explanation, improvement plan and before-and-after",
-              "The written report, on 12 credits"
-            ]
-          },
-          {
-            "cells": [
-              "Price",
-              "$0",
-              "$1 first month, then $6 a month",
-              "$9 once, never expires"
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "id": "faq",
@@ -206,7 +81,7 @@
     },
     {
       "question": "What do PSL scores mean?",
-      "answer": "PSL scores rate a face from 0 to 8 on the dimensions looksmaxxing communities track: eye spacing, facial symmetry, jawline and overall harmony. A 5 sits at average, a 6 is often called a chadlite, and 7 and above are the top tiers. The chart above shows every tier."
+      "answer": "PSL scores rate a face from 0 to 8 on the dimensions looksmaxxing communities track: eye spacing, facial symmetry, jawline and overall harmony. A 5 sits at average, a 6 is often called a chadlite, and 7 and above are the top tiers. The [full chart](/camera-psl/#tier-chart) shows every tier."
     },
     {
       "question": "How accurate is the score?",

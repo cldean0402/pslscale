@@ -2,13 +2,19 @@
 import { Closing, Faq, HeroTool, inline, Points, Section } from "@/components/Layout";
 import { PageShell } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
+import cameraJson from "../../content/camera-psl.json";
+import type { PageTable as PageTableShape } from "@/lib/content";
 import { PageTable, formatDay, tiersOfTable } from "./blocks";
 import { FaceScanTool } from "./FaceScanTool";
 import type { NativeRouteProps } from "./registry";
 
 export function HomePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
-  const tiers = tiersOfTable(content.sections.find((section) => section.id === "tier-chart")?.table);
+  // The full tier chart lives on the Camera PSL guide page (moved there to keep
+  // the home page short); the tool's tier labels are read from it, never duplicated.
+  const tiers = tiersOfTable(
+    (cameraJson.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
+  );
   const schema = content.schema as { dateModified?: unknown } | undefined;
   const updated = typeof schema?.dateModified === "string" ? schema.dateModified : null;
   return (
@@ -26,18 +32,6 @@ export function HomePage({ route, content, config }: NativeRouteProps) {
           {section.id === "tool" ? <p>{inline(section.body)}</p> : null}
           {section.steps?.length ? (
             <Points items={section.steps.map((step) => ({ title: step.title, text: step.body }))} ordered />
-          ) : null}
-          {section.id === "how-it-works" ? (
-            <figure className="psl-figure">
-              <img
-                src="/images/psl-range-figure.png"
-                width={640}
-                height={400}
-                loading="lazy"
-                alt="Abstract ranging geometry: the measured points on a face outline and the lines between them"
-              />
-              <figcaption>The ranging geometry the score is measured from: points on the face, and the lines between them.</figcaption>
-            </figure>
           ) : null}
           {section.items?.length ? (
             <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
