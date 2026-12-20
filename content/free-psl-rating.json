@@ -12,7 +12,7 @@
   "sections": [
     {
       "id": "what-is-free-psl-rating",
-      "title": "What a free PSL rating is here",
+      "title": "What makes this rating free",
       "body": "A free PSL rating on Pslscale is the complete measurement pass, with nothing held back behind a paywall and nothing asked of you first. There is no account to create, no questionnaire to fill in, no email to hand over and no watermark-locked result: you bring one front-facing photo and the tool returns the same 0–8 score, tier label and per-dimension ratios that any scan on this site produces. The difference from most free raters is where the work happens. Nothing is sent anywhere for processing — the scan runs entirely in your browser, on your own device — so this page is built for the searcher who wants a PSL score without uploading a photo to a server. If you have ever abandoned a rating tool at the sign-up screen, or hesitated to post your face somewhere public just to get a number, this flow is the answer to that hesitation: full result, zero cost, zero exposure."
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "id": "faq",
-      "title": "Free PSL rating FAQ",
+      "title": "Questions about rating free",
       "body": "",
       "items": [
         {
