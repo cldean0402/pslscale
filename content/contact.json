@@ -9,20 +9,32 @@
       "id": "write",
       "title": "What to include",
       "body": "A few details make a message answerable on the first reply.",
-      "items": [
-        {
-          "title": "A result that looks wrong",
-          "body": "Say the lighting and angle of the photo, the score you got, and the score or tier you expected."
-        },
-        {
-          "title": "A plan or billing question",
-          "body": "Name the plan and, if you have one, the date of the receipt."
-        },
-        {
-          "title": "Privacy and deletion",
-          "body": "Say what you want removed and the email the purchase was made with."
-        }
-      ]
+      "table": {
+        "caption": "What to include, by topic",
+        "columns": [
+          "What to include"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A result that looks wrong",
+              "The lighting and angle of the photo, the score you got, and the score or tier you expected."
+            ]
+          },
+          {
+            "cells": [
+              "A plan or billing question",
+              "The plan and, if you have one, the date of the receipt."
+            ]
+          },
+          {
+            "cells": [
+              "Privacy and deletion",
+              "What you want removed and the email the purchase was made with."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "limits",
