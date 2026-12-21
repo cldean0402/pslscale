@@ -33,9 +33,10 @@ export function FreePslRatingPage({ route, content, config }: NativeRouteProps) 
           {section.steps?.length ? (
             <Points items={section.steps.map((step) => ({ title: step.title, text: step.body }))} ordered />
           ) : null}
-          {section.id === "faq" && section.items?.length ? (
-            <Faq items={section.items.map((item) => ({ question: item.title, answer: item.body }))} />
-          ) : section.items?.length ? (
+          {/* This page's frozen copy must all render visible: section items
+              (the Q&A pair included) come out as points, never as collapsed
+              answers. content.faq is empty here. */}
+          {section.items?.length ? (
             <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
           ) : null}
           {section.table ? <PageTable table={section.table} /> : null}
