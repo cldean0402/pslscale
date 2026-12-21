@@ -167,104 +167,13 @@
     },
     {
       "id": "tier-chart",
-      "title": "The PSL scale chart",
-      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart the tool scores against; the labels follow the usage of PSL rating communities such as [r/truerateme](https://www.reddit.com/r/truerateme/). Pslscale publishes the whole chart so you can read any score the tool returns against it, tier by tier, instead of taking the number on faith.",
-      "table": {
-        "caption": "PSL score tiers, 0 to 8",
-        "columns": [
-          "Score",
-          "Tier label",
-          "How the scale reads it"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "0",
-              "Floor of the scale",
-              "Rarely given; ratings start in practice at 1"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-0"
-          },
-          {
-            "cells": [
-              "1",
-              "Very unattractive",
-              "Well below the proportions the scale rewards"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-1"
-          },
-          {
-            "cells": [
-              "2",
-              "Unattractive",
-              "Multiple dimensions sit far from the tracked proportions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-2"
-          },
-          {
-            "cells": [
-              "3",
-              "Below average",
-              "Noticeably under the average face"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-3"
-          },
-          {
-            "cells": [
-              "4",
-              "Low average",
-              "Close to average, with clear deductions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-4"
-          },
-          {
-            "cells": [
-              "5",
-              "Average — the median face",
-              "The middle of the scale; most faces land here"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-5"
-          },
-          {
-            "cells": [
-              "6",
-              "High-tier normie, often called a chadlite",
-              "Above average on several dimensions at once"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-6"
-          },
-          {
-            "cells": [
-              "7",
-              "Chad",
-              "Strong on most dimensions the scale tracks"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-7"
-          },
-          {
-            "cells": [
-              "8",
-              "Gigachad",
-              "Top of the scale; near-ceiling proportions"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "tier-8"
-          }
-        ]
-      }
+      "title": "Where a camera score lands on the scale",
+      "body": "The full [PSL scale chart](/#tier-chart) lives on the home page, next to the scanner that scores against it: every tier from 0 to 8, from the floor of the scale to the top, with how the scale reads each one. Read a camera score against it with the shot in mind — a close-range selfie tends to read lower than the same face at arm's length or beyond — so a tier is a verdict on the photo first and the face second. If the tier surprises you, run the [pre-shot checklist](#photo-checklist) and reshoot before you take the number as read."
     },
     {
       "id": "run-it",
       "title": "Shoot and score it now",
-      "body": "The camera scanner is at the top of this page — no account, no upload, nothing to install. Shoot or pick a photo, run it against the [pre-shot checklist](#photo-checklist), and you get the free camera PSL score — 0 to 8 — its tier and the per-feature ratios in seconds, measured on your own device. Curious what each number means before you shoot? The [tier chart](#tier-chart) walks every score from 0 to 8. No camera shot to hand? The [free PSL rating page](/free-psl-rating/) runs the same scan on any photo, no sign-up."
+      "body": "The camera scanner is at the top of this page — no account, no upload, nothing to install. Shoot or pick a photo, run it against the [pre-shot checklist](#photo-checklist), and you get the free camera PSL score — 0 to 8 — its tier and the per-feature ratios in seconds, measured on your own device. No camera shot to hand? The [free PSL rating](/free-psl-rating/) runs the same scan on any photo, no sign-up. When you are ready, the scanner is right here: [shoot and score it now](#psl-scan)."
     }
   ],
   "faq": [

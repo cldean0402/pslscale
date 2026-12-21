@@ -8,13 +8,15 @@ import { PageTable, formatDay, tiersOfTable } from "./blocks";
 import { FaceScanTool } from "./FaceScanTool";
 import type { NativeRouteProps } from "./registry";
 import type { PageTable as PageTableShape } from "@/lib/content";
+import homeJson from "../../content/home.json";
 
 export function CameraPslPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
-  // The tier chart lives on this page; the tool's tier labels are read from it,
-  // never duplicated.
+  // The tier chart now lives on the home page; this page carries a short
+  // camera-angle summary that links back to it, and the tool's tier labels are
+  // read from the home chart, never duplicated.
   const tiers = tiersOfTable(
-    (content.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
+    (homeJson.sections?.find((section) => section.id === "tier-chart")?.table ?? null) as PageTableShape | null,
   );
   return (
     <PageShell config={config} path={route.path}>
