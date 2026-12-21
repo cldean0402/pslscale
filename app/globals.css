@@ -63,3 +63,12 @@
 :root {
   --ss-measure: 60ch;
 }
+
+/* A section's lead sits in .ss-head, whose own width token is the wide
+   heading measure (frame.css: 880px) — the one prose the kit leaves
+   unmeasured. This brings lead paragraphs onto the body copy's measure;
+   the 42rem cap keeps the longest lines inside the 45–75 characters a
+   line reads at, which 60ch alone does not on the legal pages. */
+.ss-head > .ss-lead {
+  max-inline-size: min(var(--ss-measure), 42rem);
+}

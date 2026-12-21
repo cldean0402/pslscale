@@ -24,7 +24,7 @@
     {
       "id": "how-it-works",
       "title": "How the rating works",
-      "body": "One photo is all the tool asks for. Four steps turn it into a score you can read, and every step happens in your browser. Pslscale runs the same four steps on every photo, so a re-test measures change, not a different method.",
+      "body": "One photo is all the tool asks for. Four steps turn it into a score you can read, and every step happens in your browser. Pslscale runs the same four steps on every photo, so a re-test measures change, not a different method. Facial symmetry — how evenly the left and right halves of a face match — is one of the proportions the scale tracks; [the facial symmetry entry](https://en.wikipedia.org/wiki/Facial_symmetry) covers what the term means and why raters weight it.",
       "steps": [
         {
           "title": "One front-facing photo",

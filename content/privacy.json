@@ -8,7 +8,37 @@
     {
       "id": "data-categories",
       "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) — a free scan reads your photo entirely in your own browser, and the photo is never uploaded, so nothing from a free scan reaches us. An anonymous abuse meter — the server keeps a per-day scan count keyed to a one-way hash of a random id your browser holds, never a photo, name or email. Measurement numbers only — a paid Deep Report reads your scan's measurement numbers, and only those numbers are sent to the site's server to write the report. Account email — buying a plan gives us the email your account uses, kept to recognize your entitlements. Payment records — checkout records are kept by the payment processor, not by Pslscale. Contact messages — what you send through the contact form, kept only to answer it. Server logs — standard request logs, kept briefly for security."
+      "body": "This site processes the following categories of data:",
+      "items": [
+        {
+          "title": "What a visitor gives the tool",
+          "body": "Files, text, settings — a free scan reads your photo entirely in your own browser, and the photo is never uploaded, so nothing from a free scan reaches us."
+        },
+        {
+          "title": "An anonymous abuse meter",
+          "body": "The server keeps a per-day scan count keyed to a one-way hash of a random id your browser holds, never a photo, name or email."
+        },
+        {
+          "title": "Measurement numbers only",
+          "body": "A paid Deep Report reads your scan's measurement numbers, and only those numbers are sent to the site's server to write the report."
+        },
+        {
+          "title": "Account email",
+          "body": "Buying a plan gives us the email your account uses, kept to recognize your entitlements."
+        },
+        {
+          "title": "Payment records",
+          "body": "Checkout records are kept by the payment processor, not by Pslscale."
+        },
+        {
+          "title": "Contact messages",
+          "body": "What you send through the contact form, kept only to answer it."
+        },
+        {
+          "title": "Server logs",
+          "body": "Standard request logs, kept briefly for security."
+        }
+      ]
     },
     {
       "id": "processors",

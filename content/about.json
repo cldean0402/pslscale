@@ -41,5 +41,11 @@
       "question": "Who reads a Deep Report?",
       "answer": "A stronger cloud model reads only the numbers your device produced — never the photo itself, which stays with you. That is how the written explanation stays private too."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "About Pslscale",
+    "dateModified": "2026-12-17"
+  }
 }
