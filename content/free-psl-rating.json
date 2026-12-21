@@ -28,7 +28,7 @@
     {
       "id": "score-and-ratios",
       "title": "The 0–8 score, the tier, and what is measured",
-      "body": "Your score lands on the 0–8 PSL scale with a tier label — the [tier chart](/camera-psl/#tier-chart) walks through it score by score — and it is computed, not guessed: each dimension below is shown with its own reading so you can see what moved the number, all measured from the one 478-point landmark set, so the outputs are consistent by construction.",
+      "body": "Your score lands on the 0–8 PSL scale with a tier label — the [tier chart](/#tier-chart) walks through it score by score — and it is computed, not guessed: each dimension below is shown with its own reading so you can see what moved the number, all measured from the one 478-point landmark set, so the outputs are consistent by construction.",
       "items": [
         {
           "title": "Eye distance ratio",

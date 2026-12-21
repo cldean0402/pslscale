@@ -47,7 +47,98 @@
     {
       "id": "tier-chart",
       "title": "The PSL scale chart",
-      "body": "PSL scores run from 0 to 8, and each score maps to a tier label — the same chart every scan is scored against. The [full PSL scale chart](/camera-psl/#tier-chart) lists every tier from 0 to 8 with what the scale reads it as."
+      "body": "PSL scores run from 0 to 8, and each score maps to a tier label. This is the psl scale chart every scan here is scored against; the labels follow the usage of PSL rating communities such as [r/truerateme](https://www.reddit.com/r/truerateme/). Read any score the tool returns against the chart below, tier by tier, instead of taking the number on faith — and if a photo's shot conditions worry you, the [camera PSL guide](/camera-psl/) covers how the camera moves the number. Want to try it? The [free PSL rating](/free-psl-rating/) runs the same scan on any photo, no sign-up.",
+      "table": {
+        "caption": "PSL score tiers, 0 to 8",
+        "columns": [
+          "Score",
+          "Tier label",
+          "How the scale reads it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0",
+              "Floor of the scale",
+              "Rarely given; ratings start in practice at 1"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-0"
+          },
+          {
+            "cells": [
+              "1",
+              "Very unattractive",
+              "Well below the proportions the scale rewards"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-1"
+          },
+          {
+            "cells": [
+              "2",
+              "Unattractive",
+              "Multiple dimensions sit far from the tracked proportions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-2"
+          },
+          {
+            "cells": [
+              "3",
+              "Below average",
+              "Noticeably under the average face"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-3"
+          },
+          {
+            "cells": [
+              "4",
+              "Low average",
+              "Close to average, with clear deductions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-4"
+          },
+          {
+            "cells": [
+              "5",
+              "Average — the median face",
+              "The middle of the scale; most faces land here"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-5"
+          },
+          {
+            "cells": [
+              "6",
+              "High-tier normie, often called a chadlite",
+              "Above average on several dimensions at once"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-6"
+          },
+          {
+            "cells": [
+              "7",
+              "Chad",
+              "Strong on most dimensions the scale tracks"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-7"
+          },
+          {
+            "cells": [
+              "8",
+              "Gigachad",
+              "Top of the scale; near-ceiling proportions"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "tier-8"
+          }
+        ]
+      }
     },
     {
       "id": "free-vs-paid",
@@ -81,7 +172,7 @@
     },
     {
       "question": "What do PSL scores mean?",
-      "answer": "PSL scores rate a face from 0 to 8 on the dimensions looksmaxxing communities track: eye spacing, facial symmetry, jawline and overall harmony. A 5 sits at average, a 6 is often called a chadlite, and 7 and above are the top tiers. The [full chart](/camera-psl/#tier-chart) shows every tier."
+      "answer": "PSL scores rate a face from 0 to 8 on the dimensions looksmaxxing communities track: eye spacing, facial symmetry, jawline and overall harmony. A 5 sits at average, a 6 is often called a chadlite, and 7 and above are the top tiers. The [full chart](/#tier-chart) shows every tier."
     },
     {
       "question": "How accurate is the score?",
