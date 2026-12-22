@@ -56,11 +56,13 @@ export function FreePslRatingPage({ route, content, config }: NativeRouteProps) 
       ) : null}
       <Closing
         id="closing-echo"
-        title={t.closingTitle}
-        line={t.closingLine}
+        // Free-qualified phrasing: the home page owns the shared closing
+        // heading, so this page never repeats it (growth strat-2026-12-22).
+        title="Rate a photo free in your browser"
+        line="The free rating keeps everything on your device — one photo in, the 0–8 score, the tier and every ratio out."
         action={
           <a className="ss-primary" href="#free-psl-scan">
-            {t.closingAction}
+            Rate a photo free
           </a>
         }
       />
