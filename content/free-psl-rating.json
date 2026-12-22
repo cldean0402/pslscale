@@ -44,7 +44,7 @@
     {
       "id": "free-path-only",
       "title": "Answers kept to the free path — engine facts stay on the home page",
-      "body": "This page answers the free path only: what you give, what you get back and what stays on your device. The engine behind the score is documented once, on the home page — the [478-point face landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) it runs on, how the ratios are computed and the [methodology's stated limits](/#how-it-works).",
+      "body": "This page answers the free path only: what you give, what you get back and what stays on your device. The engine behind the score and how its ratios are computed are documented once, on the [home page](/), including the methodology's stated limits.",
       "items": [
         {
           "title": "What the free rating asks of you",
