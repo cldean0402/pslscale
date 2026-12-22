@@ -2,7 +2,7 @@
   "title": "Free PSL Rating: Rate Your Face, Photo Never Uploaded",
   "description": "Rate your face free on the PSL scale: no sign-up, photo never uploaded. Get a 0–8 score, tier label and per-dimension ratios, all processed on your device.",
   "h1": "Free PSL Rating: Rate Your Face Free, No Sign-Up",
-  "heroText": "This is the full scan, not a sample of one: the same on-device engine as the homepage, preset to the free rating flow. One front-facing photo in, a 0–8 score, tier label and per-dimension ratios out — and the photo never leaves your device.",
+  "heroText": "One front-facing photo, scanned free in your browser — no account, no upload, nothing to install.",
   "ctas": [
     {
       "label": "How a camera shot moves the score",
@@ -11,74 +11,55 @@
   ],
   "sections": [
     {
-      "id": "what-is-free-psl-rating",
-      "title": "What makes this rating free",
-      "body": "A free PSL rating on Pslscale is the complete measurement pass, nothing held back: no account, no questionnaire, no email and no watermark-locked result. Because the scan runs entirely in your browser, there is no sign-up screen to abandon and no photo posted anywhere public."
+      "id": "free-rating-faq",
+      "title": "Free rating FAQ: what free covers, what it never asks",
+      "body": "Every question below is answered for the free rating on this page — the whole scan, not a sample of it.",
+      "items": [
+        {
+          "title": "What does free cover?",
+          "body": "Everything the scan returns: the 0–8 score, the tier label beside it ([the tier chart](/#tier-chart) walks through each score) and every per-dimension ratio. There is no capped, blurred or locked part of the result, and free is not a slimmed-down mode — no scan on the site is held back from you."
+        },
+        {
+          "title": "Do I need an account?",
+          "body": "No. There is no sign-up step anywhere in this flow — the scanner runs the moment you give it a photo. Saved history and before/after comparison are what an account would add, if you ever want one; the free rating itself never requires one."
+        },
+        {
+          "title": "Where does my photo go?",
+          "body": "Nowhere outside your device. There is no upload path in this tool — not an encrypted one, not a deleted-after-processing one, none at all. The scan runs in your browser on your own hardware: load this page, go offline, and the scanner still works."
+        },
+        {
+          "title": "Does free rate one photo or several?",
+          "body": "As many as you like. Every scan is free and none is remembered — score, photo and ratios all end when the tab closes. Shoot each follow-up against the same conditions as the first so the comparison measures you, not the camera."
+        },
+        {
+          "title": "Can I shoot live with the camera?",
+          "body": "Yes — it is the same scan either way. Shooting live only changes how the photo gets in; the [camera PSL guide](/camera-psl/) covers how to shoot one the scanner reads well."
+        },
+        {
+          "title": "What does a free rating never ask?",
+          "body": "Never an email, never a payment method, never permission to keep or reuse the image, and never a questionnaire before the number appears. Give it one photo and the result is on the page — that is the whole bargain."
+        }
+      ]
     },
     {
-      "id": "free-rating-tool",
-      "title": "The scanner, preset to the free rating",
-      "body": "The scanner on this page is the site's existing on-device engine — MediaPipe's FaceLandmarker — preset to the free rating flow, with nothing to configure: give it one photo and it shows each stage in the tool itself, from model load and landmark detection to the 0–8 score, tier label and per-dimension ratios."
+      "id": "free-path-only",
+      "title": "Answers kept to the free path — engine facts stay on the home page",
+      "body": "This page answers the free path only: what you give, what you get back and what stays on your device. The engine behind the score is documented once, on the home page — the [478-point face landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) it runs on, how the ratios are computed and the [methodology's stated limits](/#how-it-works).",
+      "items": [
+        {
+          "title": "What the free rating asks of you",
+          "body": "One front-facing photo — nothing else. If you want a better shot first, the [camera PSL guide](/camera-psl/) shows how light, distance and angle move what the scanner reads."
+        },
+        {
+          "title": "What it is, plainly",
+          "body": "A 2D geometric estimate: a measurement of ratios in one photo, offered in the context of the PSL community's scale. It is not medical assessment, not professional judgement, and not fit for evaluative use of any kind; it answers a curiosity about proportions, nothing further."
+        }
+      ]
     },
     {
       "id": "how-to-shoot",
       "title": "How to shoot a photo the scanner can read",
       "body": "The scanner measures geometry, so it can only rate what it can clearly see: shoot front-facing with your head square to the camera and level in the frame, keep a neutral expression, use soft even light across the whole face, and hold the camera far enough back that the lens does not stretch what is nearest to it. On a phone, prop it at eye level and let the timer take the shot instead of straining toward the wide selfie lens. The lens physics behind this, and how front versus rear cameras differ, are covered on the [camera PSL page](/camera-psl/)."
-    },
-    {
-      "id": "score-and-ratios",
-      "title": "The 0–8 score, the tier, and what is measured",
-      "body": "Your score lands on the 0–8 PSL scale with a tier label — the [tier chart](/#tier-chart) walks through it score by score — and it is computed, not guessed: each dimension below is shown with its own reading so you can see what moved the number, all measured from the one 478-point landmark set, so the outputs are consistent by construction.",
-      "items": [
-        {
-          "title": "Eye distance ratio",
-          "body": "Eye spacing measured against face width — stable enough to compare across photos shot the same way. Proportions, not preferences: it cannot say whether closer-set or wider-set eyes look better to any particular person."
-        },
-        {
-          "title": "Lower face ratio",
-          "body": "How your lower third — jaw and chin — relates to the rest of the face. It is the dimension most sensitive to expression and head angle: the same jaw measures differently smiling or tilted. It says nothing about bone density, health or surgery."
-        },
-        {
-          "title": "The 478-point landmark set",
-          "body": "Every ratio is computed from the same 478 points the model places on your face — eyes, brows, nose, lips, jawline — which is why a rescan of the same photo reproduces the same breakdown. It rates one flat frame: no motion, skin, hair or how you come across in person."
-        }
-      ]
-    },
-    {
-      "id": "stays-on-device",
-      "title": "Your photo stays on your device",
-      "body": "There is no upload path in this tool — not an encrypted one, not a deleted-after-processing one, none at all. The scan runs in your browser through WebAssembly, on your own hardware, so the photo is never stored or sent to a server: load this page, go offline after the model has loaded, and the scanner still works. That is why a free PSL rating here never gates the result behind an email or an account — with no server step, there is nothing to gate access to."
-    },
-    {
-      "id": "faq",
-      "title": "Questions about rating free",
-      "body": "",
-      "items": [
-        {
-          "title": "Is it really free?",
-          "body": "Yes — the full scan on this page costs nothing: score, tier label and per-dimension ratios, with no capped or locked part of the result. Free is not a slimmed-down mode, either: a free PSL rating here runs the same engine, the same landmark set and the same scoring math as every scan on the site."
-        },
-        {
-          "title": "Do I need an account?",
-          "body": "No. There is no sign-up step anywhere in this flow — the scanner runs the moment you give it a photo. What an account would add, if you ever want it, is saved history and before/after comparison; the free rating itself never requires one."
-        },
-        {
-          "title": "Where does my photo go?",
-          "body": "Nowhere outside your device. See the section above: the scan runs in your browser, and no upload path exists in the tool."
-        },
-        {
-          "title": "How accurate is a 2D geometric rating?",
-          "body": "It is a measurement of one flat frame, not a verdict on your face. It is consistent — same photo, same landmarks, same result — but it cannot read how you look in motion, account for skin or styling, or capture anything a camera flattened. The [methodology page](/#how-it-works) states these limits in full."
-        },
-        {
-          "title": "Can I rescan after improving my grooming or styling?",
-          "body": "Yes, as often as you like — every scan is free and none is remembered. Shoot each follow-up against the same conditions as the first so the comparison measures you, not the camera. Saved records of past scans are what the history feature is for."
-        },
-        {
-          "title": "Does shooting live with the camera rate differently from uploading a photo?",
-          "body": "No — it is the same engine and the same measurement pass. Shooting live only changes how the photo gets in; the camera PSL page covers how to shoot one the engine can read well."
-        }
-      ]
     },
     {
       "id": "scan-another-photo",
