@@ -48,7 +48,7 @@
     {
       "id": "retention",
       "title": "How long we keep things",
-      "body": "Server logs are kept briefly for security. The anonymous per-day scan count is keyed to a one-way hash of a random id your browser holds and carries nothing that identifies you. Contact messages are kept only as long as needed to answer them. The account email behind a paid plan is kept while the plan is active and deleted on request."
+      "body": "Server logs are kept briefly for security. Contact messages are kept only as long as needed to answer them. The account email behind a paid plan is kept while the plan is active and deleted on request."
     },
     {
       "id": "rights-contact",
