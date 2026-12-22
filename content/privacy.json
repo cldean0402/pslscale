@@ -36,7 +36,7 @@
         },
         {
           "title": "Server logs",
-          "body": "Standard request logs, kept briefly for security."
+          "body": "Standard request logs."
         }
       ]
     },
