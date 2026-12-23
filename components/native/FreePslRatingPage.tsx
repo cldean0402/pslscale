@@ -54,6 +54,13 @@ export function FreePslRatingPage({ route, content, config }: NativeRouteProps) 
           ))}
         </p>
       ) : null}
+      {/* The reader who just saw what the score measures gets the one page
+          that explains the method and the limits in full (route contract:
+          the navigation alone does not count). */}
+      <p>
+        Want the method behind the score before you rate? Read{" "}
+        <a href="/how-it-works/">how Pslscale works: rating methodology and limits</a>.
+      </p>
       <Closing
         id="closing-echo"
         // Free-qualified phrasing: the home page owns the shared closing

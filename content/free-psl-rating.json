@@ -46,7 +46,7 @@
     {
       "id": "score-and-ratios",
       "title": "The 0–8 score, the tier, and what is measured",
-      "body": "The PSL scale runs from 0 to 8, and your score lands on it with a tier label — the community's shorthand for where a face sits on that range, which the tier chart walks through score by score. The score is not a vibe or a guess: it is computed from measured dimensions, each shown with its own reading so you can see what moved the number. Every dimension is measured from a single source — the 478-point facial landmark set the engine places on your face — so the outputs are consistent with each other by construction.",
+      "body": "The PSL scale runs from 0 to 8, and your score lands on it with a tier label — the community's shorthand for where a face sits on that range, which the tier chart walks through score by score. The score is not a vibe or a guess: it is computed from measured dimensions, each shown with its own reading so you can see what moved the number. Every dimension is measured from a single source — the 478-point facial landmark set the engine places on your face — so the outputs are consistent with each other by construction. How that score is built, and what a 2D geometric rating can and cannot tell you, is laid out step by step on [How Pslscale works: rating methodology and limits](/how-it-works/).",
       "items": [
         {
           "title": "Eye distance ratio",

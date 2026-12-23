@@ -1,0 +1,177 @@
+{
+  "title": "How Pslscale Works: Rating Methodology and Limits | Pslscale",
+  "description": "How the PSL scale rating works: photo input, facial landmarks, per-dimension scoring, the 0-8 tiers, and the honest limits of an entertainment face rating.",
+  "h1": "How Pslscale Works: Rating Methodology and Limits",
+  "heroText": "Pslscale takes one front-facing photo, finds 478 facial landmarks on your own device, measures the ratios the PSL community discusses, and turns them into a 0–8 score with a per-dimension breakdown. This page walks through every step the scan actually performs — and the limits you should know before you read too much into the number.",
+  "ctas": [
+    {
+      "label": "Run the free scan",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Free PSL rating page",
+      "href": "/free-psl-rating/"
+    },
+    {
+      "label": "Scan with your camera",
+      "href": "/camera-psl/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-the-psl-scale",
+      "title": "What the PSL scale actually means",
+      "body": "The PSL scale is the rating vocabulary that grew out of the PSL (\"looksmaxxing\") community forums: a decile-style ladder from 0 to 8 where each rung describes how a face measures up on the proportions the community tracks. When someone asks for the psl scale meaning, they are usually asking two things at once — what the numbers represent, and who decides where you sit on the ladder.\n\nPslscale answers the second question with geometry instead of opinion. Rather than posting a photo and waiting for strangers, the tool measures the same facial ratios the community references and maps them onto the 0–8 ladder, dimension by dimension, with an explanation of each measurement. The rating is an entertainment score built from arithmetic on landmarks — nothing more, and the rest of this page is candid about that.",
+      "items": [
+        {
+          "title": "The ladder",
+          "body": "Scores run from 0 to 8, in the decile style the community uses. Higher means the measured proportions sit closer to the reference ideals the scale grew up describing."
+        },
+        {
+          "title": "The twist",
+          "body": "Community ratings are opinions; this scan is measurement. Every point on your score traces back to a ratio you can see and a dimension you can read."
+        }
+      ]
+    },
+    {
+      "id": "score-bands",
+      "title": "How scores map to tiers",
+      "body": "The scan produces a score from 0 to 8 and shows it next to a tier label, exactly as the running tool displays it: one number, one label, on the same result card. The label is derived from the score using the boundaries in the live implementation — the tool itself is the source of truth for the cut points, because quoting numbers on a page that could drift from the running code helps nobody.\n\nWhat is worth knowing here is the shape of the mapping rather than its exact edges. Most faces cluster in the middle of the ladder; the extremes are rare in both directions. Your score card shows the tier label alongside the per-dimension breakdown, so you always see which measurements pulled the score up and which held it down — that breakdown is the part worth reading, not the label alone.",
+      "items": [
+        {
+          "title": "One number, one label",
+          "body": "The result card pairs your 0–8 score with its tier label, using the boundaries from the live implementation — no separate lookup, no second scale."
+        },
+        {
+          "title": "Read the dimensions, not just the rung",
+          "body": "Two faces can land on the same tier for different reasons. The per-dimension breakdown shows you which ratios produced your score, which is what makes re-testing meaningful."
+        }
+      ]
+    },
+    {
+      "id": "the-ratios",
+      "title": "The ratios behind the score",
+      "body": "The scan measures geometric ratios between facial landmarks — the kind of proportions PSL discussion threads have always argued about. Each dimension is one ratio or small set of ratios, scored on its own and then combined into the total.\n\nTwo examples carry the idea. The eye distance ratio compares the spacing between the eyes against the width of the face, asking whether the eyes sit close-set, balanced or wide-set for your facial width. The lower face ratio compares the height of the lower third — from the base of the nose to the chin — against the rest of the face, which is why jaw and chin length dominate so much community discussion. Around these, the scan scores each tracked dimension the same way: measure the ratio from landmarks, compare it against the reference proportions, and return a per-dimension score with a plain-language explanation of what the number means and what tends to move it.",
+      "items": [
+        {
+          "title": "Eye distance ratio",
+          "body": "Inter-eye spacing measured against face width. Close-set and wide-set reads both come straight from this one measurement."
+        },
+        {
+          "title": "Lower face ratio",
+          "body": "Nose-base-to-chin height against the face's overall vertical proportions — the measurement behind most jaw and chin commentary."
+        },
+        {
+          "title": "Every dimension explains itself",
+          "body": "Each per-dimension score arrives with a short explanation of what was measured and what the result means, so no number is unlabelled."
+        }
+      ]
+    },
+    {
+      "id": "method-step-by-step",
+      "title": "The scan, step by step",
+      "body": "Here is what happens from the moment you pick a photo to the moment the score appears, in the order the tool actually does it.",
+      "items": [
+        {
+          "title": "1. One front-facing photo, even light",
+          "body": "The scan wants a single photo, taken straight on, in even lighting — no strong side shadow, no tilt, no glasses hiding the landmarks. The quality of this input is the single biggest factor in the quality of the output."
+        },
+        {
+          "title": "2. 478 landmarks detected on your device",
+          "body": "A face-mesh model runs in your browser and places 478 landmarks across your face — the corners of the eyes, the nose base, the chin, the jawline and hundreds of points between. The detection happens on your device; the photo itself never uploads."
+        },
+        {
+          "title": "3. Ratios measured from those landmarks",
+          "body": "The scan computes each dimension's ratios directly between landmark positions — eye distance, lower face height, and the rest of the tracked set. This is pure arithmetic on coordinates; no cloud model looks at your face at this stage."
+        },
+        {
+          "title": "4. Per-dimension scores mapped to the 0–8 scale",
+          "body": "Each ratio maps to a per-dimension score, each dimension arrives with its explanation, and the dimensions combine into your total 0–8 score with its tier label on the result card."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: photo to checked result",
+      "body": "Say you take a selfie facing a window, head level, hair off your forehead. Here is the same journey the scan takes, from input to a result you can trust.",
+      "items": [
+        {
+          "title": "The input check",
+          "body": "Before anything is scored, ask: is the face square to the camera, is the light even across both sides, is the whole face in frame? A tilted or shadowed photo fails here, and every measurement downstream inherits the error."
+        },
+        {
+          "title": "The measurement pass",
+          "body": "The 478 landmarks land, and the ratios come out: an eye distance ratio from the pupil-to-pupil span against face width, a lower face ratio from nose base to chin, and the remaining dimensions the same way."
+        },
+        {
+          "title": "The checked output",
+          "body": "The result card shows the total 0–8 score with its tier label, then the per-dimension scores with explanations. Sanity-check it against the input: if a dimension's explanation reads as wide-set eyes but you know the photo was angled, that dimension is the one the angle bent — retake the photo straight on and re-scan."
+        }
+      ]
+    },
+    {
+      "id": "fixing-common-mistakes",
+      "title": "Getting a scan that measures your face, not your photo",
+      "body": "Most complaints about face ratings are really complaints about bad inputs. These are the mistakes worth fixing before you read anything into a score.",
+      "items": [
+        {
+          "title": "Angle",
+          "body": "A three-quarter or tilted shot shortens the widths and lengths the ratios are built from. Face the lens directly; if you can see both ears unevenly, the head is turned."
+        },
+        {
+          "title": "Light",
+          "body": "Strong side lighting drives a shadow across half the face, which shifts the landmark positions the model depends on. Even, frontal light — a window, or a room lit from both sides — keeps the mesh where your face actually is."
+        },
+        {
+          "title": "Obstruction",
+          "body": "Glasses, heavy fringe over the brow, and extreme expressions all move or hide landmarks. A neutral expression with the face unobstructed gives the model the most faithful geometry."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "The honest limits",
+      "body": "This is a geometric entertainment score, and it is worth being completely plain about what that means.\n\nPhoto quality, camera angle and lighting shift the landmark positions, so the measurements shift with them — the same face scanned twice under different conditions can produce different numbers, and that variance is a property of photography, not of your face. A 2D photo flattens depth, so proportions that depend on it are approximated from a single viewpoint. And the tier label the score maps to is a community vocabulary, not a verdict: this rating is not a medical assessment, not a professional or hiring judgement, and not a basis for any decision about yourself beyond curiosity and tracking changes you choose to make. If a number on this site ever makes you consider a medical or surgical decision, close the tab — that is not what the tool is for, and it is not qualified for it.",
+      "items": [
+        {
+          "title": "Variance is built in",
+          "body": "Angle, light and photo quality move the landmarks, so results vary between shots. Compare scans taken under the same conditions if you are tracking change over time."
+        },
+        {
+          "title": "What the score is not",
+          "body": "Not a medical, professional or hiring judgement. It is a geometric entertainment score on a community scale, and it should stay in that frame."
+        }
+      ]
+    },
+    {
+      "id": "run-your-scan",
+      "title": "Run your own scan",
+      "body": "Reading the method is the fast way to a better scan: one straight-on photo in even light, and the tool does the rest on your device. The free PSL rating tool lives on the homepage — start there — or head straight to the dedicated free rating page at /free-psl-rating/. If you would rather skip the upload and shoot live, the camera version at /camera-psl/ runs the same scan through your camera.",
+      "items": [
+        {
+          "title": "Homepage tool",
+          "body": "The full scan, free, on the homepage — upload a photo and get your score, tier and per-dimension breakdown."
+        },
+        {
+          "title": "Camera alternative",
+          "body": "Point your camera at yourself and scan live, same measurement engine, no upload step."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my photo stored?",
+      "answer": "No. The scan runs entirely on your device — the face model executes in your browser, the photo never uploads, and there is no server side of the scan holding an image."
+    },
+    {
+      "question": "How accurate is the rating?",
+      "answer": "It is a 2D geometric measurement of the ratios it can see in your photo, honest about its limits: angle, light and photo quality all move the numbers, so treat the score as an entertainment reading, not a precise clinical figure."
+    },
+    {
+      "question": "Why do two photos give different scores?",
+      "answer": "Angle, lighting and landmark detection all vary between shots, and every ratio is computed from those landmark positions — so a different photo measures a slightly different face, and the score moves with it."
+    }
+  ]
+}

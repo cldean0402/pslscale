@@ -1,0 +1,89 @@
+// The how-it-works guide: the copy agent's words (content/how-it-works.json)
+// rendered exactly as written, in the same family as /pricing/ — the site's
+// header, footer, type, palette and section components. No new look, no new
+// tool, no sign-in, no price: this page is content.
+import type { ReactNode } from "react";
+import { Closing, Faq, Points, Section } from "@/components/Layout";
+import { PageShell } from "@/components/site/SiteChrome";
+import { uiStringsFor } from "@/lib/ui-strings";
+import { formatDay } from "./blocks";
+import type { NativeRouteProps } from "./registry";
+
+/** The site's own paths the body names, as live links (same visible words). */
+const SITE_PATHS = /(\/(?:free-psl-rating|camera-psl)\/)/g;
+
+/**
+ * Body prose as the copy wrote it: one paragraph per blank-line block (the
+ * kit's own string rendering), with a site path the sentence names wrapped in
+ * its <a> so the in-copy link to the free rating exists, not only the CTAs.
+ */
+function prose(text: string): ReactNode[] {
+  return text
+    .split(/\n{2,}/)
+    .filter((part) => part.trim())
+    .map((part, index) => (
+      <p key={index}>
+        {part.split(SITE_PATHS).map((token, tokenIndex) =>
+          token === "/free-psl-rating/" || token === "/camera-psl/" ? (
+            <a key={tokenIndex} href={token}>{token}</a>
+          ) : (
+            token
+          ),
+        )}
+      </p>
+    ));
+}
+
+export function HowItWorksPage({ route, content, config }: NativeRouteProps) {
+  const t = uiStringsFor(config.language);
+  const primaryCta = content.ctas.find((cta) => cta.primary);
+  return (
+    <PageShell config={config} path={route.path}>
+      <Section id="how-it-works-intro" level={1} className="psl-display-head" title={content.h1} lead={content.heroText}>
+        {route.lastModified ? (
+          <p className="psl-date">
+            Last updated <time dateTime={route.lastModified}>{formatDay(route.lastModified)}</time>
+          </p>
+        ) : null}
+      </Section>
+      {content.sections.map((section) => (
+        <Section key={section.id} id={section.id} title={section.title}>
+          {/* The body goes through the kit's string rendering so its blank-line
+              paragraph breaks survive; lead would collapse them into one <p>. */}
+          {section.body ? prose(section.body) : null}
+          {section.items?.length ? (
+            <Points items={section.items.map((item) => ({ title: item.title, text: item.body }))} />
+          ) : null}
+        </Section>
+      ))}
+      {content.faq?.length ? (
+        <Section id="faq" title={t.faqTitle}>
+          <Faq items={content.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+        </Section>
+      ) : null}
+      {content.ctas?.length ? (
+        /* The kit's cluster: one wrapping row with gaps, so the three
+           in-copy actions never touch (rendered-layout floor). */
+        <p className="ss-cluster">
+          {content.ctas.map((cta) => (
+            <a key={cta.href} href={cta.href}>
+              {cta.label}
+            </a>
+          ))}
+        </p>
+      ) : null}
+      <Closing
+        id="closing-echo"
+        title={t.closingTitle}
+        line={t.closingLine}
+        action={
+          <a className="ss-primary" href="/#psl-scan">
+            {primaryCta?.label ?? t.closingAction}
+          </a>
+        }
+      />
+    </PageShell>
+  );
+}
+
+export default HowItWorksPage;

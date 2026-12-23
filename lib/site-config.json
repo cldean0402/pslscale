@@ -240,6 +240,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-20",
       "canonical": "/about/"
+    },
+    {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "role": "guide",
+      "title": "How Pslscale Works: Rating Methodology and Limits",
+      "description": "How the PSL scale rating works: photo input, facial landmarks, per-dimension scoring, the 0-8 tiers, and the honest limits of an entertainment face rating.",
+      "index": true,
+      "navLabel": "How it works",
+      "lastModified": "2026-12-23",
+      "canonical": "/how-it-works/"
     }
   ],
   "nav": [
@@ -254,6 +265,10 @@
     {
       "label": "Free PSL Rating",
       "href": "/free-psl-rating/"
+    },
+    {
+      "label": "How it works",
+      "href": "/how-it-works/"
     },
     {
       "label": "Pricing",
