@@ -100,9 +100,12 @@ export const recipeStyles: string = ":root{--background:#E9EDEF;--surface:#FFFFF
 + ".ss-table caption{caption-side:top;text-align:start;font-weight:600;padding-block:0.5rem;}"
 
 // Section rhythm: one token between every pair of sections. The pairing rule in
-// frame.css zero-pads section-after-section but skips what follows the hero,
-// the updated-date line and the closing band — zero those starts too, so every
-// gap comes from the previous section's own bottom padding.
+// frame.css zero-pads section-after-section but skips what follows the hero and
+// the updated-date line — zero those starts too, so every gap between plain
+// sections comes from the previous section's own bottom padding. The closing
+// band keeps its own start padding: with the blanket zero its heading sat 0px
+// under the band's top background edge (post-launch re-check, 2026-12-17).
 + ":is(.ss-hero,.ss-section.ss-band) + .ss-section:not(.ss-band),"
-+ ":is(.ss-hero,.ss-section.ss-band) + .psl-date + .ss-section:not(.ss-band),"
-+ ".ss-section.ss-band { padding-block-start: 0; }";
++ ":is(.ss-hero,.ss-section.ss-band) + .psl-date + .ss-section:not(.ss-band)"
++ "{ padding-block-start: 0; }"
++ ".ss-closing { padding-block-start: var(--space-l-xl); }";
