@@ -251,6 +251,17 @@
       "navLabel": "How it works",
       "lastModified": "2026-12-23",
       "canonical": "/how-it-works/"
+    },
+    {
+      "path": "/how-to-improve-psl/",
+      "contentKey": "how-to-improve-psl",
+      "role": "guide",
+      "title": "How to Improve Your PSL: Practical Steps by Dimension",
+      "description": "What each PSL dimension means and honest, verified steps that can move it: grooming, skincare, posture, lighting and photo technique. Re-rate free on your device.",
+      "index": true,
+      "navLabel": "Improve Your PSL",
+      "lastModified": "2026-12-24",
+      "canonical": "/how-to-improve-psl/"
     }
   ],
   "nav": [
@@ -269,6 +280,10 @@
     {
       "label": "How it works",
       "href": "/how-it-works/"
+    },
+    {
+      "label": "Improve Your PSL",
+      "href": "/how-to-improve-psl/"
     },
     {
       "label": "Pricing",
@@ -1014,6 +1029,10 @@
         {
           "label": "PSL Scale",
           "href": "/"
+        },
+        {
+          "label": "Improve Your PSL",
+          "href": "/how-to-improve-psl/"
         },
         {
           "label": "Camera PSL",
