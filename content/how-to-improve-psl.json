@@ -1,0 +1,154 @@
+{
+  "title": "How to Improve Your PSL: Practical Steps by Dimension | Pslscale",
+  "description": "What each PSL dimension measures and honest, practical steps that can move it: grooming, skincare, posture, lighting and photo technique. Re-rate free on your device.",
+  "h1": "How to Improve Your PSL: Practical Steps by Dimension",
+  "heroText": "A PSL rating on Pslscale is geometry. The scan places 478 facial landmarks on your own device and reads ratios from them — eye distance, lower face proportions, overall harmony. So \"improving your PSL\" has a plain meaning here: improving what those ratios actually capture. This page goes dimension by dimension through what you can genuinely change, what only changes how a photo reads, and how to re-test so you know which of the two happened.",
+  "ctas": [
+    {
+      "label": "Run the free scan",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Camera-specific photo guide",
+      "href": "/camera-psl/"
+    },
+    {
+      "label": "Free PSL rating page",
+      "href": "/free-psl-rating/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-score-measures",
+      "title": "What a PSL rating actually measures",
+      "body": "Before anything can be improved, it helps to be precise about what the number is. The scan reads one front-facing photo, finds 478 landmarks across your face, and computes geometric ratios between them. Three families of ratio drive the score: the eye distance ratio (spacing between the eyes measured against face width), the lower face ratio (nose-base-to-chin height against the face's vertical proportions), and an overall harmony read across all the tracked dimensions together.\n\nThat means \"improving your PSL\" is not about chasing a bigger number — it means changing what those ratios measure, or fixing the photo so the ratios measure your face rather than your camera work. Everything below follows from that distinction. Some real-world changes move the geometry. Others only change how a photo reads, which moves the score too, but not for the reason you might hope.",
+      "items": [
+        {
+          "title": "What the scan sees",
+          "body": "Coordinates, then ratios, then a score. The landmark model finds the corners of the eyes, the nose base, the chin, the jawline and hundreds of points between, and everything the score reports comes from arithmetic on those positions."
+        },
+        {
+          "title": "What it does not see",
+          "body": "Style, grooming polish, expression or vibe do not enter the arithmetic as such. Where they change the geometry you present — a sharper jaw edge, less visible bloating — they move ratios. Where they only change surface appearance, they move nothing the scan measures directly."
+        },
+        {
+          "title": "Why this definition matters",
+          "body": "If you know which dimension a change touches, you know where to look on the result card after re-testing. A change that should move the lower face ratio but doesn't means either the change is slower than the re-test or the photo differed. That diagnosis is the whole re-test loop."
+        }
+      ]
+    },
+    {
+      "id": "dimension-by-dimension",
+      "title": "What you can do, dimension by dimension",
+      "body": "The rating breaks into four dimensions: jawline definition, eye area, skin quality and overall harmony. Each one pairs a set of practical steps with an honest label — whether the steps can move the measured ratio, or whether they mainly affect how the photo reads. Both are worth doing; only the first is a change to your face as the scan measures it.",
+      "items": [
+        {
+          "title": "Jawline definition — mostly ratio",
+          "body": "The lower face ratio is measured nose-base to chin, so what changes the apparent height and edge of the lower third changes the dimension. Consistent sleep, lowered sodium intake and staying hydrated visibly reduce facial puffiness for many people, which sharpens the jaw edge a photo captures. Keeping facial hair short and edged along the jawline presents the same geometry more clearly. None of this reshapes bone — it lets the structure you already have show."
+        },
+        {
+          "title": "Eye area — presentation over ratio",
+          "body": "The eye distance ratio is set by where your eyes sit in your face, which grooming cannot move. What grooming can do is stop the eye area reading worse than it measures: sorting out under-eye darkness with proper sleep, keeping brows tidy without reshaping them, and trimming lashes or stray hairs so the landmarks sit unobscured. Treat this dimension as presentation, and read the ratio itself as fixed."
+        },
+        {
+          "title": "Skin quality — photo read",
+          "body": "Skin quality changes how light sits on your face, not where your landmarks are. A basic routine — gentle daily cleansing, moisturiser, and sunscreen outdoors — improves texture over weeks, and even, diffuse lighting renders it better in the photo. The gain shows up as a cleaner read and a better-looking input photo rather than as a shift in the geometric ratios."
+        },
+        {
+          "title": "Overall harmony — the sum, not a lever",
+          "body": "Harmony is scored across all the tracked ratios together, so there is no single \"harmony step.\" It improves when the dimension-level work above does, and it moves most reliably when the photo is clean: straight-on angle, neutral expression, even light. A better photo removes the noise that otherwise blurs every dimension at once."
+        }
+      ]
+    },
+    {
+      "id": "photo-and-lighting",
+      "title": "Photo and lighting: the score changers that change no face",
+      "body": "Before you attribute a score change to anything else, rule out the camera. Angle, light and expression all change a rating without changing a face: a slight downward tilt shortens the midface, a single lamp across the room drives a shadow through the jaw dimension, and a forced expression shifts every landmark around your eyes and mouth. The scan is exact about whatever photo it receives — which is why the rating pages hold every photo to the same standard: front-facing, head level, even lighting across both sides, neutral expression, whole face in frame.\n\nThe same standard is what makes the camera guide at /camera-psl/ worth reading if you shoot with a webcam or a wide-angle phone lens — different cameras distort differently, and knowing yours avoids blaming your face for your lens.",
+      "items": [
+        {
+          "title": "Even lighting",
+          "body": "Face a window or two soft sources from the front. If one side of your face is brighter than the other, the shadowed landmarks sit lower than they should, and the jaw and harmony dimensions inherit the error."
+        },
+        {
+          "title": "Straight-on angle",
+          "body": "Lens at eye height, head level, both ears visible evenly. A three-quarter or high-angle shot compresses the widths and lengths the ratios are built from — the photo flatters you, and the geometry measures the flattery."
+        },
+        {
+          "title": "Neutral expression",
+          "body": "Relaxed face, mouth closed, eyes open normally. A smile lifts the cheek landmarks and shortens the lower third; a furrow moves the brow points. The scan wants your resting geometry."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: face change or photo change?",
+      "body": "Here is the diagnosis in action. Suppose you scan, and the lower face ratio reads weak. You spend three weeks on sleep and hydration, then re-scan — and the dimension still reads the same. One of two things is true, and a photo comparison tells you which.",
+      "items": [
+        {
+          "title": "The input check",
+          "body": "Lay the two photos side by side and check the standard: same front-facing angle, same even light, same neutral expression? If the first was shot in a dim bathroom and the second by a window, you are comparing two different photographs, not two moments of one face."
+        },
+        {
+          "title": "The read",
+          "body": "If the photos match and the dimension still reads the same, the change is either slower than three weeks or smaller than the measurement — keep the loop running rather than concluding nothing works. If the second photo breaks the standard, retake it to standard and re-scan once. Most \"no progress\" results are a photo that drifted, not a face that stood still."
+        },
+        {
+          "title": "The checked output",
+          "body": "Only a clean pair of photos — same standard, weeks apart — earns the conclusion. When the second scan moves the dimension on matched photos, you have a real change the ratios captured; everything else stays open."
+        }
+      ]
+    },
+    {
+      "id": "honest-expectations",
+      "title": "What the geometry cannot change",
+      "body": "Some inputs to the score are simply not trainable. Eye spacing as measured — the eye distance ratio — is set by where your eyes sit in your skull, and bone structure underlies every lower-face read. No routine, product or habit moves them, and any advice claiming otherwise is not something this page will give, because the scan cannot verify it. A change the tool cannot measure is a change it cannot credit, and chasing the unmeasurable leads nowhere except to spending and disappointment.\n\nThe honest framing is the one the scan supports: the ratios that respond to sleep, grooming, skincare and photo technique are the ones worth working on, and the ones set by bone are the ones worth accepting. This is an entertainment rating built from arithmetic on landmarks — it is not medical, surgical or drug guidance, and nothing on this page should be read as any of those.",
+      "items": [
+        {
+          "title": "Fixed by structure",
+          "body": "Eye spacing, bone structure and the proportions they set are constants as far as the measurement is concerned. Read them once, understand them, and stop budgeting effort against them."
+        },
+        {
+          "title": "Movable by habit",
+          "body": "Puffiness, grooming sharpness, skin texture and photo quality all sit inside what the scan responds to. That list is long enough to keep a re-test loop honest — which is exactly what the next section sets up."
+        }
+      ]
+    },
+    {
+      "id": "how-to-re-rate",
+      "title": "How to re-rate after changes",
+      "body": "Re-rating is the same action as the first rating: take a new front-facing photo to the standard above and run the scan again. It is free, needs no account, and the photo never uploads — the landmarks are found and the ratios computed on your device, exactly as the home and free rating pages state. Each scan is self-contained, so nothing carries over between them automatically; if you want saved history and before-and-after comparison across scans, that is part of the paid Deep Reports.\n\nWhat you do control manually is comparability, and that is where most re-tests succeed or fail. The scan measures whatever photo it gets, so a re-test is only as informative as the pairing of the two photos behind it.",
+      "items": [
+        {
+          "title": "One variable at a time",
+          "body": "If you change the lighting, the camera and the grooming between scans, a moved score is unattributable. Change the habits, hold the photo standard fixed, and let the dimensions do the reporting."
+        },
+        {
+          "title": "Read dimensions, not the total",
+          "body": "The total can move for noise reasons. The dimension you worked on — lower face for jaw work, the photo-read dimensions for skin — is where a real change announces itself. Match the dimension you trained to the dimension you check."
+        }
+      ]
+    },
+    {
+      "id": "re-test-loop",
+      "title": "The re-test loop: same light, same distance, weeks apart",
+      "body": "The whole method compresses into one loop. Pick a photo setup and freeze it: same room, same light, same camera distance, same neutral expression. Run a scan as your baseline. Do the work — sleep, grooming, skincare, whatever your dimension plan is — for a matter of weeks, not days. Then take the new photo in the identical setup and scan again, and read the dimension you worked on before you read anything else.\n\nWeeks apart matters because the movable changes are slow ones; days apart mostly measure yesterday's sodium and sleep. Same light and distance matter because they keep the camera out of the verdict. Run the loop as many times as the changes deserve, and keep the expectations section in mind throughout: improve what the ratios can capture, photograph it cleanly, and let the scan tell you what actually moved.\n\nWhen you are ready, start or restart the loop with the free scan on the home page, check camera-specific setup at /camera-psl/, and read the plain scoring explainer at /free-psl-rating/ before your first re-test.",
+      "items": [
+        {
+          "title": "Freeze the setup",
+          "body": "One room, one light, one distance, written down if needed. The setup is the constant; the face is the variable."
+        },
+        {
+          "title": "Wait, then compare",
+          "body": "Weeks between scans, dimension-level comparison between results. That pairing is the only honest verdict on whether a change reached the geometry."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is improving your PSL score the same as improving how you look?",
+      "answer": "Not exactly, and the difference is the point of this page. The scan measures geometry only, so some changes that make you look better in daily life — style, presentation polish — sit outside the ratios, while other changes reach the measurement directly. Work the dimensions the scan can credit, and treat everything else as a separate project the score will not record."
+    }
+  ]
+}
