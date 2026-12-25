@@ -1,0 +1,161 @@
+{
+  "title": "PSL Scale Chart: 0–8 Tiers, Ranges and Meanings | Pslscale",
+  "description": "The full PSL scale chart from 0 to 8: every tier's score range and what it means, plus a free on-device scan to see which tier your own score falls in.",
+  "h1": "PSL Scale Chart: Every Tier from 0 to 8, and Where Your Score Sits",
+  "heroText": "Here is the complete PSL scale chart — one row for every tier from 0 to 8, with its score range and a one-line meaning, so you can look up any score in seconds. Below the chart, each tier is unpacked: how the community reads the band and what separates a score inside it from the next tier up. When you want your own number, the site's free on-device scan turns one front-facing photo into a 0–8 score with a tier label.",
+  "ctas": [
+    {
+      "label": "Scan your score now",
+      "href": "/free-psl-rating/",
+      "primary": true
+    },
+    {
+      "label": "Scan with your camera",
+      "href": "/camera-psl/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-chart",
+      "title": "The full chart: every tier from 0 to 8",
+      "body": "The PSL scale meaning, in one sentence: a decile-style ladder the community uses to describe how a face measures up on the proportions it tracks, from 0 at the floor to 8 at the ceiling. This psl scale chart gives one row per tier — the score that names the tier, the label this site's scan uses for it, and a one-line reading. Scores with decimals map to the tier of the whole number they sit nearest, exactly as the live scan labels them. Find your row first, then read the walkthrough underneath if you want the fuller picture.",
+      "items": [
+        {
+          "title": "Score 0 — Floor",
+          "body": "The measured proportions sit far from every reference ideal on the scale."
+        },
+        {
+          "title": "Score 1 — Very low",
+          "body": "Several dimensions pull hard downward at the same time."
+        },
+        {
+          "title": "Score 2 — Below the middle",
+          "body": "Noticeably off the reference proportions on more than one dimension."
+        },
+        {
+          "title": "Score 3 — Low middle",
+          "body": "A few dimensions approach the ideals while others remain clearly short of them."
+        },
+        {
+          "title": "Score 4 — Middle",
+          "body": "The middle of the ladder, where most measured faces land."
+        },
+        {
+          "title": "Score 5 — Above the middle",
+          "body": "Most dimensions sit near the reference ideals, with one or two pulling ahead."
+        },
+        {
+          "title": "Score 6 — High",
+          "body": "Dimensions read consistently close to the reference ideals."
+        },
+        {
+          "title": "Score 7 — Model range",
+          "body": "Proportions the community treats as model-caliber."
+        },
+        {
+          "title": "Score 8 — Ceiling",
+          "body": "Near the reference ideals on essentially every tracked dimension."
+        }
+      ]
+    },
+    {
+      "id": "tiers-walkthrough",
+      "title": "The PSL scale tiers, low to high",
+      "body": "The chart above is for looking up. This walkthrough is for understanding: each block covers how the community reads that band and what typically separates a score inside it from the next tier — written so you can match your own number even if you have never read a PSL thread. For how the scan produces the score in the first place, the methodology page at /how-it-works/ shows every step.",
+      "items": [
+        {
+          "title": "Tier 0",
+          "body": "Community threads rarely score a real photo here; a 0 usually reflects a photo the landmarks could not read properly. Before accepting it, check the photo: straight-on, even light, whole face in frame. What separates a 0 from a 1 is usually one dimension lifting off its floor once the input is clean."
+        },
+        {
+          "title": "Tier 1",
+          "body": "The community reads this band as several measurements compounding — not one bad feature but a few pulling together. A 2 is reached when any single one of those dimensions climbs into a workable range, which is why tier 1 to 2 is the jump most responsive to a better-measured photo."
+        },
+        {
+          "title": "Tier 2",
+          "body": "The band where the face is visibly off reference proportions on more than one front. The separator into tier 3 is a tipping of the balance: as many dimensions approaching the ideals as falling short of them."
+        },
+        {
+          "title": "Tier 3",
+          "body": "Threads read this as a mixed face — real strengths, real gaps. The move to 4 comes when the last clearly-below-reference dimension closes most of its gap, so no single measurement dominates the total."
+        },
+        {
+          "title": "Tier 4",
+          "body": "The middle of the psl score meaning: balanced, with most dimensions near the ideals and none dramatically far. Tier 4 to 5 turns on a dimension moving past reference rather than merely reaching it — from fitting the proportions to leading on one."
+        },
+        {
+          "title": "Tier 5",
+          "body": "The community reads 5 as above the middle with a genuine strength showing. The separator into 6 is consistency: nothing left dragging the total, so the score stops depending on a single standout dimension."
+        },
+        {
+          "title": "Tier 6",
+          "body": "High band — dimensions consistently close to the ideals, and discussion at this level tends to focus on which ratio is the outlier. Tier 6 to 7 is about sharpness: the ratios sitting at the reference values rather than near them."
+        },
+        {
+          "title": "Tier 7",
+          "body": "The model-range band the community holds as its practical upper discussion tier. What separates it from 8 is uniformity — closeness to the reference ideals spread across essentially every tracked dimension rather than concentrated in most of them."
+        },
+        {
+          "title": "Tier 8",
+          "body": "The ceiling of the ladder and, in practice, the rarest score any scanner reports. If a scan lands here, the useful check is the per-dimension breakdown: a genuine 8 shows near-ideal readings everywhere, so one off dimension is worth a retest."
+        }
+      ]
+    },
+    {
+      "id": "reading-your-score",
+      "title": "Reading your own score against the chart",
+      "body": "Match your number to its row and you have your tier. Two reading rules make that match honest. First, boundary scores: a result sitting on a tier edge — a 3 that nearly rounds to 4 — should be read as \"the border between these two tiers,\" not as whichever label it happened to get. The edge is exactly where the measurement is least certain. Second, a single scan is one measurement, not a verdict: it is arithmetic on one photo, taken in one set of conditions, and it carries every flaw that photo has.",
+      "items": [
+        {
+          "title": "A worked boundary example",
+          "body": "Say your scan returns 3.9. The chart says low middle, but the honest reading is \"a low-middle face measuring at the boundary with the middle.\" Rescan with a cleaner straight-on photo before deciding which side of that border you are actually on."
+        },
+        {
+          "title": "Read the dimensions with the tier",
+          "body": "The result card shows the per-dimension breakdown alongside the total. Two faces on the same tier arrived there differently, and the breakdown is what tells you which of your measurements to work on — the tier alone cannot."
+        }
+      ]
+    },
+    {
+      "id": "tier-labels",
+      "title": "A note on tier labels",
+      "body": "PSL rating tiers do not carry official names. Community usage of tier labels varies between sources, forums and eras — the same band gets called different things in different threads, and the boundaries between bands are argued as often as the bands themselves. The labels in the chart above and the labels shown by this site's live scan are this tool's own mapping of the 0–8 ladder: the scan applies its implemented boundaries to your score and shows the label that results. If a forum uses different names for the same rungs, you are seeing the same chart in a different dialect — compare the numbers, not the words.",
+      "items": [
+        {
+          "title": "Why the numbers are the stable part",
+          "body": "The 0–8 ladder itself is the shared vocabulary across sources. Every psl tier on this chart is named by its score first, so a 5 here and a 5 elsewhere refer to the same rung even when the surrounding labels differ."
+        }
+      ]
+    },
+    {
+      "id": "score-movement",
+      "title": "Why your score can move between scans",
+      "body": "Scan the same face twice with different photos and the score can move — this is expected, not a fault or a real change. Lighting shifts where shadows fall and how the landmarks read; angle shortens the widths and heights the ratios are built from; and photo choice — a cropped screenshot versus a full frame, glasses on versus off — changes what the mesh can see. Small movements inside a tier mean nothing. A movement across a boundary usually means the photo changed, not the face.",
+      "items": [
+        {
+          "title": "How to retest properly",
+          "body": "Retest with a comparable photo: same distance, same straight-on angle, same even lighting, glasses off both times. Only a delta between comparable photos is worth reading as signal, and even then treat it as a trend across several scans rather than a fact from one."
+        },
+        {
+          "title": "What a real difference looks like",
+          "body": "A change in appearance shows up in the specific dimensions it would affect — the breakdown tells you whether the movement is spread across the measurements, which points to the face, or concentrated in one, which often points to the photo."
+        }
+      ]
+    },
+    {
+      "id": "run-your-scan",
+      "title": "Find your row on this chart",
+      "body": "That is the whole task: read the chart, then measure yourself against it. The site's browser scan does the measuring — one front-facing photo yields a 0–8 score and a tier label, computed on your own device, with nothing uploaded and photos staying on your device. Run the free scan at /free-psl-rating/, or use the camera variant at /camera-psl/ to scan straight from your camera. The scan itself lives on those pages; this chart is the map you bring your result back to."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the PSL scale the same as a 1–10 rating?",
+      "answer": "No. The chart on this page uses the community's 0–8 ladder, which is why it has nine tiers rather than ten. Some general looks-rating sites use 1–10 or 1–5 scales; their numbers are not interchangeable with these."
+    },
+    {
+      "question": "Does the scan compare my face against a database of other people's photos?",
+      "answer": "No. The score comes from geometric ratios measured between landmarks on your own face — there is no photo collection to compare against, and no other person's picture plays any part in your result."
+    }
+  ]
+}
