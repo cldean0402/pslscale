@@ -9,8 +9,11 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { formatDay } from "./blocks";
 import type { NativeRouteProps } from "./registry";
 
-/** The site's own paths the body names, as live links (same visible words). */
-const SITE_PATHS = /(\/(?:free-psl-rating|camera-psl)\/)/g;
+/** The site's own paths the body names, as live links (same visible words),
+    including the copy's inline `[label](path)` markdown links. */
+const SITE_PATHS =
+  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|psl-scale-chart)\/)\)|\/(?:free-psl-rating|camera-psl)\/)/g;
+
 
 /**
  * Body prose as the copy wrote it: one paragraph per blank-line block (the
@@ -23,13 +26,21 @@ function prose(text: string): ReactNode[] {
     .filter((part) => part.trim())
     .map((part, index) => (
       <p key={index}>
-        {part.split(SITE_PATHS).map((token, tokenIndex) =>
-          token === "/free-psl-rating/" || token === "/camera-psl/" ? (
+        {part.split(SITE_PATHS).map((token, tokenIndex) => {
+          const md = typeof token === "string" ? token.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/) : null;
+          if (md) {
+            return (
+              <a key={tokenIndex} href={md[2]}>
+                {md[1]}
+              </a>
+            );
+          }
+          return token === "/free-psl-rating/" || token === "/camera-psl/" ? (
             <a key={tokenIndex} href={token}>{token}</a>
           ) : (
             token
-          ),
-        )}
+          );
+        })}
       </p>
     ));
 }
