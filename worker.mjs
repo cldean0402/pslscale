@@ -146,6 +146,25 @@ export function permanentRedirectStatus(status) {
   return status === 307 ? 308 : status;
 }
 
+// - A planned page that was folded into another one keeps its old address
+// working: the old path answers a permanent redirect to the page that now
+// carries the content, with the query preserved and never for an /api path
+// (/methodology was folded into /how-it-works). GET/HEAD move with 301,
+// any other method with 308, like the slash redirect.
+const PATH_REDIRECTS = new Map([
+  ["/methodology", "/how-it-works/"],
+]);
+
+export function pathRedirectFor(requestUrl) {
+  let url;
+  try { url = new URL(requestUrl); } catch { return null; }
+  const bare = url.pathname.replace(/\/+$/, "") || "/";
+  const target = PATH_REDIRECTS.get(bare);
+  if (!target) return null;
+  url.pathname = target;
+  return url.href;
+}
+
 // - Next's hashed build output (/_next/static/), and the platform files
 //   emit-static-assets.mjs names by their hash (/__shipsite/static/), never
 //   change under their name, yet they were served max-age=0, so every page
@@ -570,6 +589,8 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const moved = pathRedirectFor(request.url);
+    if (moved) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: moved, "Cache-Control": "public, max-age=3600" } });
     const { pathname } = new URL(request.url);
     const isApi = pathname === "/api" || pathname.startsWith("/api/");
     const response = isApi
