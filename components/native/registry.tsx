@@ -10,6 +10,7 @@ import { CameraPslPage } from "./CameraPslPage";
 import { FreePslRatingPage } from "./FreePslRatingPage";
 import { HowItWorksPage } from "./HowItWorksPage";
 import { HowToImprovePslPage } from "./HowToImprovePslPage";
+import { PslScaleChartPage } from "./PslScaleChartPage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PricingPage } from "./PricingPage";
@@ -34,6 +35,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/free-psl-rating/": FreePslRatingPage,
   "/how-it-works/": HowItWorksPage,
   "/how-to-improve-psl/": HowToImprovePslPage,
+  "/psl-scale-chart/": PslScaleChartPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,

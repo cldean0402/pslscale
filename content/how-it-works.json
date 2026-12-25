@@ -147,7 +147,7 @@
     {
       "id": "run-your-scan",
       "title": "Run your own scan",
-      "body": "Reading the method is the fast way to a better scan: one straight-on photo in even light, and the tool does the rest on your device. The free PSL rating tool lives on the homepage — start there — or head straight to the dedicated free rating page at /free-psl-rating/. If you would rather skip the upload and shoot live, the camera version at /camera-psl/ runs the same scan through your camera.",
+      "body": "Reading the method is the fast way to a better scan: one straight-on photo in even light, and the tool does the rest on your device. The free PSL rating tool lives on the homepage — start there — or head straight to the dedicated free rating page at /free-psl-rating/. If you would rather skip the upload and shoot live, the camera version at /camera-psl/ runs the same scan through your camera. When the score comes back, the [PSL scale chart](/psl-scale-chart/) shows where it sits: one row per tier from 0 to 8, with each range and its meaning.",
       "items": [
         {
           "title": "Homepage tool",

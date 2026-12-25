@@ -262,6 +262,17 @@
       "navLabel": "Improve Your PSL",
       "lastModified": "2026-12-24",
       "canonical": "/how-to-improve-psl/"
+    },
+    {
+      "path": "/psl-scale-chart/",
+      "contentKey": "psl-scale-chart",
+      "role": "guide",
+      "title": "PSL Scale Chart: 0–8 Tiers, Ranges and Meanings",
+      "description": "The full PSL scale chart from 0 to 8: every tier's score range and what it means, plus a free on-device scan to see which tier your own score falls in.",
+      "index": true,
+      "navLabel": "PSL scale chart",
+      "lastModified": "2026-12-25",
+      "canonical": "/psl-scale-chart/"
     }
   ],
   "nav": [
@@ -280,6 +291,10 @@
     {
       "label": "How it works",
       "href": "/how-it-works/"
+    },
+    {
+      "label": "PSL scale chart",
+      "href": "/psl-scale-chart/"
     },
     {
       "label": "Improve Your PSL",
@@ -1029,6 +1044,10 @@
         {
           "label": "PSL Scale",
           "href": "/"
+        },
+        {
+          "label": "PSL scale chart",
+          "href": "/psl-scale-chart/"
         },
         {
           "label": "Improve Your PSL",
