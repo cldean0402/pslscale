@@ -87,7 +87,7 @@
         },
         {
           "title": "4. Per-dimension scores mapped to the 0–8 scale",
-          "body": "Each ratio maps to a per-dimension score, each dimension arrives with its explanation, and the dimensions combine into your total 0–8 score with its tier label on the result card."
+          "body": "Each ratio maps to a per-dimension score on its own — measured from landmarks, compared against the reference proportions, scored. Where those scores land on the card, and how to check them, is the worked example below."
         }
       ]
     },

@@ -68,6 +68,16 @@
       "body": "There is no upload path in this tool — not an encrypted one, not a deleted-after-processing one, none at all. The scan runs in your browser through WebAssembly, using WebGPU where your device supports it, so the measurement happens on your own hardware and the photo is never stored or sent to a server. That is not a policy promise you have to take on faith; it is how the tool is built. You can load this page, go offline after the model has loaded, and the scanner still works — which is only possible because nothing round-trips anywhere. Your photo is not kept, logged, trained on or reviewed, because there is no moment at which it is anywhere but your device. It is also why a free PSL rating here never gates the result behind an email or an account: with no server step, there is nothing to gate access to."
     },
     {
+      "id": "scan-another-photo",
+      "title": "Scan another photo",
+      "body": "The scanner stays live at the top of this page, so rescanning a new photo — or the same one after a haircut, a skincare stretch or better lighting — takes seconds and costs nothing again. Keep the shooting conditions the same between scans so any change in the number is a change in you. Each scan stands alone, so if you want to track scores over time and compare before and after side by side, that lives in saved history rather than this page. When a rescan shows a score you want to change deliberately, the same step follows: [How to improve your PSL: practical steps by dimension](/how-to-improve-psl/) reads your dimension ratios into a practical plan."
+    },
+    {
+      "id": "about-this-rating",
+      "title": "What this rating is, plainly",
+      "body": "A PSL rating here is a 2D geometric estimate — a measurement of ratios in one photo, offered in the context of the PSL community's scale. It is not medical assessment, not professional judgement, and not fit for evaluative use of any kind; it answers a curiosity about proportions, nothing further. Last updated alongside the current methodology page."
+    },
+    {
       "id": "faq",
       "title": "Free PSL rating FAQ",
       "body": "",
@@ -97,16 +107,6 @@
           "body": "No — it is the same engine and the same measurement pass. Shooting live only changes how the photo gets in; the camera PSL page covers how to shoot one the engine can read well."
         }
       ]
-    },
-    {
-      "id": "scan-another-photo",
-      "title": "Scan another photo",
-      "body": "The scanner stays live at the top of this page, so rescanning a new photo — or the same one after a haircut, a skincare stretch or better lighting — takes seconds and costs nothing again. Keep the shooting conditions the same between scans so any change in the number is a change in you. Each scan stands alone, so if you want to track scores over time and compare before and after side by side, that lives in saved history rather than this page. When a rescan shows a score you want to change deliberately, the same step follows: [How to improve your PSL: practical steps by dimension](/how-to-improve-psl/) reads your dimension ratios into a practical plan."
-    },
-    {
-      "id": "about-this-rating",
-      "title": "What this rating is, plainly",
-      "body": "A PSL rating here is a 2D geometric estimate — a measurement of ratios in one photo, offered in the context of the PSL community's scale. It is not medical assessment, not professional judgement, and not fit for evaluative use of any kind; it answers a curiosity about proportions, nothing further. Last updated alongside the current methodology page."
     }
   ],
   "faq": []
