@@ -273,6 +273,17 @@
       "navLabel": "PSL scale chart",
       "lastModified": "2026-12-25",
       "canonical": "/psl-scale-chart/"
+    },
+    {
+      "path": "/psl-glossary/",
+      "contentKey": "psl-glossary",
+      "role": "guide",
+      "title": "PSL Wiki: Scale Terms and Community Vocabulary",
+      "description": "A plain-English PSL glossary: canthal tilt, hunter eyes, gonial angle, midface and lower-third terms, each tied to the dimension the scan measures.",
+      "index": true,
+      "navLabel": "PSL Glossary",
+      "lastModified": "2026-12-26",
+      "canonical": "/psl-glossary/"
     }
   ],
   "nav": [
@@ -295,6 +306,10 @@
     {
       "label": "PSL scale chart",
       "href": "/psl-scale-chart/"
+    },
+    {
+      "label": "PSL Glossary",
+      "href": "/psl-glossary/"
     },
     {
       "label": "Improve Your PSL",

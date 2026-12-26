@@ -12,7 +12,8 @@ import type { NativeRouteProps } from "./registry";
 import type { PageTable as PageTableShape } from "@/lib/content";
 
 /** The site's own paths the body names, as live links (same visible words). */
-const SITE_PATHS = /(\/(?:free-psl-rating|camera-psl|how-it-works)\/)/g;
+const SITE_PATHS =
+  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary)\/)\)|(\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary)\/))/g;
 
 /**
  * Body prose as the copy wrote it: one paragraph per blank-line block (the
@@ -26,15 +27,27 @@ function prose(text: string): ReactNode[] {
     .filter((part) => part.trim())
     .map((part, index) => (
       <p key={index}>
-        {part.split(SITE_PATHS).map((token, tokenIndex) =>
-          token === "/free-psl-rating/" || token === "/camera-psl/" || token === "/how-it-works/" ? (
+        {part.split(SITE_PATHS).map((token, tokenIndex) => {
+          const md =
+            typeof token === "string" ? token.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/) : null;
+          if (md) {
+            return (
+              <a key={tokenIndex} href={md[2]}>
+                {md[1]}
+              </a>
+            );
+          }
+          return token === "/free-psl-rating/" ||
+            token === "/camera-psl/" ||
+            token === "/how-it-works/" ||
+            token === "/psl-glossary/" ? (
             <a key={tokenIndex} href={token}>
               {token}
             </a>
           ) : (
             token
-          ),
-        )}
+          );
+        })}
       </p>
     ));
 }

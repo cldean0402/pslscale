@@ -12,7 +12,7 @@ import type { NativeRouteProps } from "./registry";
 /** The site's own paths the body names, as live links (same visible words),
     including the copy's inline `[label](path)` markdown links. */
 const SITE_PATHS =
-  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|psl-scale-chart)\/)\)|\/(?:free-psl-rating|camera-psl)\/)/g;
+  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|psl-scale-chart|psl-glossary)\/)\)|\/(?:free-psl-rating|camera-psl|psl-glossary)\/)/g;
 
 
 /**
@@ -35,7 +35,7 @@ function prose(text: string): ReactNode[] {
               </a>
             );
           }
-          return token === "/free-psl-rating/" || token === "/camera-psl/" ? (
+          return token === "/free-psl-rating/" || token === "/camera-psl/" || token === "/psl-glossary/" ? (
             <a key={tokenIndex} href={token}>{token}</a>
           ) : (
             token
