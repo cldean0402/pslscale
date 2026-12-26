@@ -145,7 +145,7 @@
     {
       "id": "run-your-scan",
       "title": "Find your row on this chart",
-      "body": "That is the whole task: read the chart, then measure yourself against it. The site's browser scan does the measuring — one front-facing photo yields a 0–8 score and a tier label, computed on your own device, with nothing uploaded and photos staying on your device. Run the free scan at /free-psl-rating/, or use the camera variant at /camera-psl/ to scan straight from your camera. The scan itself lives on those pages; this chart is the map you bring your result back to."
+      "body": "That is the whole task: read the chart, then measure yourself against it. The site's browser scan does the measuring — one front-facing photo yields a 0–8 score and a tier label, computed on your own device, with nothing uploaded and photos staying on your device. Run the free scan at /free-psl-rating/, or use the camera variant at /camera-psl/ to scan straight from your camera. The scan itself lives on those pages; this chart is the map you bring your result back to. And when a tier-row term (canthal tilt, gonial angle, hunter eyes) is new to you, the [PSL glossary](/psl-glossary/) explains it in plain words."
     }
   ],
   "faq": [

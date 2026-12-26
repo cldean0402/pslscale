@@ -1,0 +1,133 @@
+{
+  "title": "PSL Wiki: Scale Terms and Community Vocabulary | Pslscale",
+  "description": "A plain-English PSL glossary: canthal tilt, hunter eyes, gonial angle, midface and lower-third terms, each tied to the dimension the scan measures.",
+  "h1": "PSL Terms: What the Community Slang Actually Means",
+  "heroText": "The scan is one click away: [run the free PSL scan](/) whenever you're ready, and keep this page open as your dictionary. You came here to look up PSL slang — canthal tilt, hunter eyes, gonial angle — without digging through forum threads, and that is exactly what this glossary is for. What makes it different from every other PSL wiki: no ranking glossary tells you what an actual scan measures for each term, so every entry here ends by naming the dimension in your own result card that the slang describes.",
+  "ctas": [
+    {
+      "label": "Run the free scan",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the score chart",
+      "href": "/psl-scale-chart/"
+    },
+    {
+      "label": "How the scan works",
+      "href": "/how-it-works/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "a-z-quick-list",
+      "title": "Every term, one line each",
+      "body": "Scan the list, find your term, jump to its entry. Each line is the whole definition compressed; the sections below unpack it and name the measurement behind it.",
+      "items": [
+        {
+          "title": "PSL scale",
+          "body": "The community's 0–8 rating ladder, where each rung describes how a face measures up on the proportions the community tracks. The [score chart](/psl-scale-chart/) walks each rung."
+        },
+        {
+          "title": "Canthal tilt",
+          "body": "The angle between the inner and outer corners of the eye — read as positive, neutral or negative depending on which corner sits higher."
+        },
+        {
+          "title": "Hunter eyes",
+          "body": "Slang for eyes that read as narrowly set and framed by a compact eye area, the way a predator's gaze is described in community shorthand."
+        },
+        {
+          "title": "Prey eyes",
+          "body": "The counterpart slang: eyes that read as wide-set with a rounder, more exposed eye area."
+        },
+        {
+          "title": "Gonial angle",
+          "body": "The angle the jaw makes where it turns from the vertical ramus toward the chin — community shorthand for a sharp versus soft jawline."
+        },
+        {
+          "title": "Midface ratio",
+          "body": "How the height of the midface — eyes to nose base — sits against the rest of the face; shorter is what the community calls compact."
+        },
+        {
+          "title": "Compactness",
+          "body": "The umbrella term for a face whose features fill its frame tightly: short midface, close-set eyes, balanced thirds."
+        },
+        {
+          "title": "Chin",
+          "body": "The forward-and-down endpoint of the lower third; in PSL talk, judged by how it closes the face's vertical line."
+        },
+        {
+          "title": "Philtrum",
+          "body": "The strip of skin between nose base and upper lip; shorter philtrums are part of what the community reads as a tighter lower third."
+        },
+        {
+          "title": "Lower third",
+          "body": "The bottom band of the face — nose base to chin — home of the jaw, chin and philtrum discussion."
+        }
+      ]
+    },
+    {
+      "id": "canthal-tilt",
+      "title": "Canthal tilt: positive, neutral, negative",
+      "body": "Canthal tilt describes the slope between the two corners of each eye. The **inner canthus** is the corner near the nose; the **outer canthus** is the corner near the temple. When the outer corner sits higher than the inner corner, the tilt is **positive** — the upward slant most community threads treat as the desirable read. When the two corners sit level, the tilt is **neutral**. When the outer corner sits lower, the tilt is **negative**, which the community usually frames as a downward, tired-looking slant.\n\nWhat the scan measures: the eye-area dimensions in your result — the eye distance ratio (how the spacing between your eyes relates to your face width) together with the eye-area measurement — are computed from the same landmark corners the tilt is defined by. What your own number shows you: whether your eye area reads close-set or wide-set for your face, and how much of your overall score the eye-area dimension is contributing. A photo taken at an angle bends these corner landmarks, so if the eye-area explanation on your card reads wrong to you, retake the photo square to the lens before drawing any conclusion."
+    },
+    {
+      "id": "hunter-vs-prey-eyes",
+      "title": "Hunter eyes vs prey eyes",
+      "body": "**Hunter eyes** is the community's shorthand for an eye area that reads narrow and contained: eyes set relatively close for the face's width, with a compact eye region that doesn't show much exposed white around the iris. The metaphor is a predator's forward-facing, focused gaze. **Prey eyes** is its mirror image: eyes set wider apart, with a rounder and more open eye area that shows more of the eye's surroundings — the wide-set, watchful look the metaphor borrows from grazing animals.\n\nWhat the scan measures: both terms live on the same two dimensions — the eye distance ratio (inter-eye spacing against face width) and the eye-area measurement. Neither is an opinion in the scan; both come out of landmark arithmetic.\n\nHow this connects to your scan result: your result card lists the eye dimensions with their own scores and explanations. Read the explanation on the eye-distance line and you have your answer — the card will describe your spacing as sitting closer or wider for your face, which is precisely the hunter-versus-prey axis, translated out of slang and into your own geometry. If you want the full path from photo to those numbers, [how the scan works](/how-it-works/) steps through it."
+    },
+    {
+      "id": "gonial-angle",
+      "title": "Gonial angle and the jawline",
+      "body": "The **gonion** is the corner of the jaw where the vertical back edge (the ramus) turns forward toward the chin. The **gonial angle** is the angle measured at that turn. Community usage splits roughly into: a sharper, more closed angle reads as a defined, angular jawline, while a more open angle reads as soft or tapered. It is one of the most-cited numbers in jaw threads, and one of the hardest to eyeball — which is why threads argue about it endlessly.\n\nWhat the scan measures: the jaw dimension in your breakdown is tracked from the landmarks along your jawline, capturing how your jaw's structure scores against the reference proportions — the same structure the gonial angle describes, measured instead of guessed.\n\nWhat your own measurement means for you: find the jaw line on your per-dimension card and read its explanation. It tells you whether your jaw measurement pulled your score up or held it down, and what tends to move that dimension. Note the honest limit: a front-facing scan sees your jaw as it presents from the front, not the side-profile angle a clinic would measure with an X-ray — so treat the dimension as a front-view read of your jawline, not a surgical figure. If a dimension reads lower than you expected, [how to improve your PSL score](/how-to-improve-psl/) turns it into practical direction."
+    },
+    {
+      "id": "midface-and-compactness",
+      "title": "Midface ratio and compactness",
+      "body": "The **midface** is the band between the eyes and the base of the nose. The **midface ratio** compares that band's height against the face's overall vertical proportions: a shorter midface scores what the community calls compact, a longer midface reads elongated. **Compactness** is the umbrella term built from this and its neighbours — short midface, close-set eyes, balanced vertical thirds — describing a face whose features fill its frame tightly rather than spreading across it. When a thread praises someone's \"compact\" face, it is usually summing up those measurements in one word.\n\nWhat the scan measures: the midface dimensions on your card report how your midface height and the face's vertical balance score against the reference proportions — the inputs compactness talk is really about.\n\nYour number, step by step: run the [free scan](/) with one front-facing photo, open the per-dimension breakdown on the result card, and find the midface lines. The explanation beside each tells you in plain language whether your midface reads compact or elongated for your face and what it contributed to your total on the [PSL scale](/psl-scale-chart/). That is the whole move this glossary keeps making: the slang names the dimension, and the dimension carries your number."
+    },
+    {
+      "id": "lower-third",
+      "title": "Chin, philtrum and the lower third",
+      "body": "The **lower third** is the bottom band of the face, from the base of the nose to the bottom of the chin. Three slang terms live inside it. The **chin** is the band's forward-and-down endpoint; community reads judge it by how convincingly it closes the face's vertical line. The **philtrum** is the strip between nose base and upper lip, where shorter reads tighter and longer reads longer-faced. And \"lower third\" talk generally — jaw, chin, philtrum together — is where most of the community's jawline commentary actually happens, because the band's height dominates how long or short the whole face reads.\n\nWhat the scan measures: the lower face ratio — nose-base-to-chin height against the face's overall vertical proportions — is the measured counterpart of every lower-third claim in a thread. It is the number that decides whether your lower band reads long, balanced or short.\n\nWhere your figure lives: on your result card, in the lower-face dimension, with its own score and explanation. Read that line and you have your lower-third answer without posting a photo for strangers to judge. For the full ladder your dimensions feed into, the [score chart](/psl-scale-chart/) shows what each rung means."
+    },
+    {
+      "id": "not-measured",
+      "title": "Terms the scan does not measure (and why)",
+      "body": "An honest glossary draws the line where the scan does. Some community terms have no measured counterpart in a front-facing, landmark-based scan, and pretending otherwise would make every number on your result card less trustworthy. Here are the common ones, and why they sit outside the scan.",
+      "items": [
+        {
+          "title": "Skin quality, hair and grooming",
+          "body": "Real and frequently discussed, but geometric: landmarks find feature positions, not texture, hair density or styling. They can move how a face reads without changing a single ratio."
+        },
+        {
+          "title": "Forward growth and profile terms",
+          "body": "Maxilla and forward-growth talk describes the face from the side. The scan takes a front-facing photo, so profile-only angles simply are not in its field of view."
+        },
+        {
+          "title": "Frame, height and body",
+          "body": "Community ratings often fold body context into a verdict. A face scan measures a face; shoulders, height and build are outside the frame on purpose."
+        },
+        {
+          "title": "Expression and eye-state slang",
+          "body": "\"Dead eyes\" and similar terms describe momentary expression — eyelid state, gaze, muscle tone — not fixed geometry, so no landmark ratio can carry them."
+        }
+      ]
+    },
+    {
+      "id": "from-term-to-number",
+      "title": "From a term to your own number",
+      "body": "That is the glossary: every slang term above either maps to a dimension on your result card — eye area for canthal tilt and hunter-versus-prey, the jaw dimension for the gonial angle, the midface dimensions for compactness, the lower face ratio for chin and philtrum talk — or it does not, and the honest section says so. The close of the loop is one step: run the scan, open the per-dimension breakdown, and match each term you came here with to the dimension carrying it. The rating is arithmetic on landmarks, nothing more — and now you know exactly which arithmetic each word in a thread is pointing at."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which photo should I use to check my own numbers?",
+      "answer": "The same photo the scan always wants: one front-facing shot, head level, in even light with the whole face in frame. The glossary dimensions are only as good as that input, and the photo never leaves your device — every measurement happens in your browser."
+    },
+    {
+      "question": "Are these terms medical measurements?",
+      "answer": "No. Canthal tilt, gonial angle and the rest are community vocabulary describing proportions, and the scan turns them into an entertainment rating built from landmark geometry. Nothing on this page is a clinical figure, and nothing here is medical or surgical guidance."
+    }
+  ]
+}
