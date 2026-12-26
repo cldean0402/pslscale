@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Pslscale — Free PSL Face Rating, 0–8 Score Explained",
-      "description": "Get a free PSL scale rating in your browser: one front-facing photo, a 0–8 score with its tier label and per-dimension ratios. Nothing uploads and there is no sign-up.",
+      "title": "PSL Scale: Free Face Rating 0–8 — Upload a Photo, See Your Tier",
+      "description": "Check your PSL score free: upload one photo, get a 0–8 rating, its tier and what each dimension measures.",
       "index": true,
       "canonical": "/",
       "navLabel": "PSL Scale",
@@ -42,7 +42,7 @@
       "copyContractRef": "copy:05f4315f9e0e2d4a084508e100d7494b6d2b772fe805259bea54134dfcf19bd0",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-16"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/pricing/",
