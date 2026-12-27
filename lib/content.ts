@@ -156,6 +156,18 @@ function stripEvidenceMarkers(value: string): string {
 }
 
 function sanitizeProse(value: string): string {
+  // Blank-line blocks are paragraph breaks the prose renderer splits on
+  // ("a paragraph per blank-line block"): sanitize each block whole, then
+  // keep the breaks instead of joining sentences across them into one run.
+  return String(value ?? "")
+    .split(/\n{2,}/)
+    .map((block) => sanitizeProseBlock(block))
+    .filter(Boolean)
+    .join("\n\n")
+    .trim();
+}
+
+function sanitizeProseBlock(value: string): string {
   const normalized = stripEvidenceMarkers(String(value ?? "")).replace(VISITOR_HEADING_PREFIX, "").replace(/\bthis shard\b/gi, "this page").trim();
   if (!normalized) return "";
   return (normalized.match(/[\s\S]*?(?:[.!?。！？]+(?=\s|$)|$)/g) ?? [])
