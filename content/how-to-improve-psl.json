@@ -20,6 +20,25 @@
   ],
   "sections": [
     {
+      "id": "what-the-score-measures",
+      "title": "What a PSL rating actually measures",
+      "body": "Before anything can be improved, it helps to be precise about what the number is. The scan reads one front-facing photo, finds 478 landmarks across your face, and computes geometric ratios between them. Three families of ratio drive the score: the eye distance ratio (spacing between the eyes measured against face width), the lower face ratio (nose-base-to-chin height against the face's vertical proportions), and an overall harmony read across all the tracked dimensions together.\n\nThat means \"improving your PSL\" is not about chasing a bigger number — it means changing what those ratios measure, or fixing the photo so the ratios measure your face rather than your camera work. Everything below follows from that distinction. Some real-world changes move the geometry. Others only change how a photo reads, which moves the score too, but not for the reason you might hope.",
+      "items": [
+        {
+          "title": "What the scan sees",
+          "body": "Coordinates, then ratios, then a score. The landmark model finds the corners of the eyes, the nose base, the chin, the jawline and hundreds of points between, and everything the score reports comes from arithmetic on those positions."
+        },
+        {
+          "title": "What it does not see",
+          "body": "Style, grooming polish, expression or vibe do not enter the arithmetic as such. Where they change the geometry you present — a sharper jaw edge, less visible bloating — they move ratios. Where they only change surface appearance, they move nothing the scan measures directly."
+        },
+        {
+          "title": "Why this definition matters",
+          "body": "If you know which dimension a change touches, you know where to look on the result card after re-testing. A change that should move the lower face ratio but doesn't means either the change is slower than the re-test or the photo differed. That diagnosis is the whole re-test loop."
+        }
+      ]
+    },
+    {
       "id": "dimension-by-dimension",
       "title": "What you can do, dimension by dimension",
       "body": "The rating breaks into four dimensions: jawline definition, eye area, skin quality and overall harmony. Each one pairs a set of practical steps with an honest label — whether the steps can move the measured ratio, or whether they mainly affect how the photo reads. Both are worth doing; only the first is a change to your face as the scan measures it.",
@@ -126,5 +145,10 @@
       ]
     }
   ],
-  "faq": []
+  "faq": [
+    {
+      "question": "Is improving your PSL score the same as improving how you look?",
+      "answer": "Not exactly, and the difference is the point of this page. The scan measures geometry only, so some changes that make you look better in daily life — style, presentation polish — sit outside the ratios, while other changes reach the measurement directly. Work the dimensions the scan can credit, and treat everything else as a separate project the score will not record."
+    }
+  ]
 }
