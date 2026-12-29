@@ -284,6 +284,17 @@
       "navLabel": "PSL Glossary",
       "lastModified": "2026-12-26",
       "canonical": "/psl-glossary/"
+    },
+    {
+      "path": "/psl-score-meaning/",
+      "contentKey": "psl-score-meaning",
+      "role": "guide",
+      "title": "What Your PSL Score Means: Every Tier from 0 to 8",
+      "description": "What each PSL score from 0 to 8 means, which tiers count as good, and how to read your own rating — with a free on-device scan to get your score.",
+      "index": true,
+      "navLabel": "What Your Score Means",
+      "lastModified": "2026-12-29",
+      "canonical": "/psl-score-meaning/"
     }
   ],
   "nav": [
@@ -310,6 +321,10 @@
     {
       "label": "PSL Glossary",
       "href": "/psl-glossary/"
+    },
+    {
+      "label": "What Your Score Means",
+      "href": "/psl-score-meaning/"
     },
     {
       "label": "Improve Your PSL",
@@ -1063,6 +1078,10 @@
         {
           "label": "PSL scale chart",
           "href": "/psl-scale-chart/"
+        },
+        {
+          "label": "What Your Score Means",
+          "href": "/psl-score-meaning/"
         },
         {
           "label": "Improve Your PSL",

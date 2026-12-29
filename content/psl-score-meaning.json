@@ -1,0 +1,110 @@
+{
+  "title": "What Your PSL Score Means: Every Tier from 0 to 8",
+  "description": "What each PSL score from 0 to 8 means, which tiers count as good, and how to read your own rating — with a free on-device scan to get your score.",
+  "h1": "What Your PSL Score Means: Every Tier from 0 to 8",
+  "heroText": "Your PSL score is a single number from 0 to 8, and every rung of that ladder means something specific. This page walks through what each score represents, answers the questions everyone actually asks next — is a 5 good, is my score good or bad, what is the average — and shows what moves a face between tiers. If you don't have a score yet, the free scan gives you one in your browser, photo never leaving your device.",
+  "ctas": [
+    {
+      "label": "Get your score free",
+      "href": "/free-psl-rating/",
+      "primary": true
+    },
+    {
+      "label": "See the full tier chart",
+      "href": "/psl-scale-chart/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-each-score-means",
+      "title": "The 0–8 ladder, rung by rung",
+      "body": "The PSL scale is a decile-style ladder the community uses to describe faces: nine rungs, from 0 at the bottom to 8 at the top. Your score places your measured proportions somewhere on that ladder, and the scan pairs your number with a tier label so you always know which rung you're standing on.\n\nWhat follows is what each region of the ladder represents — the meaning of the rungs, not a wall of cut-off numbers. The exact boundaries and the full ranges table live on the PSL scale chart, and this page links you there once rather than duplicating it: here we interpret, there the chart lists.",
+      "items": [
+        {
+          "title": "0–2: the bottom of the ladder",
+          "body": "These rungs describe faces whose measured proportions sit far from the reference ideals the scale grew up describing. They are rare in practice — most real faces simply do not land here, because everyday faces have broadly ordinary geometry even when people feel otherwise about themselves."
+        },
+        {
+          "title": "3–5: the middle of the ladder",
+          "body": "This is where the bulk of scans land, and where most of the community's day-to-day vocabulary operates. A score here means the measured ratios are broadly ordinary: some dimensions near the reference proportions, some a little off. The middle of the ladder is the honest centre of gravity for real faces — landing here is the normal outcome, not a verdict."
+        },
+        {
+          "title": "6–8: the top of the ladder",
+          "body": "The upper rungs describe faces whose proportions sit distinctly close to the reference ideals across most dimensions. As with the bottom, these scores are uncommon — which is exactly why the community treats them as notable. A 7 or 8 means multiple measurements, not just one flattering ratio, lined up together."
+        }
+      ]
+    },
+    {
+      "id": "is-your-score-good",
+      "title": "Is your score good? The honest answers",
+      "body": "Three questions follow the score almost every time, and each has an answer that doesn't require anyone's opinion — including ours. The trick is to anchor everything to the tier label the scan already gave you, rather than to vibes.",
+      "items": [
+        {
+          "title": "\"Is a 5 good?\"",
+          "body": "A 5 sits near the middle of the 0–8 ladder, so the question becomes: what does the tier table call that rung? Check where 5 falls on the PSL scale chart and read its label — that label is the definition of what a 5 means in this system, full stop. If you want a judgment beyond the label, you're asking for opinion, and no score can give you one."
+        },
+        {
+          "title": "\"Is my score good or bad?\"",
+          "body": "The scan doesn't score opinions; it scores measured proportions against reference ideals and hands you a tier label. \"Good or bad\" is answered the same way: your label, not a feeling. If your label is one of the middle-tier labels, your proportions are broadly ordinary — that is the whole finding. The useful question isn't good or bad but which specific dimensions sit above and below, because that breakdown is what the result card shows you and what a re-scan can actually track."
+        },
+        {
+          "title": "\"What is the average score?\"",
+          "body": "Honestly: we don't know, and neither does anyone quoting a number at you. No verified population average for this scale exists in our evidence, and we won't invent one to sound authoritative. What we can say without inventing anything is that scans cluster toward the middle of the ladder — the extremes at both ends are rare — which is why middle-tier labels are the common result. Your own card, with its score and label, is the only average that matters for your question."
+        }
+      ]
+    },
+    {
+      "id": "what-moves-your-score",
+      "title": "What moves a score between tiers",
+      "body": "The score isn't a vibe the tool has about your photo — it's arithmetic on measured facial proportions. The scan places 478 facial landmarks on your photo, computes the ratios the community has always argued about, scores each dimension on its own, and combines them into the 0–8 total. So when a score moves between tiers, it's because those measurements moved — and you can see exactly which ones.",
+      "items": [
+        {
+          "title": "The eye distance ratio",
+          "body": "Inter-eye spacing measured against face width — the measurement behind the community's close-set and wide-set vocabulary. If your eyes sit closer together or wider apart relative to your face width than the reference proportions, this dimension scores lower and drags the total with it."
+        },
+        {
+          "title": "The lower face ratio",
+          "body": "The height of the lower third — nose base to chin — measured against the face's vertical proportions. This is why jaw and chin length dominate PSL discussion: a long or short lower third moves this ratio visibly, and the ratio moves the score."
+        },
+        {
+          "title": "The landmarks behind both",
+          "body": "Every one of these ratios is built from landmark positions: eye corners, pupils, nose base, chin, jawline and the rest of the mesh. The methodology behind the measurement — which points, which ratios, which reference proportions — is laid out step by step on the How It Works page, and the result card labels each dimension so no number arrives unexplained."
+        },
+        {
+          "title": "Reading a card: a worked example",
+          "body": "Suppose your card shows a total in the middle of the ladder with a mid-tier label. The per-dimension breakdown shows the eye distance ratio scoring close to the reference ideal while the lower face ratio sits a little off. That combination is your score's whole story: one dimension held steady, one pulled the total down. If you re-scan after a change and the label holds while that dimension's number moves, you've measured the change — which is what makes the card worth reading rather than just the rung."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this score is — and is not",
+      "body": "A page that explains tier meanings owes you the limits too, plainly, before you plan anything around the number.",
+      "items": [
+        {
+          "title": "It is a 2D geometric measurement",
+          "body": "The score is derived from one front-facing photo: flat, two-dimensional ratios between landmark positions. It does not see depth, skin, expression in motion, or how you carry yourself in a room. A measurement of one flat image is the entire input, and the honest ceiling on what the output can tell you."
+        },
+        {
+          "title": "It is not a professional or medical judgement",
+          "body": "The scan is an entertainment rating built from arithmetic. It is not a clinical assessment, not a diagnosis, and not a basis for medical or surgical decisions — no tier label on the ladder should be read as advice to change anything about your face."
+        },
+        {
+          "title": "It inherits your photo's quality",
+          "body": "A tilted head or strong side shadow bends the very widths and lengths the ratios are built from, so a poor photo scores a poor version of your geometry. If a result seems off, retake it square to the camera in even light before believing the tier label — the input rules the output."
+        }
+      ]
+    },
+    {
+      "id": "get-your-score",
+      "title": "Don't have a score yet? Get one",
+      "body": "Everything above reads differently once it's about your own face instead of the scale in the abstract. The free PSL rating tool computes the full 0–8 score, your tier label, and every measured ratio on your own device — the photo never uploads, no account is needed, and each dimension arrives with a short explanation of what was measured and what it means. Run the scan, then come back to this page and read your rung with the breakdown in hand."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account or payment to see my tier label?",
+      "answer": "No. The scan is free with no sign-up: score, tier label and per-dimension breakdown all compute on your device in one pass."
+    }
+  ]
+}
