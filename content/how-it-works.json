@@ -132,15 +132,19 @@
     {
       "id": "limits",
       "title": "The honest limits",
-      "body": "This is a geometric entertainment score, and it is worth being completely plain about what that means.\n\nPhoto quality, camera angle and lighting shift the landmark positions, so the measurements shift with them — the same face scanned twice under different conditions can produce different numbers, and that variance is a property of photography, not of your face. A 2D photo flattens depth, so proportions that depend on it are approximated from a single viewpoint. And the tier label the score maps to is a community vocabulary, not a verdict: this rating is not a medical assessment, not a professional or hiring judgement, and not a basis for any decision about yourself beyond curiosity and tracking changes you choose to make. If a number on this site ever makes you consider a medical or surgical decision, close the tab — that is not what the tool is for, and it is not qualified for it.",
+      "body": "This is a geometric entertainment score, and it is worth being completely plain about what that means. Three limits decide how far the number can be pushed.",
       "items": [
         {
-          "title": "Variance is built in",
-          "body": "Angle, light and photo quality move the landmarks, so results vary between shots. Compare scans taken under the same conditions if you are tracking change over time."
+          "title": "Photography moves the number",
+          "body": "Photo quality, camera angle and lighting shift the landmark positions, so the measurements shift with them — the same face scanned twice under different conditions can produce different numbers, and that variance is a property of photography, not of your face. A 2D photo flattens depth, so proportions that depend on it are approximated from a single viewpoint. Compare scans taken under the same conditions if you are tracking change over time."
         },
         {
           "title": "What the score is not",
-          "body": "Not a medical, professional or hiring judgement. It is a geometric entertainment score on a community scale, and it should stay in that frame."
+          "body": "Not a medical assessment, not a professional or hiring judgement. The tier label the score maps to is a community vocabulary, not a verdict, and the rating is not a basis for any decision about yourself beyond curiosity and tracking changes you choose to make. It is a geometric entertainment score on a community scale, and it should stay in that frame."
+        },
+        {
+          "title": "If a number ever weighs on you",
+          "body": "If a number on this site ever makes you consider a medical or surgical decision, close the tab — that is not what the tool is for, and it is not qualified for it."
         }
       ]
     },
