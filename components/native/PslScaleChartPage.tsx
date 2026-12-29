@@ -13,7 +13,7 @@ import type { PageTable as PageTableShape } from "@/lib/content";
 
 /** The site's own paths the body names, as live links (same visible words). */
 const SITE_PATHS =
-  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary)\/)\)|(\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary)\/))/g;
+  /(\[[^\]]+\]\((?:\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary|psl-score-meaning)\/)\)|(\/(?:free-psl-rating|camera-psl|how-it-works|psl-glossary|psl-score-meaning)\/))/g;
 
 /**
  * Body prose as the copy wrote it: one paragraph per blank-line block (the
@@ -40,7 +40,8 @@ function prose(text: string): ReactNode[] {
           return token === "/free-psl-rating/" ||
             token === "/camera-psl/" ||
             token === "/how-it-works/" ||
-            token === "/psl-glossary/" ? (
+            token === "/psl-glossary/" ||
+            token === "/psl-score-meaning/" ? (
             <a key={tokenIndex} href={token}>
               {token}
             </a>
