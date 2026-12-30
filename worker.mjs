@@ -153,6 +153,10 @@ export function permanentRedirectStatus(status) {
 // any other method with 308, like the slash redirect.
 const PATH_REDIRECTS = new Map([
   ["/methodology", "/how-it-works/"],
+  // An alternate name for the glossary that got links (QA, this run): the
+  // page lives only at /psl-glossary/, so the old path answers a permanent
+  // redirect there.
+  ["/psl-wiki", "/psl-glossary/"],
 ]);
 
 export function pathRedirectFor(requestUrl) {
