@@ -1,0 +1,137 @@
+{
+  "title": "PSL Test: Take a Free, Private Test Online in Your Browser",
+  "description": "Take a free PSL test in your browser: one front-facing photo, an on-device 0–8 score with tier and ratios. Nothing uploads and your photo stays private.",
+  "h1": "The PSL Test: Take One Free, Right in Your Browser",
+  "heroText": "A PSL test scores a face against the community's 0–8 scale using measured proportions, not opinions. This page runs one free, right in your browser: one front-facing photo in, 478 facial landmarks computed on your own device, and a score with its tier and ratios out — before anything leaves your screen.",
+  "ctas": [
+    {
+      "label": "Free PSL rating tool",
+      "href": "/free-psl-rating/"
+    },
+    {
+      "label": "PSL scale chart",
+      "href": "/psl-scale-chart/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-psl-test",
+      "title": "What a PSL test is",
+      "body": "A PSL test is a community face rating scored against the 0–8 PSL scale — the ladder that grew out of looksmaxxing forums as a shared shorthand for how a face measures up. What separates it from a stranger's opinion is the input it accepts: instead of vibes, it is judged on measurable facial proportions, the same ratios the community cites when it debates a face. The score that comes back is arithmetic on those measurements, not a verdict from a panel.\n\nThat definition tells you what you actually get. When you take one here, you are not posting a photo and waiting; the test on this page runs free, in your browser, and returns a number with its reasoning attached. No account, no questionnaire, no queue of anonymous raters.\n\nIt is equally worth being clear about what it is not. It is not a certificate of attractiveness and not a judgment about you as a person — it is a geometry reading of one photo against one scale. People take a PSL test to locate themselves on the ladder the community talks in, to quantify a change after working on grooming or fitness, or simply out of curiosity. Whatever the reason, it asks exactly one thing of you: a front-facing photo of your own face. Everything else — the landmarks, the ratios, the score and its tier — is produced by the engine this site already runs, on your device, in seconds."
+    },
+    {
+      "id": "what-the-test-measures",
+      "title": "What the test measures",
+      "body": "So what does a PSL test actually measure? The scan starts by finding 478 facial landmarks on your photo — points along the brows, eyes, nose, lips, jawline and facial contour. The detection happens on your own device: the face model loads in your browser and marks the points locally, before any scoring begins.\n\nFrom those landmarks the engine derives ratios, not absolute sizes, which is why your distance from the camera can't inflate the score. Two of the ratios carry names you will see again on your result card: the eye distance ratio, which reads how your eye spacing sits relative to the rest of the midface, and the lower face ratio, which reads the balance between the midface and the lower third. Alongside them, further ratios describe jaw, cheek and brow relationships — each one a unitless number computed purely from landmark positions.\n\nThose ratios are what produce the two visible outputs: the 0–8 score and the tier label beside it. The score is a weighted read of the measurements; the tier is the rung of the ladder that score lands on. Because every output traces back to named ratios, a PSL test gives you something an opinion never can — you can see which measurement pulled the number up or down, which is exactly what the result section below unpacks.",
+      "items": [
+        {
+          "title": "478 landmarks, found locally",
+          "body": "The scan places 478 points across your facial features in the browser. No stage of the landmark detection touches a server; it runs on the processor in your own device."
+        },
+        {
+          "title": "Named, unitless ratios",
+          "body": "The eye distance ratio and the lower face ratio are the two you will see by name on the result card. Ratios compare one facial span to another, so camera distance and photo resolution do not change what they read."
+        },
+        {
+          "title": "Two outputs per scan",
+          "body": "Every completed scan yields one score between 0 and 8 and one tier label derived from it — nothing more, nothing hidden behind a paywall on this page."
+        }
+      ]
+    },
+    {
+      "id": "take-the-test",
+      "title": "How to take the test",
+      "body": "Taking the PSL test takes one photo and one click. Pick a straight-on, evenly lit, front-facing photo of your own face — eyes level with the camera, no strong light from one side, nothing covering the brows or jawline — and run the embedded scan in this section. There is no sign-up, no questionnaire and no upload: the scan starts when you give it a photo and ends when your result card fills in. The engine is the same one behind the site's full free PSL rating at /free-psl-rating/; this page simply runs one test in one sitting, on the single input this search asks for.",
+      "items": [
+        {
+          "title": "Worked example",
+          "body": "Input: a straight-on phone selfie, face centered, hair off the forehead, even room light. Run: the face model loads in your browser, the landmarks are placed, the ratios are computed. Output: the result card shows a score between 0 and 8, the tier label beside it, and each ratio with its value and a one-line explanation. Swap the photo for another and the card re-fills from scratch — the example is fully editable because every run is live."
+        },
+        {
+          "title": "Verify the output is real",
+          "body": "Re-run the scan with the lights dimmed or the phone tilted a few degrees: the score moves. That difference is your check — a canned result would return the same number regardless of the input photo. Two honest photos of the same face, shot minutes apart in the same light, should land close together; a deliberately angled one should not."
+        },
+        {
+          "title": "Troubleshooting",
+          "body": "\"No face detected\" almost always means the landmark step failed, not that you did: usual culprits are strong backlight, a sharp downward camera angle, hair covering the brow line, or a crop so tight the jaw contour is cut off. Fix the light, square the camera, leave breathing room around the head, and run the PSL test again. One face per photo — a second person or a poster face in frame can confuse the detection."
+        }
+      ]
+    },
+    {
+      "id": "what-your-result-shows",
+      "title": "What your result shows",
+      "body": "When your PSL test finishes, the result card shows three things, and the third is the one worth your time. First, your score: a decimal between 0 and 8. Second, your tier: the label for where that score sits on the ladder. Third, each ratio beside its number, with a short explanation of what the measurement reads. The point of that third part is that the number is never the whole answer — two faces can share a score for different reasons, and the ratio list is where the difference shows.\n\nRead the result as a map, not a sentence about you. If the lower face ratio sits at one extreme, that is a specific, visible fact about proportions you can compare after a haircut, a beard, or simply a better photo. If the eye distance ratio reads mid-range, that dimension is not what is moving your number.\n\nFor the full written layer, the chart of every tier and its range is on the PSL scale chart at /psl-scale-chart/, and what each individual score means is on the PSL score meaning page at /psl-score-meaning/. Those two pages are the reading companion to your result: this page computes, those pages interpret.",
+      "items": [
+        {
+          "title": "The score",
+          "body": "One decimal number between 0 and 8, produced from the weighted ratios. It answers \"where do my measured proportions sit on the scale,\" not \"am I attractive.\""
+        },
+        {
+          "title": "The tier",
+          "body": "The ladder label paired with your score on the same result card, derived from the boundaries in the live implementation — no second scale, no separate lookup."
+        },
+        {
+          "title": "The ratio list",
+          "body": "Every named ratio with its value and a one-line explanation, so each point of your score traces to a measurement you can actually read."
+        }
+      ]
+    },
+    {
+      "id": "photo-privacy",
+      "title": "Your photo never uploads",
+      "body": "Every number on your result card is computed entirely on your device, in your browser. The face model executes locally, the 478 landmarks are found locally, and the ratios and score are calculated locally — the photo never uploads to any server. There is no upload path in the scan at all: no account is created, no image is kept for later, and closing the tab leaves nothing behind.\n\nThat design is also why a PSL test here can be free and immediate: with the computing happening on your hardware, there is no server bill and no queue to wait in. It is the direct answer to the question most people ask first — the photo you scan stays yours, full stop. Want to re-test after a change? Come back, run the scan again, and the same on-device guarantee applies every time."
+    },
+    {
+      "id": "limits",
+      "title": "What a PSL test cannot tell you",
+      "body": "A PSL test here is a geometry-based estimate from one photo, and it behaves like one. It reads the proportions of the face in front of it — your skin, expression, grooming and presence are simply not in the number. Lighting and angle affect it: a hard side light or a tilted camera shifts landmark positions, and the ratios follow, which is why the photo rules above exist.\n\nAbove all, it is not a medical, professional or cosmetic-surgery judgment. It diagnoses nothing, recommends no procedure, and carries no standing in hiring, selection or any decision made about a person. Treat a low score as a read of one photo's geometry, not a verdict — and if you are weighing a health or appearance decision that genuinely matters, the right input is a professional, not a browser scan.",
+      "items": [
+        {
+          "title": "One photo, one estimate",
+          "body": "The scan sees exactly one image and estimates from it. It is an entertainment-grade geometric reading, not a settled fact about a face."
+        },
+        {
+          "title": "Light and angle move it",
+          "body": "Shadow and tilt displace the landmarks the ratios depend on, so identical faces in different conditions can score differently. Shoot straight and evenly lit for a fair run."
+        },
+        {
+          "title": "No professional standing",
+          "body": "Nothing here substitutes for medical, psychological or cosmetic-professional advice, and no result should be used to judge another person."
+        }
+      ]
+    },
+    {
+      "id": "take-yours",
+      "title": "Take yours",
+      "body": "The definition, the measurements, the result card, the privacy guarantee and the limits are all on this page — the only thing missing is your photo. Scroll back to the test above, give it a straight-on shot of your own face, and run the scan: one PSL test, free, right in your browser, with nothing uploading anywhere."
+    },
+    {
+      "id": "when-a-result-looks-wrong",
+      "title": "When a result looks wrong",
+      "body": "The scan behind this PSL test only works when the model finds all 478 landmarks cleanly, so when a run fails or returns numbers that look strange, the photo is almost always the cause. Sunglasses, a hard shadow across one eye, hair falling over the jaw, or a face turned even slightly off front-facing can hide landmarks and drag ratios with them. Reshoot straight-on, evenly lit, face filling the frame, and run it again.\n\nA worked case shows how much the shot itself matters. Suppose you photograph the same face twice: once from slightly below, once straight-on. The low angle foreshortens the lower third of the face, so the lower face ratio reads differently between the two photos, and the tier label can move with it (the ranges behind each tier sit on the PSL scale chart). Nothing about your face changed between the shots — the geometry the engine measured did. When two runs disagree like that, the straight-on, evenly lit photo is the one to trust; the outlier is photo noise, not a new face."
+    },
+    {
+      "id": "retaking-it",
+      "title": "Retaking it properly",
+      "body": "Treat a second run as normal, because that is how the score is meant to be used. If you have changed something — the grooming, the lighting, or just the quality of the photo — running the PSL test again on this page tells you whether the change registered. Change one variable at a time so you know what moved the numbers, and compare the ratios on the result card rather than only the headline score: the ratios show which measurement shifted and which stayed put, which is the difference between a real change and a lucky photo.\n\nOne caution applies to every run. A sharper-looking jaw in a photo can come from the jaw itself or from the angle, and the engine cannot tell those apart — it measures the geometry it is given. Use the same shooting setup each time: same distance, same eye-level camera, same even light. That consistency is what makes two PSL test results on this page comparable to each other, and it is worth checking each tier's meaning before deciding a movement up or down matters."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the PSL test really free?",
+      "answer": "Yes. Running it on this page costs nothing and has no payment step, no trial and no account gate — the scan above is the complete product of this page, end to end."
+    },
+    {
+      "question": "Is my photo stored anywhere?",
+      "answer": "No. As the privacy section above details, the scoring runs entirely in your browser and the photo never uploads to any server — there is nothing anywhere to store."
+    },
+    {
+      "question": "How do I shoot a valid photo?",
+      "answer": "Face the camera straight on, in even light, with your eyes level and nothing covering the brows or jawline. Avoid strong side lighting, sharp downward angles and extreme close crops; the troubleshooting list above covers the usual failures and their fixes."
+    },
+    {
+      "question": "What do the tiers mean?",
+      "answer": "Your tier is the rung of the 0–8 ladder your score lands on — the label shown beside the number on your result card. The chart of every tier and its range is at /psl-scale-chart/, and what each individual score means is at /psl-score-meaning/."
+    }
+  ]
+}

@@ -295,6 +295,17 @@
       "navLabel": "What Your Score Means",
       "lastModified": "2026-12-29",
       "canonical": "/psl-score-meaning/"
+    },
+    {
+      "path": "/psl-test/",
+      "contentKey": "psl-test",
+      "role": "tool_adjacent",
+      "title": "PSL Test: Take a Free, Private Test Online in Your Browser",
+      "description": "Take a free PSL test in your browser: one front-facing photo, an on-device 0–8 score with tier and ratios. Nothing uploads and your photo stays private.",
+      "index": true,
+      "navLabel": "PSL Test",
+      "lastModified": "2027-01-01",
+      "canonical": "/psl-test/"
     }
   ],
   "nav": [
@@ -309,6 +320,10 @@
     {
       "label": "Free PSL Rating",
       "href": "/free-psl-rating/"
+    },
+    {
+      "label": "PSL Test",
+      "href": "/psl-test/"
     },
     {
       "label": "How it works",
@@ -1082,6 +1097,10 @@
         {
           "label": "What Your Score Means",
           "href": "/psl-score-meaning/"
+        },
+        {
+          "label": "PSL Test",
+          "href": "/psl-test/"
         },
         {
           "label": "Improve Your PSL",

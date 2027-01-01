@@ -59,7 +59,9 @@ export function FreePslRatingPage({ route, content, config }: NativeRouteProps) 
           the navigation alone does not count). */}
       <p>
         Want the method behind the score before you rate? Read{" "}
-        <a href="/how-it-works/">how Pslscale works: rating methodology and limits</a>.
+        <a href="/how-it-works/">how Pslscale works: rating methodology and limits</a>. Or run the
+        whole check as one test on the{" "}
+        <a href="/psl-test/">PSL test page</a> — the same engine, one score with its tier and ratios.
       </p>
       <Closing
         id="closing-echo"

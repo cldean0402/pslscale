@@ -13,6 +13,7 @@ import { HowToImprovePslPage } from "./HowToImprovePslPage";
 import { PslGlossaryPage } from "./PslGlossaryPage";
 import { PslScaleChartPage } from "./PslScaleChartPage";
 import { PslScoreMeaningPage } from "./PslScoreMeaningPage";
+import { PslTestPage } from "./PslTestPage";
 import { ContactPage } from "./ContactPage";
 import { CookiesPage } from "./CookiesPage";
 import { PricingPage } from "./PricingPage";
@@ -40,6 +41,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/how-to-improve-psl/": HowToImprovePslPage,
   "/psl-scale-chart/": PslScaleChartPage,
   "/psl-score-meaning/": PslScoreMeaningPage,
+  "/psl-test/": PslTestPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,

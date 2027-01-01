@@ -98,6 +98,13 @@ export function PslScaleChartPage({ route, content, config }: NativeRouteProps) 
       {content.faq?.length ? (
         <Section id="faq" title="PSL scale chart FAQ">
           <Faq items={content.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+          {/* The reader who just finished the tier list gets the one page that
+              measures the score (route contract: the navigation alone does
+              not count), inside a body section so it stays with the copy. */}
+          <p>
+            Looked up your row? Take the <a href="/psl-test/">PSL test</a> free in your browser — one
+            photo, one 0–8 score with its tier.
+          </p>
         </Section>
       ) : null}
       {content.ctas?.length ? (

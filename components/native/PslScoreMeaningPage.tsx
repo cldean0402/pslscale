@@ -83,6 +83,13 @@ export function PslScoreMeaningPage({ route, content, config }: NativeRouteProps
       {content.faq?.length ? (
         <Section id="faq" title={t.faqTitle}>
           <Faq items={content.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+          {/* The reader who just learned what the tiers mean gets the one page
+              that measures them (route contract: the navigation alone does
+              not count), inside a body section so it stays with the copy. */}
+          <p>
+            Ready to place yourself on the ladder? Take the <a href="/psl-test/">PSL test</a> free —
+            one photo, one 0–8 score with its tier.
+          </p>
         </Section>
       ) : null}
       {content.ctas?.length ? (
