@@ -16,6 +16,10 @@
     {
       "label": "Scan with your camera",
       "href": "/camera-psl/"
+    },
+    {
+      "label": "Try the free PSL rating scan",
+      "href": "/free-psl-rating/"
     }
   ],
   "sections": [
@@ -184,6 +188,18 @@
     {
       "question": "Why do two photos give different scores?",
       "answer": "Angle, lighting and landmark detection all vary between shots, and every ratio is computed from those landmark positions — so a different photo measures a slightly different face, and the score moves with it."
+    },
+    {
+      "question": "How is a PSL score calculated?",
+      "answer": "The scan takes one front-facing photo, places 478 facial landmarks on your device, measures the facial ratios between them, scores each dimension against its reference proportions, and maps the result onto the 0–8 tier ladder."
+    },
+    {
+      "question": "Is the score objective?",
+      "answer": "The score is arithmetic on landmarks — the same ratios always come out of the same measurements — but it stays an entertainment score, not a medical or scientific judgement of your face."
+    },
+    {
+      "question": "Why do two scans of the same photo differ?",
+      "answer": "Small differences in landmark placement and measurement can move the score slightly between scans of the same photo, so results are best read as a range rather than one exact number."
     }
   ]
 }
