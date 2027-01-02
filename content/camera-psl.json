@@ -171,6 +171,11 @@
       "body": "The full [PSL scale chart](/#tier-chart) lives on the home page, next to the scanner that scores against it: every tier from 0 to 8, from the floor of the scale to the top, with how the scale reads each one. Read a camera score against it with the shot in mind — a close-range selfie tends to read lower than the same face at arm's length or beyond — so a tier is a verdict on the photo first and the face second. If the tier surprises you, run the [pre-shot checklist](#photo-checklist) and reshoot before you take the number as read."
     },
     {
+      "id": "faq",
+      "title": "Camera PSL FAQ",
+      "body": "What camera shooters ask before and after a scan."
+    },
+    {
       "id": "run-it",
       "title": "Shoot and score it now",
       "body": "The camera scanner is at the top of this page — no account, no upload, nothing to install. Shoot or pick a photo, run it against the [pre-shot checklist](#photo-checklist), and you get the free camera PSL score — 0 to 8 — its tier and the per-feature ratios in seconds, measured on your own device. No camera shot to hand? The [free PSL rating](/free-psl-rating/) runs the same scan on any photo, no sign-up. When you are ready, the scanner is right here: [shoot and score it now](#psl-scan). When the number is in and you want to move it on purpose, [How to improve your PSL: practical steps by dimension](/how-to-improve-psl/) turns the score into a dimension-by-dimension plan."
@@ -188,6 +193,26 @@
     {
       "question": "Should I retest with a different camera to compare scores?",
       "answer": "Comparing across cameras compares the cameras too. Retest with the same checklist — ideally the same setup — so the only variable is your face."
+    },
+    {
+      "question": "Why does a camera photo score lower than you expect?",
+      "answer": "Because the scan measures the photo, not you. The on-device pass reads 478 landmarks and can only score the geometry it can see, so a shadow that hides an eye corner, a tilted head or a blurred frame all arrive as weaker ratios — the number drops even though your face did not change between shots. The [free PSL rating](/free-psl-rating/) shows the per-dimension breakdown beside the score, which is the fastest way to tell whether one photo condition or a real dimension moved the number."
+    },
+    {
+      "question": "Why does a front-camera photo often score lower than a rear-camera photo?",
+      "answer": "Selfie lenses are wider-angle and shot at shorter distance, so they stretch whatever sits nearest the lens — usually the nose — and the midface ratios inherit that distortion. A rear camera held a metre or more back keeps proportions close to how people actually see you, so the measurement lands more faithfully. Neither camera scores differently by design: the identical measurement runs either way, but the geometry it receives differs."
+    },
+    {
+      "question": "What phone camera settings give the most accurate score?",
+      "answer": "The settings that leave geometry alone: beauty mode and filters off, since they alter the landmarks directly; flash off, since a hard flash throws the same shadows side lighting does; the timer on, so the phone is steady and the frame sharp; and the lens at eye level, straight-on, in soft even light. Resolution matters less than any of those — a sharp, unfiltered photo from any phone measures more faithfully than a touched-up one."
+    },
+    {
+      "question": "Is a selfie rated differently from an uploaded photo?",
+      "answer": "No. Shooting live in the scanner and uploading an existing photo run the same measurement pass on your device — the camera only changes how the frame gets in. What differs is the frame itself: a close-range selfie carries the wide-lens distortion above, so the same face can measure lower from a selfie than from a photo taken further back."
+    },
+    {
+      "question": "Where does a camera score land on the scale?",
+      "answer": "Every scan here is scored against the same 0–8 ladder, and the [PSL scale chart](/psl-scale-chart/) lists all nine tiers with how each band is read. Read a camera result with the shot in mind — a tier is a verdict on the photo first and the face second — and if the band surprises you, the pre-shot checklist above is the reshoot that settles it."
     }
   ]
 }
